@@ -3,6 +3,7 @@ from pathlib import Path
 
 import faiss
 from sentence_transformers import SentenceTransformer
+from rank_bm25 import BM25Okapi
 
 
 class RetrievalEngine:
@@ -67,6 +68,16 @@ class RetrievalEngine:
             metadata = json.load(file)
 
         self.chunks = metadata.get("chunks", [])
+        # Prepare documents for BM25 keyword search
+        self.tokenized_corpus = [
+            chunk.get("text", "").lower().split()
+            for chunk in self.chunks
+        ]
+
+        # Initialize BM25 search
+        self.bm25 = BM25Okapi(self.tokenized_corpus)
+
+        print("BM25 keyword search initialized!")
 
         self.metadata_by_id = {
             chunk["vector_id"]: chunk
@@ -134,7 +145,97 @@ class RetrievalEngine:
         return embedding.astype("float32")
 
     # --------------------------------
-    # 6. SEARCH VECTOR DATABASE
+    # 6. BM25 KEYWORD SEARCH
+    # --------------------------------
+
+    def keyword_search(self, query, top_k=None):
+
+        if not isinstance(query, str) or not query.strip():
+            return []
+
+        if top_k is None:
+            top_k = self.top_k
+
+        # Tokenize the user query
+        tokenized_query = query.lower().split()
+
+        # Calculate BM25 scores
+        scores = self.bm25.get_scores(tokenized_query)
+
+        # Get the highest-scoring documents
+        ranked_indices = scores.argsort()[::-1][:top_k]
+
+        results = []
+
+        for index in ranked_indices:
+
+            chunk = self.chunks[int(index)]
+
+            results.append({
+                "vector_id": chunk["vector_id"],
+                "chunk_id": chunk.get("chunk_id", ""),
+                "text": chunk.get("text", ""),
+                "bm25_score": round(float(scores[index]), 4),
+                "metadata": chunk.get("metadata", {})
+            })
+
+        return results
+
+    # --------------------------------
+    # 7. HYBRID SEARCH (FAISS + BM25)
+    # --------------------------------
+
+    def hybrid_search(self, query, top_k=None):
+
+        if top_k is None:
+            top_k = self.top_k
+
+        print("\nPerforming Hybrid Search...")
+
+        # Get results from both search methods
+        semantic_results = self.search(query, top_k=top_k * 2)
+
+        keyword_results = self.keyword_search(
+            query, top_k=top_k * 2
+        )
+
+        # Combine results using Reciprocal Rank Fusion
+        combined = {}
+
+        rrf_k = 60
+
+        for rank, result in enumerate(semantic_results, start=1):
+
+            vector_id = result["vector_id"]
+
+            combined[vector_id] = result.copy()
+
+            combined[vector_id]["hybrid_score"] = (
+                1 / (rrf_k + rank)
+            )
+
+        for rank, result in enumerate(keyword_results, start=1):
+
+            vector_id = result["vector_id"]
+
+            if vector_id not in combined:
+                combined[vector_id] = result.copy()
+                combined[vector_id]["hybrid_score"] = 0
+
+            combined[vector_id]["hybrid_score"] += (
+                1 / (rrf_k + rank)
+            )
+
+        # Sort by combined ranking score
+        ranked_results = sorted(
+            combined.values(),
+            key=lambda item: item["hybrid_score"],
+            reverse=True
+        )
+
+        return ranked_results[:top_k]
+    # --------------------------------
+    # 8. SEARCH VECTOR DATABASE
     # --------------------------------
 
     def search(self, query, top_k=None):
@@ -208,7 +309,7 @@ class RetrievalEngine:
         return results
 
     # --------------------------------
-    # 7. DISPLAY SEARCH RESULTS
+    # 8. DISPLAY SEARCH RESULTS
     # --------------------------------
 
     def display_results(self, results):
@@ -268,7 +369,7 @@ class RetrievalEngine:
             print("-" * 65)
 
     # --------------------------------
-    # 8. INTERACTIVE SEARCH
+    # 9. INTERACTIVE SEARCH
     # --------------------------------
 
     def run(self):
@@ -316,7 +417,7 @@ class RetrievalEngine:
 
 
 # --------------------------------
-# 9. EXECUTION
+# 10. EXECUTION
 # --------------------------------
 
 if __name__ == "__main__":

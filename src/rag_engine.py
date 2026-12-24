@@ -54,12 +54,12 @@ def generate_answer(question):
     print("\nRetrieving relevant information...")
 
     # Retrieve relevant chunks from FAISS
-    results = retriever.search(question)
+    results = retriever.hybrid_search(question)
 
     # Filter out weakly relevant results
     results = [
-      result for result in results
-      if result["similarity_score"] >= 0.65
+    result for result in results
+    if result.get("similarity_score", 0) >= 0.65
     ]
 
     if not results:
