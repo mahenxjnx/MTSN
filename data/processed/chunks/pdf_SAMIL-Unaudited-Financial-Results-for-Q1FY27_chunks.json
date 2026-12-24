@@ -1,0 +1,2371 @@
+{
+    "document_metadata": {
+        "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+        "source_type": "pdf",
+        "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+        "source_url": "",
+        "chunk_count": 31,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-23T15:45:14.252507"
+    },
+    "chunks": [
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0001",
+            "chunk_index": 1,
+            "text": "--- Page 1 --- Samvardhana Motherson International Limited Head Office: C-14 A & B, Sector 1, Noida – 201301 Distt. Gautam Budh Nagar, U.P. India Tel: +91-120-6752100, 6752278, Fax: +91-120-2521866, 2521966, Website Regd Office: Unit – 705, C Wing, ONE BKC, G Block Bandra Kurla Complex, Bandra East Mumbai– 400051, Maharashtra(India) Tel: 022-61354800,Fax: 022-61354801 CIN No.: L35106MH1986PLC284510 Email: August 06, 2026 BSE Limited Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai – 400001, Maharashtra, India National Stock Exchange of India Limited Exchange Plaza, 5th Floor, Plot No. C/1, G-Block, Bandra-Kurla Complex, Bandra (E), Mumbai – 400051, Maharashtra, India Scrip Code: 517334 Symbol: MOTHERSON Ref.: Unaudited Financial Results for the quarter and three months ended June 30, 2026 Dear Sir(s) / Madam(s), The Board of Directors of the Company in its meeting held on Thursday, August 06, 2026, inter-alia, have considered and approved Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and three months ended June 30, 2026.",
+            "word_count": 159,
+            "character_count": 1076,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0002",
+            "chunk_index": 2,
+            "text": "The Board of Directors of the Company in its meeting held on Thursday, August 06, 2026, inter-alia, have considered and approved Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and three months ended June 30, 2026. Pursuant to Regulation 33 and Regulation 52 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“SEBI LODR”), please find enclosed the following: 1.Unaudited Standalone and Consolidated Financial Results for the quarter and three months ended June 30, 2026; 2.Limited Review Reports on the Standalone and Consolidated Financial Results for the quarter and three months ended June 30, 2026; 3.Presentation on the performance of the Company for the quarter and three months ended June 30, 2026; and 4.Copy of the Press Release issued by the Company. The Board Meeting of the Company commenced at 0800 Hours (IST) and concluded at 1130 Hours (IST). The results will be uploaded on Company’s website in compliance with Regulation 46(2)(I)(ii) and Regulation 62(1)(b)(ii) of the SEBI LODR and will be published in the newspapers in terms of Regulation 47(1) and Regulation 52(8) of the SEBI LODR. The above is for your information and records.",
+            "word_count": 195,
+            "character_count": 1251,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0003",
+            "chunk_index": 3,
+            "text": "website in compliance with Regulation 46(2)(I)(ii) and Regulation 62(1)(b)(ii) of the SEBI LODR and will be published in the newspapers in terms of Regulation 47(1) and Regulation 52(8) of the SEBI LODR. The above is for your information and records. Thanking you, Yours truly, For Samvardhana Motherson International Limited Alok Goel Company Secretary ALOK GOEL Digitally signed by ALOK GOEL Date: 2026.08.06 11:32:20 +05'30' --- Page 2 --- S.R. Batliboi & Co LLP, a Limited Liability Partnership with LLP Identity No. AAB-4294 Regd. Of¿ce : 22, Camac Street, Block ‘B’, 3rd Floor, Kolkata-700 016 67, Institutional Area Sector 44, Gurugram - 122 003 Haryana, India Tel: +91 124 681 6000 Independent Auditor’s Review Report on the Quarterly Unaudited Consolidated Financial Results of the Company Pursuant to the Regulation 33 and 52 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended Review Report to The Board of Directors Samvardhana Motherson International Limited 1.",
+            "word_count": 155,
+            "character_count": 1014,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0004",
+            "chunk_index": 4,
+            "text": "the Quarterly Unaudited Consolidated Financial Results of the Company Pursuant to the Regulation 33 and 52 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended Review Report to The Board of Directors Samvardhana Motherson International Limited 1. We have reviewed the accompanying Statement of Unaudited Consolidated Financial Results of Samvardhana Motherson International Limited (the “Holding Company”) and its subsidiaries (the Holding Company and its subsidiaries together referred to as “the Group”), its associates and joint ventures for the quarter ended June 30, 2026 (the “Statement”) attached herewith, being submitted by the Holding Company pursuant to the requirements of Regulation 33 and 52 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the “Listing Regulations”). 2. The Holding Company’s Management is responsible for the preparation of the Statement in accordance with the recognition and measurement principles laid down in Indian Accounting Standard 34, (Ind AS 34) “Interim Financial Reporting” prescribed under Section 133 of the Companies Act, 2013 as amended, read with relevant rules issued thereunder and other accounting principles generally accepted in India and in compliance with Regulation 33 and 52 of the Listing Regulations. The Statement has been approved by the Holding Company’s Board of Directors. Our responsibility is to express a conclusion on the Statement based on our review.",
+            "word_count": 217,
+            "character_count": 1505,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0005",
+            "chunk_index": 5,
+            "text": "in India and in compliance with Regulation 33 and 52 of the Listing Regulations. The Statement has been approved by the Holding Company’s Board of Directors. Our responsibility is to express a conclusion on the Statement based on our review. 3. We conducted our review of the Statement in accordance with the Standard on Review Engagements (SRE) 2410, “Review of Interim Financial Information Performed by the Independent Auditor of the Entity” issued by the Institute of Chartered Accountants of India. This standard requires that we plan and perform the review to obtain moderate assurance as to whether the Statement is free of material misstatement. A review of interim financial information consists of making inquiries, primarily of persons responsible for financial and accounting matters, and applying analytical and other review procedures. A review is substantially less in scope than an audit conducted in accordance with Standards on Auditing and consequently does not enable us to obtain assurance that we would become aware of all significant matters that might be identified in an audit. Accordingly, we do not express an audit opinion. We also performed procedures in accordance with the Master Circular No. CIR/CFD/CMD1/44/2019 dated March 29, 2019 issued by the Securities and Exchange Board of India under Regulation 33(8) of the Listing Regulations, to the extent applicable. 4.",
+            "word_count": 217,
+            "character_count": 1398,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0006",
+            "chunk_index": 6,
+            "text": "an audit opinion. We also performed procedures in accordance with the Master Circular No. CIR/CFD/CMD1/44/2019 dated March 29, 2019 issued by the Securities and Exchange Board of India under Regulation 33(8) of the Listing Regulations, to the extent applicable. 4. The Statement includes the results of the entities mentioned in Annexure I. 5. Based on our review conducted and procedures performed as stated in paragraph 3 above and based on the consideration of the review reports of other auditors referred to in paragraph 6 below, nothing has come to our attention that causes us to believe that the accompanying Statement, prepared in accordance with recognition and measurement principles laid down in the aforesaid Indian Accounting Standards (‘Ind AS’) specified under Section 133 of the Companies Act, 2013, as amended, read with relevant rules issued thereunder and other accounting principles generally accepted in India, has not disclosed the information required to be disclosed in terms of the Listing Regulations, including the manner in which it is to be disclosed, or that it contains any material misstatement. 6. The accompanying Statement includes the unaudited interim financial results and other financial information in respect of: x 65 subsidiaries and one Employee Stock Option Trust, whose unaudited interim financial results include total assets of Rs.",
+            "word_count": 211,
+            "character_count": 1379,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0007",
+            "chunk_index": 7,
+            "text": "contains any material misstatement. 6. The accompanying Statement includes the unaudited interim financial results and other financial information in respect of: x 65 subsidiaries and one Employee Stock Option Trust, whose unaudited interim financial results include total assets of Rs. 72,526.35 Crores as at June 30, 2026, total revenues of Rs. 15,759.92 Crores, total net profit after tax of Rs. 830.73 Crores, total comprehensive income of Rs. 847.16 Crores for the quarter ended June 30, 2026, as considered in the Statement which have been reviewed by their respective independent auditors. --- Page 3 --- x 5 joint ventures, whose unaudited interim financial results include Group’s share net profit after tax of Rs. 46.22 Crores, total comprehensive income of Rs. 46.53 Crores, for the quarter ended June 30, 2026, as considered in the Statement whose financial results, other financial information have been reviewed by their respective independent auditors. The independent auditor’s reports on interim financial results of these entities have been furnished to us by the Management and our conclusion on the Statement, in so far as it relates to the amounts and disclosures in respect of these subsidiaries and joint ventures is based solely on the report of such auditors and procedures performed by us as stated in paragraph 3 above. 7.",
+            "word_count": 212,
+            "character_count": 1349,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0008",
+            "chunk_index": 8,
+            "text": "in so far as it relates to the amounts and disclosures in respect of these subsidiaries and joint ventures is based solely on the report of such auditors and procedures performed by us as stated in paragraph 3 above. 7. The accompanying Statement includes unaudited interim financial results and other unaudited financial information in respect of: x 76 subsidiaries, whose interim financial results and other financial information reflect total assets of Rs. 6,758.01 Crores as at June 30, 2026, and total revenues of Rs. 845.99 Crores, total net profit after tax of Rs. 0.34 Crore, total comprehensive income of Rs. 0.24 Crore, for the quarter ended June 30, 2026. x 2 associates and 3 joint ventures, whose interim financial results includes the Group’s share of net profit after tax of Rs. 0.05 Crore and Group’s share of total comprehensive income of Rs. 0.05 Crore for the quarter ended June 30, 2026.",
+            "word_count": 151,
+            "character_count": 907,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0009",
+            "chunk_index": 9,
+            "text": "associates and 3 joint ventures, whose interim financial results includes the Group’s share of net profit after tax of Rs. 0.05 Crore and Group’s share of total comprehensive income of Rs. 0.05 Crore for the quarter ended June 30, 2026. The unaudited interim financial results and other unaudited financial information of the these subsidiaries, joint ventures and associates have not been reviewed by their auditors and have been approved and furnished to us by the Management and our conclusion on the Statement, in so far as it relates to the affairs of these subsidiaries, joint ventures and associate, is based solely on such unaudited interim financial results and other unaudited financial information. According to the information and explanations given to us by the Management, these interim financial results are not material to the Group. Our conclusion on the Statement in respect of matters stated in para 6 and 7 above is not modified with respect to our reliance on the work done and the reports of the other auditors and financial results certified by the Management. For S.R. Batliboi & Co. LLP Chartered Accountants ICAI Firm registration number: 301003E/E300005 ______________________ per Ashok Narayanaswamy Partner Membership No.: 095665 UDIN: 26095665JKBNWP2031 Place: Gurugram Date: August 06, 2026",
+            "word_count": 205,
+            "character_count": 1321,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0010",
+            "chunk_index": 10,
+            "text": "of the other auditors and financial results certified by the Management. For S.R. Batliboi & Co. LLP Chartered Accountants ICAI Firm registration number: 301003E/E300005 ______________________ per Ashok Narayanaswamy Partner Membership No.: 095665 UDIN: 26095665JKBNWP2031 Place: Gurugram Date: August 06, 2026 Ashok Narayanaswamy Digitally signed by Ashok Narayanaswamy Date: 2026.08.06 10:11:41 +05'30' --- Page 4 --- Annexure I List of Subsidiaries/Associates/Joint Ventures Subsidiaries Sl. No. Name of the Company 1 Motherson Global Investments B.V. 2 Motherson Global Holdings Company B.V. 3 SMRC Automotive Modules France SAS 4 Samvardhana Motherson Reydel Automotive Parts Holding Spain SLU 5 SMRC Automotive Interiors Spain S.L.U. 6 SMRC Automotive Interior Modules Croatia d.o.o (Dissolved with effect from April 11, 2026) 7 Samvardhana Motherson Reydel Autotecc Morocco SAS 8 SMRC Automotive Technology RU LLC 9 SMRC Smart Interior Systems Germany GmbH 10 SMRC Automotive Solutions Slovakia s.r.o. 11 SMRC Automotive Holding South America B.V. 12 SMRC Automotive Modules South America Minority Holdings B.V. 13 SMRC Automotive Tech Argentina S.A. 14 SMRC Fabricação e Comércio de Produtos Automotivos do Brasil Ltda. 15 SMRC Automotive Products India Limited 16 SMRC Automotive Smart Interior Tech (Thailand) Ltd. 17 PT SMRC Automotive Technology Indonesia 18 SMRC Automotive Interiors Japan Ltd. 19 Yujin SMRC Automotive Techno Corp. 20 SMRC Automotives Technology Phil Inc. 21 Shanghai SMRC Automotive Interiors Tech Consulting Co. Ltd.",
+            "word_count": 220,
+            "character_count": 1549,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0011",
+            "chunk_index": 11,
+            "text": "SMRC Automotive Smart Interior Tech (Thailand) Ltd. 17 PT SMRC Automotive Technology Indonesia 18 SMRC Automotive Interiors Japan Ltd. 19 Yujin SMRC Automotive Techno Corp. 20 SMRC Automotives Technology Phil Inc. 21 Shanghai SMRC Automotive Interiors Tech Consulting Co. Ltd. 22 SMR Holding Australia Pty Limited 23 SMR Automotive Australia Pty Limited 24 Re-time Pty Limited 25 SMR Automotive Brasil LTDA 26 SMR Automotive Yancheng Co. Limited 27 SMR Automotive (Langfang) Co. Ltd. 28 SMR Automotive Technology Holding Cyprus Ltd. 29 SMR Automotive System Solutions France SAS 30 SMR Automotive Mirror Systems Holding Deutschland GmbH 31 SMR Automotive Mirrors Stuttgart GmbH 32 SMR Grundbesitz GmbH & Co. KG 33 Motherson DRSC Deutschland GmbH 34 Motherson Innovations Deutschland GmbH 35 SMR Automotive Holding Hong Kong Limited 36 SMR Automotive Mirror Technology Hungary Bt 37 SMR Automotive Mirror Technology Holding Hungary Kft 38 SMR Automotive Systems India Limited --- Page 5 --- 39 SMR Automotive Operations Japan K.K. (Merged with Misato Industries Co. Ltd. on May 21, 2026) 40 Samvardhana Motherson Reflectec Group Holdings Limited (Dissolved with effect from April 10, 2026) 41 SMR Patents S.aR.L. 42 SMR Automotives Systems Macedonia Dooel Skopje 43 SMR Automotive Vision Systems Mexico S.A. de C.V. 44 SMR Automotive Industries RUS Limited Liability Company 45 SMR Automotive Modules Korea Ltd. 46 SMR Hyosang Automotive Ltd. 47",
+            "word_count": 220,
+            "character_count": 1444,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0012",
+            "chunk_index": 12,
+            "text": "41 SMR Patents S.aR.L. 42 SMR Automotives Systems Macedonia Dooel Skopje 43 SMR Automotive Vision Systems Mexico S.A. de C.V. 44 SMR Automotive Industries RUS Limited Liability Company 45 SMR Automotive Modules Korea Ltd. 46 SMR Hyosang Automotive Ltd. 47 SMR Automotive Technology Valencia S.A.U. 48 SMR Automotive Systems Spain S.A.U. 49 SMR Automotive System (Thailand) Limited 50 Samvardhana Motherson Global (FZE) 51 SMR Automotive Mirror Parts and Holdings UK Ltd. 52 SMR Automotive Mirrors UK Limited 53 SMR Mirror UK Limited 54 Motherson Innovations Company Limited, U.K. 55 SMR Automotive Systems USA Inc. 56 SMR Automotive Mirror International USA Inc. 57 SMR Automotive Vision System Operations USA INC 58 Samvardhana Motherson Corp Management Shanghai Co. Ltd 59 SMR Plast Met Molds and Tools Turkey Kalip Imalat Anonim Sirketi (Turkey) 60 SMR Plast Met Automotive Tec Turkey Plastik Imalat Anonim Sirketi (Turkey) 61 Motherson Business Service Holding Kft. 62 SMP Automotive Produtos Automotivos do Brasil Ltda. 63 SMP Automotive Technology Iberica S.L. 64 SMP Automotive Technologies Teruel Sociedad Limitada 65 Motherson SAS Barcelona S.L.U. (formerly Samvardhana Motherson Peguform Barcelona S.L.U.) 66 Celulosa Fabril S.A. 67 Modulos Ribera Alta S.L.U. (Merged with Celulosa Fabril SA with effect from April 14, 2026)",
+            "word_count": 200,
+            "character_count": 1334,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0013",
+            "chunk_index": 13,
+            "text": "Iberica S.L. 64 SMP Automotive Technologies Teruel Sociedad Limitada 65 Motherson SAS Barcelona S.L.U. (formerly Samvardhana Motherson Peguform Barcelona S.L.U.) 66 Celulosa Fabril S.A. 67 Modulos Ribera Alta S.L.U. (Merged with Celulosa Fabril SA with effect from April 14, 2026) 68 SMP Automotive Systems Alabama Inc. 69 SMP Automotive Systems Mexico S.A. de C.V. 70 Samvardhana Motherson Peguform Automotive Technology Portugal S.A 71 Zhaoqing SMP Automotive Components Co., Ltd. 72 Changchun Peguform Automotive Plastics Technology Co. Ltd 73 Foshan Peguform Automotive Plastics Technology Co. Ltd. 74 Tianjin SMP Automotive Component Company Limited 75 SMP Deutschland GmbH 76 SMP Logistik Service GmbH 77 SMP Automotive Interior Modules d.o.o. ûuprija, Serbia 78 Shenyang SMP Automotive Trim Co., Ltd., China 79 SMP Automotive Interiors (Beijing) Co. Ltd 80 SMIA Technology Germany Gmbh (formerly known as Motherson Germany Holding Gmbh) 81 SMP Automotive Exterior GmbH --- Page 6 --- 82 Samvardhana Motherson Automotive Systems Group B.V. 83 Samvardhana Motherson Innovative Autosystems de México, S.A. de C.V 84 Samvardhana Motherson Innovative Autosystems Holding Company BV 85 Samvardhana Motherson Innovative Autosystems B.V. & Co. KG (merged with SMIA Technology Germany GmbH with effect from April 2, 2026) 86 SM Real Estate GmbH 87 PK Cables do Brasil Ltda 88",
+            "word_count": 203,
+            "character_count": 1373,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0014",
+            "chunk_index": 14,
+            "text": "Samvardhana Motherson Innovative Autosystems Holding Company BV 85 Samvardhana Motherson Innovative Autosystems B.V. & Co. KG (merged with SMIA Technology Germany GmbH with effect from April 2, 2026) 86 SM Real Estate GmbH 87 PK Cables do Brasil Ltda 88 PKC Group Canada Inc. 89 PKC Vechicle Technology (Hefei) Co, Ltd. 90 PKC Vehicle Technology (Suzhou) Co., Ltd. 91 Jiangsu Huakai-PKC Wire Harness Co., Ltd. 92 Shanjdong Huakai-PKC Wire Harness Co. Ltd. 93 PKC Eesti AS 94 PKC Group Oy 95 PKC Wiring Systems Oy 96 TKV-sarjat Oy 97 PKC SEGU Systemelektrik GmbH 98 PKC Group APAC Limited 99 PKC Group Lithuania UAB 100 Project del Holding S.a.r.l. 101 Groclin Luxembourg S.à r.l. 102 AEES Manufactuera, S. De R.L de C.V. 103 Arneses y Accesorios de México, S. de R.L de C.V. 104 Arneses de Ciudad Juarez, S. de R.L de C.V. 105 Asesoria Mexicana Empresarial, S. de R.L de C.V. 106 Cableados del Norte II, S. de R.L de C.V. 107",
+            "word_count": 162,
+            "character_count": 925,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0015",
+            "chunk_index": 15,
+            "text": "Arneses y Accesorios de México, S. de R.L de C.V. 104 Arneses de Ciudad Juarez, S. de R.L de C.V. 105 Asesoria Mexicana Empresarial, S. de R.L de C.V. 106 Cableados del Norte II, S. de R.L de C.V. 107 PKC Group de Piedras Negras, S. de R.L. de C.V. 108 PKC Group AEES Commercial S. de R.L de C.V 109 Motherson Group Holdings Mexico S. De R.L. de C.V. 110 PKC Group Mexico S.A. de C.V. 111 Kabel-Technik-Polska Sp. z o.o. 112 PKC Group Poland Sp. z o.o. 113 PKC Group Poland Holding Sp. z o.o. 114 OOO AEK 115 PKC Wiring Systems Llc 116 PKC Group USA Inc. 117 AEES Inc. 118 AEES Power Systems Limited partnership 119 T.I.C.S. Corporation 120 Fortitude Industries Inc. 121 Motherson PKC Harness Systems FZ-LLC 122 Wisetime Oy 123 Fuyang PKC Vehicle Technology Co., Ltd. 124 Motherson Rolling Stocks S. de R.L. de C.V. 125 MSSL Australia Pty Ltd 126 Motherson Elastomers Pty Limited 127 Motherson Investments Pty Limited 128 Samvardhana Motherson Global Holdings Ltd. --- Page 7 --- 129 MSSL Advanced Polymers s.r.o 130 MSSL Estonia WH OÜ 131 MSSL GmbH 132 Motherson Air Travel Agency GmbH 133 Motherson Innovations Tech Limited 134 Saks Ancillaries Limited 135 MSSL Ireland Pvt.",
+            "word_count": 208,
+            "character_count": 1176,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0016",
+            "chunk_index": 16,
+            "text": "Motherson Global Holdings Ltd. --- Page 7 --- 129 MSSL Advanced Polymers s.r.o 130 MSSL Estonia WH OÜ 131 MSSL GmbH 132 Motherson Air Travel Agency GmbH 133 Motherson Innovations Tech Limited 134 Saks Ancillaries Limited 135 MSSL Ireland Pvt. Limited 136 Motherson Air Travel Pvt. Ltd., Ireland 137 MSSL s.r.l Unipersonale 138 MSSL Japan Limited 139 MSSL Korea WH Limited 140 MSSL Mauritius Holdings Limited 141 Alphabet de Mexico, S.A. de C.V. 142 Alphabet de Mexico de Monclova, S.A. de C.V. 143 Alphabet de Saltillo, S.A. de C.V. 144 MSSL Wirings Juarez S.A. de C.V. 145 Motherson Techno Precision México, S.A. de C.V 146 MSSL Wiring System Inc., USA 147 MSSL (S) Pte Ltd. 148 MSSL Global RSA Module Engineering Limited 149 Vacuform 2000 (Proprietary) Limited. 150 Motherson Electrical Wires Lanka Pvt. Ltd.",
+            "word_count": 134,
+            "character_count": 810,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0017",
+            "chunk_index": 17,
+            "text": "de C.V. 145 Motherson Techno Precision México, S.A. de C.V 146 MSSL Wiring System Inc., USA 147 MSSL (S) Pte Ltd. 148 MSSL Global RSA Module Engineering Limited 149 Vacuform 2000 (Proprietary) Limited. 150 Motherson Electrical Wires Lanka Pvt. Ltd. 151 MSSL WH System (Thailand) Co., Ltd 152 MSSL Mideast (FZE) 153 Motherson Wiring System Ltd. (FZE) 154 MSSL Tooling (FZE) 155 Global Environment Management (FZE) 156 MSSL (GB) Limited 157 MSSL Consolidated Inc., USA 158 Samvardhana Motherson Innovative Solutions Limited 159 Samvardhana Motherson Auto System Pvt. Ltd. 160 Motherson Machinery and Automations Limited 161 Samvardhana Motherson Refrigeration Product Ltd. 162 Motherson Techno Tools Limited 163 Motherson Techno Tools Mideast FZE 164 Motherson Technology Services Limited (MTSL) 165 Motherson Molds and Diecasting Limited 166 Samvardhana Motherson Finance Service Cyprus Limited 167 Samvardhana Motherson Holding (M) Private Limited 168 Samvardhana Motherson Auto Component Private Limited 169 Samvardhana Motherson Global Carriers Limited 170 Samvardhana Motherson Hamakyorex Engineered Logistics Ltd. 171 Motherson Health and Medical System Limited 172 CTM India Limited 173 Motherson Air Travel Agencies Limited 174 MSSL México, S.A. De C.V. 175 Fritzmeier Motherson Cabin Engineering Private Limited 176 Samvardhana Motherson Health Solutions Limited --- Page 8 --- 177 Motherson Technology Services USA Limited 178 SMI Consulting Technologies Inc. 179 Motherson Technology Services GmbH 180 Motherson Technology Services Kabushiki Gaisha, Japan 181 Motherson Technology Service SG Pte. Ltd., Singapore 182 Motherson Technology Services United Kingdom Limited, U.K. 183 Motherson Technology Service Mid East FZ-LLC (UAE) 184 Motherson Technology Services Spain S.L.U. 185",
+            "word_count": 251,
+            "character_count": 1790,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0018",
+            "chunk_index": 18,
+            "text": "Services GmbH 180 Motherson Technology Services Kabushiki Gaisha, Japan 181 Motherson Technology Service SG Pte. Ltd., Singapore 182 Motherson Technology Services United Kingdom Limited, U.K. 183 Motherson Technology Service Mid East FZ-LLC (UAE) 184 Motherson Technology Services Spain S.L.U. 185 Youngshin Motherson Auto Tech Limited 186 CIM Tools Private Limited 187 Aero Treatments Private Limited 188 Jilin Huakai-PKC Wire Harness Co., Ltd. 189 MSSL Germany Real Estate B.V. & Co. KG 190 SMP D Real Estates B.V. & Co. KG 191 SMP Automotive Ex Real Estate B.V. & Co. KG 192 Motherson Electronic Components Private Limited 193 Motherson Automotive Giken Industries Corp Ltd., Japan 194 Motherson Electroplating US LLC 195 Saddles International Automotive and Aviation Interiors Private Limited 196 Motherson SAS Automotive Systems and Technologies Slovakia s.r.o. 197 Motherson Sequencing and Assembly Services GmbH 198 Motherson SAS Automotive Services USA Inc. 199 Motherson Sequencing and Assembly Services Global Group GmbH 200 Motherson SAS Automotive Module Services México, S.A. de C.V. 201 Motherson SAS Automotive Service Czechia s.r.o. 202 Motherson SAS Automotive Module Solutions (Shanghai) CO., LTD 203 Motherson SAS Automotive Modules De Portugal Unipessoal, Lda. 204 Motherson SAS Automotive Service and Module Systems Rennes S.A.S.U 205 Motherson SAS Automotive Modules and Services Argentina S.A. 206 Motherson SAS Turkey Otomotiv Servis",
+            "word_count": 210,
+            "character_count": 1457,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0019",
+            "chunk_index": 19,
+            "text": "Automotive Module Solutions (Shanghai) CO., LTD 203 Motherson SAS Automotive Modules De Portugal Unipessoal, Lda. 204 Motherson SAS Automotive Service and Module Systems Rennes S.A.S.U 205 Motherson SAS Automotive Modules and Services Argentina S.A. 206 Motherson SAS Turkey Otomotiv Servis Ticaret Limited Sirketi 207 Motherson SAS Automotive Service France S.A.S.U. 208 Motherson SAS Automotive Services and Module Technology do Brazil Ltda. 209 Motherson SAS Automotive Services Spain, S.A 210 Rollon Hydraulics Private Limited 211 Misato Industries Co. Ltd., Japan 212 Motherson DRSC Modules S.A.U. 213 Centro especial de empleo de Motherson DRSC Picassent, S.L.U. 214 Motherson DRSC Automotive Product Trading (Shanghai) Co. Ltd., China (Dissolved on June 29, 2026) 215 Motherson DRSC Automotive Systems (Liaoyang) Co. Ltd. 216 Motherson DRSC Automotive Poland Sp.z.o.o. 217 Motherson DRSC Modules USA Inc. 218 Motherson Group Investments USA Inc., USA 219 Samvardhana Motherson Electric Vehicles L.L.C, Abu Dhabi 220 PKC Real Estate Germany B.V. & Co. KG 221 SM Real Estates Germany B.V. & Co.",
+            "word_count": 161,
+            "character_count": 1099,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0020",
+            "chunk_index": 20,
+            "text": "Poland Sp.z.o.o. 217 Motherson DRSC Modules USA Inc. 218 Motherson Group Investments USA Inc., USA 219 Samvardhana Motherson Electric Vehicles L.L.C, Abu Dhabi 220 PKC Real Estate Germany B.V. & Co. KG 221 SM Real Estates Germany B.V. & Co. KG 222 Motherson Deltacarb Advanced Metal Solutions SA 223 Samvardhana Motherson Adsys Tech Limited --- Page 9 --- 224 Samvardhana Motherson International Leasing IFSC Limited 225 Motherson SAS Automotive Parts and Modules Foshan Co., Ltd., China 226 CEFA Poland s.p.Z.o.o. 227 Motherson Yachiyo Automotive Systems Co., Ltd. 228 Motherson Yachiyo Automobile Private Limited 229 Yachiyo of Ontario Manufacturing, Inc. 230 Motherson Yachiyo Mexico Automotive S.A. de C.V. 231 Yachiyo Germany GmbH 232 Motherson Yachiyo Siam Automotive Systems Co. Ltd. 233 PT. Yachiyo Trimitra Indonesia 234 Motherson Yachiyo Zhongshan Automotive Module Manufacturing Co., Ltd. 235 Motherson Yachiyo Wuhan Automotive Module Manufacturing Co., Ltd 236 Motherson Yachiyo Automotiva Brasil Industria E Comercio De Pecas Ltda.",
+            "word_count": 153,
+            "character_count": 1044,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0021",
+            "chunk_index": 21,
+            "text": "Yachiyo Siam Automotive Systems Co. Ltd. 233 PT. Yachiyo Trimitra Indonesia 234 Motherson Yachiyo Zhongshan Automotive Module Manufacturing Co., Ltd. 235 Motherson Yachiyo Wuhan Automotive Module Manufacturing Co., Ltd 236 Motherson Yachiyo Automotiva Brasil Industria E Comercio De Pecas Ltda. 237 Motherson Yachiyo US Automotive Systems, Inc. 238 Motherson Yachiyo Automotive Tech Manufacturing of America, LLC 239 Motherson Yachiyo AY Manufacturing Ltd., USA 240 Motherson Yachiyo Automotive Tech Products of America, Inc. 241 Prysm Displays (India) Private Limited 242 Motherson Lumen Systems South Africa (Pty) Ltd. 243 Motherson Lumen Global Holdings Pty Limited 244 Motherson Lumen Innovative Solutions Pty Limited (Australia) 245 Lumen Engineering Solutions Pty Ltd. 246 Lumen Special Conversions Pty Ltd. 247 Motherson Lumen New Zealand Limited, New Zealand 248 Motherson Lumen (Thailand) Limited 249 Motherson Lumen International Investments Limited 250 Motherson Lumen Holding Limited, Hongkong 251 Motherson Lumen North America INC. (USA) 252 Motherson Lumen EU Sp. z o.o. 253 Motherson Aerospace Top Holding Co SAS 254 Motherson Aerospace Mid Holdings Company SAS 255 Motherson Aerospace Holding Company SAS 256 Motherson Aerospace SAS 257 SCI AD Industrie La Chassagne 258 MS Composites (SAS) 259 ADI Composites Medical (SAS) 260 MS Composites Maroc (SA) 261 Societe Nouvelle D’exploitation",
+            "word_count": 200,
+            "character_count": 1404,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0022",
+            "chunk_index": 22,
+            "text": "Motherson Aerospace Mid Holdings Company SAS 255 Motherson Aerospace Holding Company SAS 256 Motherson Aerospace SAS 257 SCI AD Industrie La Chassagne 258 MS Composites (SAS) 259 ADI Composites Medical (SAS) 260 MS Composites Maroc (SA) 261 Societe Nouvelle D’exploitation Deshors Aeronautique defense ET industrie 262 ADI Kalfa (SAS) 263 AD Industrie Tunisie (SARL) 264 Exameca (SAS) 265 Exameca Mesure (SAS) 266 ADI Aerotube (SAS) 267 Micro Mecanique Pyreneenne (SAS) 268 Adima Aerospace (SARL) 269 GIE Groupe AD (Liquidated on April 14, 2026) 270 Irillic Private Limited 271 Motherson Auto Solutions Limited --- Page 10 --- 272 Motherson Electro Components Limited 273 Motherson Strategic Systems Mideast Limited 274 Motherson International Limited 275 SMGCL Co Ltd., Japan 276 Motherson Atsumitec Automotive System Company Limited, Japan 277 ADA Technologies Inc., USA 278 Atsumitec De Mexico S.A. De. C.V. (Mexico). 279 PT. Motherson Yachiyo Trimitra Automotive Systems Indonesia 280 Green Charge Co., Ltd., Japan 281 Atsumitec (Thailand) Co., Ltd. 282 Atsumitec & Hayashi (Thailand) Co., Ltd. 283 Atsumitec Vietnam Co., Ltd. 284 Motherson Atsumitec Auto Parts (Foshan) Co., Ltd. 285 Motherson Atsumitec Import and Export Trading (Foshan) Co. Ltd. 286 Motherson Prysm Inc. 287 Prysm Middle East DMCC, UAE 288 Prysm Hong Kong Limited 289 Motherson Treasury Strategy Limited, Abu Dhabi 290 Global Tech Machinery FZ-LLC 291 Baldi Industria E Comercio Ltda.",
+            "word_count": 219,
+            "character_count": 1458,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0023",
+            "chunk_index": 23,
+            "text": "Import and Export Trading (Foshan) Co. Ltd. 286 Motherson Prysm Inc. 287 Prysm Middle East DMCC, UAE 288 Prysm Hong Kong Limited 289 Motherson Treasury Strategy Limited, Abu Dhabi 290 Global Tech Machinery FZ-LLC 291 Baldi Industria E Comercio Ltda. 292 Motherson Sanko Sustainable Packaging Products Limited 293 Samvardhana Motherson Global Operation FZCO 294 Motherson PKC Electric Cable D.O.O. Požarevac 295 Motherson PKC WH Systems Morocco SAS 296 Motherson New Energy Limited 297 Motherson Egtronics Electronics Solutions Limited 298 Motherson Manufacturing Services Limited 299 Motherson Macauto Solutions Limited 300 Onega Solar Private Limited 301 Motherson Sanko Sustainable Packaging Products EU Korlátolt FelelĘsségĦ Társaság, Hungary 302 Motherson Energy Systems Bhend Limited 303 Motherson Energy Systems Naarangwadi Limited 304 Yutaka Autoparts India Private Limited 305 Nissin Advanced Coating Indo Co. Limited# 306 Motherson Digital Technologies Limited* * During the quarter ended June 30, 2026, these entities are incorporated/acquired as subsidiary of Holding Company. # During the quarter ended June 30, 2026, Nissin Advanced Coating Indo Co. Limited has become subsidiary w.e.f. April 30, 2026. Associates Sl. No. Name of the Company 1 Hubei Zhengao PKC Automotive Wiring Company Ltd 2 AES (India) Engineering Ltd. --- Page 11 --- Joint Ventures Trust Sl.",
+            "word_count": 200,
+            "character_count": 1376,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0024",
+            "chunk_index": 24,
+            "text": "Advanced Coating Indo Co. Limited has become subsidiary w.e.f. April 30, 2026. Associates Sl. No. Name of the Company 1 Hubei Zhengao PKC Automotive Wiring Company Ltd 2 AES (India) Engineering Ltd. --- Page 11 --- Joint Ventures Trust Sl. No. Name of the Company 1 Kyungshin Industrial Motherson Pvt. Ltd. 2 Highly Marelli Motherson Thermal Solutions Private Limited 3 Ningbo SMR Huaxiang Automotive Mirrors Co. Limited 4 Chongqing SMR Huaxiang Automotive Products Limited 5 Eissmann SMP Automotive interieur Slovakia s.r.o. 6 Tianjin SMR Huaxiang Automotive Parts Co., Ltd. 7 Nanchang JMCG SMR Huaxiang Mirror Co. Ltd. 8 Anest Iwata Motherson Private Limited 9 Spheros Motherson Thermal System Limited 10 Matsui Technologies India Limited 11 Frigel Intelligent Cooling Systems India Private Limited 12 Motherson Bergstrom HVAC Solutions Private Limited 13 Marelli Motherson Automotive Lighting India Private Ltd. 14 Marelli Motherson Auto Suspension Parts Pvt Ltd. 15 Motherson Sumi Wiring India Limited 16 Wuxi SMR Huaxiang Automotive Component Company Limited Sl. No. Name of the Company 1 Motherson ESOP Trust --- Page 12 --- ,15\u0003LQ\u0003&URUHV /RQJ\u0003WHUP\u0003ERUURZLQJ\u0003LQFOXGLQJ\u0003FXUUHQW\u0003PDWXULWLHV\u0003DQG\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV\u0003\u000e\u0003 VKRUW\u0003WHUP\u0003ERUURZLQJ\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV \u0003\u0012\u00036KDUHKROGHUV\u0003HTXLW\\@ \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0017\u0013\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0018\u0013\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0016 \u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0016 \u0003 E 'HEW\u0003VHUYLFH\u0003FRYHUDJH\u0003UDWLR\u0003 LQ\u0003WLPHV \u0006 >",
+            "word_count": 188,
+            "character_count": 1469,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0025",
+            "chunk_index": 25,
+            "text": "Wiring India Limited 16 Wuxi SMR Huaxiang Automotive Component Company Limited Sl. No. Name of the Company 1 Motherson ESOP Trust --- Page 12 --- ,15\u0003LQ\u0003&URUHV /RQJ\u0003WHUP\u0003ERUURZLQJ\u0003LQFOXGLQJ\u0003FXUUHQW\u0003PDWXULWLHV\u0003DQG\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV\u0003\u000e\u0003 VKRUW\u0003WHUP\u0003ERUURZLQJ\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV \u0003\u0012\u00036KDUHKROGHUV\u0003HTXLW\\@ \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0017\u0013\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0018\u0013\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0016 \u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0016 \u0003 E 'HEW\u0003VHUYLFH\u0003FRYHUDJH\u0003UDWLR\u0003 LQ\u0003WLPHV \u0006 > (DUQLQJV\u0003EHIRUH\u0003ILQDQFH\u0003FRVW\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003OHDVH\u0003OLDELOLWLHV\u000f\u0003 GHSUHFLDWLRQ\u0003DQG\u0003DPRUWLVDWLRQ\u000f\u0003GLYLGHQG\u0003LQFRPH\u000f\u0003LQWHUHVW\u0003LQFRPH\u000f\u0003ORVV\u0003RQ\u0003VDOH\u0003RI\u0003 33(\u000f\u00036KDUH\u0003RI\u0003SURILW\u0012 ORVV \u0003RI\u0003$VVRFLDWHV\u0003DQG\u0003-RLQW\u0003YHQWXUHV\u0003DQG\u0003H[FHSWLRQDO\u0003LWHPV\u0003 EXW\u0003DIWHU\u0003WD[ \u0003\u0012\u0003 )LQDQFH\u0003FRVWV\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003OHDVH\u0003OLDELOLWLHV\u0003\u000e\u0003 VFKHGXOHG\u0003SULQFLSDO\u0003UHSD\\PHQWV\u0003RI\u0003ORQJ\u0003WHUP\u0003ERUURZLQJ\u0003GXULQJ\u0003WKH\u0003QH[W\u0003WZHOYH\u0003 PRQWKV @ \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0015\u0011\u0014 \u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0015\u0011\u0019\u0015\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0015\u0011\u001a\u001a\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0015\u0011\u0015\u0019\u0003 F ,QWHUHVW\u0003VHUYLFH\u0003FRYHUDJH\u0003UDWLR\u0003 LQ\u0003WLPHV > (DUQLQJV\u0003EHIRUH\u0003ILQDQFH\u0003FRVW\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003OHDVH\u0003OLDELOLWLHV\u000f\u0003 GHSUHFLDWLRQ\u0003DQG\u0003DPRUWLVDWLRQ\u000f\u0003GLYLGHQG\u0003LQFRPH\u000f\u0003LQWHUHVW\u0003LQFRPH\u000f\u0003ORVV\u0003RQ\u0003VDOH\u0003RI\u0003 33(\u000f\u00036KDUH\u0003RI\u0003SURILW\u0012 ORVV \u0003RI\u0003$VVRFLDWHV\u0003DQG\u0003-RLQW\u0003YHQWXUHV\u0003DQG\u0003H[FHSWLRQDO\u0003LWHPV\u0003 EXW\u0003DIWHU\u0003WD[ \u0003\u0012\u0003 )LQDQFH\u0003FRVWV\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003OHDVH\u0003OLDELOLWLHV @ \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0019\u0011\u0016\u0019\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0018\u0011\u0019\u001a\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u001a\u0011 \u0015\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u001a\u0011\u0014\u0019\u0003 G 'HEHQWXUH\u0003UHGHPSWLRQ\u0003UHVHUYH H 1HW\u0003ZRUWK\u0003 ,15\u0003LQ\u0003&URUHV (TXLW\\\u0003DWWULEXWDEOH\u0003WR\u0003RZQHUV\u0003RI\u0003WKH\u0003&RPSDQ\\\u0003\u0010\u0003RWKHU\u0003UHVHUYHV\u0003\u0010\u0003UHVHUYH\u0003RQ\u0003 DPDOJDPDWLRQ\u0003\u0010\u0003FDSLWDO\u0003UHVHUYH\u0003RQ\u0003FRQVROLGDWLRQ \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0016\u0018\u000f\u001b\u001b\u0013\u0011 \u0018\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0016\u0015\u000f\u0015\u0013\u0016\u0011 \u0014\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0016\u0017\u000f\u001a\u0015\u0015\u0011\u001b\u001b\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0016\u0017\u000f\u001a\u0015\u0015\u0011\u001b\u001b\u0003 I 3URILW\u0003IRU\u0003WKH\u0003SHULRG\u0003 ,15\u0003LQ\u0003&URUHV \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0014\u000f\u0013\u001a\u0018\u0011\u0019\u0019\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0019\u0013\u0019\u0011\u0013 \u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0014\u000f\u0018\u0019\u0014\u0011\u0018\u0019\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0017\u000f\u0013\u001b\u0018\u0011\u0018\u0018\u0003 J %DVLF\u0003 \u0003GLOXWHG\u0003HDUQLQJV\u0003SHU\u0003VKDUH\u0003RSHUDWLRQV\u0003 QRW\u0003DQQXDOLVHG 1HW\u00033URILW\u0003DWWULEXWDEOH\u0003WR\u0003RZQHUV\u0003\u0012\u0003QXPEHU\u0003RI\u0003HTXLW\\\u0003VKDUHV \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011 \u001b\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0017\u001b\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0014\u0011\u0017\u0015\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0016\u0011\u0019\u0019\u0003 6HFXULW\\\u0003FRYHU\u0003IRU\u0003WKH\u0003VHFXUHG\u00031&'V\u0003LVVXHG 1$ 1$ 1$ 1$ &XUUHQW\u0003UDWLR\u0003 LQ\u0003WLPHV >&XUUHQW\u0003DVVHWV\u0003\u0012 \u0003&XUUHQW\u0003OLDELOLWLHV\u0003\u0010\u0003FXUUHQW\u0003PDWXULWLHV\u0003RI\u0003ORQJ\u0003WHUP\u0003ERUURZLQJV @ \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0014\u0011\u0014\u0018\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0014\u0011\u0014\u0015\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0014\u0011\u0014\u0016\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0014\u0011\u0014\u0016\u0003 &XUUHQW\u0003UDWLR\u0003 LQ\u0003WLPHV &XUUHQW\u0003DVVHWV\u0003\u0012\u0003&XUUHQW\u0003OLDELOLWLHV \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0014\u0011\u0013\u001a\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0014\u0011\u0013\u001a\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0014\u0011\u0013\u0019\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0014\u0011\u0013\u0019\u0003 M /RQJ\u0003WHUP\u0003GHEW\u0003WR\u0003ZRUNLQJ\u0003FDSLWDO\u0003 LQ\u0003WLPHV >/RQJ\u0003WHUP\u0003ERUURZLQJV\u0003LQFOXGLQJ\u0003FXUUHQW\u0003PDWXULWLHV\u000f\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV\u0003 \u0012 &XUUHQW\u0003DVVHWV\u0003\u0010\u0003FXUUHQW\u0003OLDELOLWLHV\u0003H[FOXGLQJ\u0003FXUUHQW\u0003PDWXULWLHV\u0003RI\u0003ORQJ\u0003WHUP\u0003 ERUURZLQJV\u0003DQG\u0003LQFOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV @ \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0015\u0011\u0013\u0015\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0015\u0011\u0016\u001a\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0015\u0011\u0015\u0013\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0015\u0011\u0015\u0013\u0003 N %DG\u0003GHEWV\u0003WR\u0003DFFRXQW\u0003UHFHLYDEOH\u0003UDWLR\u0003 LQ\u0003WLPHV \u0006 %DG\u0003GHEWV\u0003\u0012\u0003$YHUDJH\u0003WUDGH\u0003UHFHLYDEOHV \u0013 \u0013 \u0013 \u0013 O &XUUHQW\u0003OLDELOLW\\\u0003UDWLR\u0003 LQ\u0003WLPHV &XUUHQW\u0003OLDELOLW\\\u0003\u0012\u00037RWDO\u0003OLDELOLW\\ \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u001a\u0016\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u001a\u0016\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u001a\u0017\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u001a\u0017\u0003 P 7RWDO\u0003GHEW\u0003WR\u0003WRWDO\u0003DVVHWV\u0003 LQ\u0003WLPHV > /RQJ\u0003WHUP\u0003ERUURZLQJ\u0003LQFOXGLQJ\u0003FXUUHQW\u0003PDWXULWLHV\u000f\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV\u0003\u000e\u0003VKRUW\u0003 WHUP\u0003ERUURZLQJ\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV \u0003\u0012\u00037RWDO\u0003DVVHWV @ \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0014\u0018\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0014\u001b\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0014\u0017\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0013\u0011\u0014\u0017\u0003 Q 'HEWRUV\u0003WXUQRYHU\u0003 LQ\u0003WLPHV \u0006 5HYHQXH\u0003IURP\u0003FRQWUDFW\u0003ZLWK\u0003FXVWRPHUV \u0003\u0012\u0003$YHUDJH\u0003WUDGH\u0003UHFHLYDEOHV \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 \u0011\u0015 \u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u001b\u0011\u001a\u001b\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 \u0011\u0019 \u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u001b\u0011\u0018\u001a\u0003 R ,QYHQWRU\\\u0003WXUQRYHU\u0003 LQ\u0003WLPHV \u0006 &RVW\u0003RI\u0003JRRGV\u0003VROG \u0003\u0012\u0003$YHUDJH\u0003LQYHQWRULHV \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u001b\u0011 \u0013\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 \u0011\u0015\u0015\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u001b\u0011\u001a\u001a\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u001b\u0011\u001b\u0016\u0003 S 2SHUDWLQJ\u0003PDUJLQ\u0003 \b > 3URILW\u0003EHIRUH\u0003WD[\u0003\u0010\u0003RWKHU\u0003LQFRPH\u0003\u000e\u0003)LQDQFH\u0003FRVWV\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003OHDVH\u0003 OLDELOLWLHV\u0003\u000e\u0003H[FHSWLRQDO\u0003H[SHQVHV\u0003\u00106KDUH\u0003RI\u0003SURILW\u0012 ORVV \u0003RI\u0003$VVRFLDWHV\u0003DQG\u0003-RLQW\u0003 YHQWXUHV \u0003\u00125HYHQXH\u0003IURP\u0003RSHUDWLRQV@ \u0017\u0011\u001b\b \u0016\u0011 \b \u0019\u0011",
+            "word_count": 207,
+            "character_count": 4319,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0026",
+            "chunk_index": 26,
+            "text": "Q 'HEWRUV\u0003WXUQRYHU\u0003 LQ\u0003WLPHV \u0006 5HYHQXH\u0003IURP\u0003FRQWUDFW\u0003ZLWK\u0003FXVWRPHUV \u0003\u0012\u0003$YHUDJH\u0003WUDGH\u0003UHFHLYDEOHV \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 \u0011\u0015 \u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u001b\u0011\u001a\u001b\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 \u0011\u0019 \u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u001b\u0011\u0018\u001a\u0003 R ,QYHQWRU\\\u0003WXUQRYHU\u0003 LQ\u0003WLPHV \u0006 &RVW\u0003RI\u0003JRRGV\u0003VROG \u0003\u0012\u0003$YHUDJH\u0003LQYHQWRULHV \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u001b\u0011 \u0013\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003 \u0011\u0015\u0015\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u001b\u0011\u001a\u001a\u0003 \u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u0003\u001b\u0011\u001b\u0016\u0003 S 2SHUDWLQJ\u0003PDUJLQ\u0003 \b > 3URILW\u0003EHIRUH\u0003WD[\u0003\u0010\u0003RWKHU\u0003LQFRPH\u0003\u000e\u0003)LQDQFH\u0003FRVWV\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003OHDVH\u0003 OLDELOLWLHV\u0003\u000e\u0003H[FHSWLRQDO\u0003H[SHQVHV\u0003\u00106KDUH\u0003RI\u0003SURILW\u0012 ORVV \u0003RI\u0003$VVRFLDWHV\u0003DQG\u0003-RLQW\u0003 YHQWXUHV \u0003\u00125HYHQXH\u0003IURP\u0003RSHUDWLRQV@ \u0017\u0011\u001b\b \u0016\u0011 \b \u0019\u0011 \b \u0018\u0011\u0015\b T 1HW\u0003SURILW\u0003PDUJLQ\u0003 \b 3URILW\u0003\u0012\u0003 ORVV \u0003IRU\u0003WKH\u0003SHULRG\u0003\u0012\u00035HYHQXH\u0003IURP\u0003RSHUDWLRQV \u0016\u0011\u0014\b \u0015\u0011\u0013\b \u0017\u0011\u0019\b \u0016\u0011\u0015\b \u0017 \u0018 \u0019 \u001a \u001b \u0014\u0013 /DNVK\u00039DDPDQ\u00036HKJDO\u0003 3DQNDM\u00030LWDO 'LUHFWRU :KROH\u0010WLPH\u0003'LUHFWRU\u0003 \u00033UHVLGHQW\u00106$0,/ 'DWH \u0003$XJXVW\u0003\u0013\u0019\u000f\u0003\u0015\u0013\u0015\u0019 3ODFH \u0003+RXVWRQ\u000f\u00038QLWHG\u00036WDWHV \u00033ODFH \u00031RLGD\u0003 7KHVH FRQVROLGDWHG ILQDQFLDO UHVXOWV RI WKH *URXS KDYH EHHQ SUHSDUHG LQ DFFRUGDQFH ZLWK WKH UHFRJQLWLRQ DQG PHDVXUHPHQW SULQFLSOHV SUHVFULEHG LQ ,QGLDQ $FFRXQWLQJ 6WDQGDUGV ,QG $6 DV QRWLILHG E\\ 0LQLVWU\\ RI &RUSRUDWH $IIDLUV SXUVXDQW WR 6HFWLRQ \u0014\u0016\u0016 RI WKH &RPSDQLHV $FW \u0015\u0013\u0014\u0016 UHDG ZLWK UXOH \u0016 RI WKH &RPSDQLHV ,QGLDQ $FFRXQWLQJ 6WDQGDUGV UXOHV\u000f \u0015\u0013\u0014\u0018 DV DPHQGHG DQG LQ WHUPV RI UHJXODWLRQ \u0016\u0016 DQG \u0018\u0015 RI WKH 6(%, /LVWLQJ 2EOLJDWLRQV DQG 'LVFORVXUH 5HTXLUHPHQWV 5HJXODWLRQV\u000f \u0015\u0013\u0014\u0018\u000f 6(%, &LUFXODU 1R\u0011\u0003&,5\u0012&)'\u0012&'0\u0014\u0012\u0017\u0017\u0012\u0015\u0013\u0014 \u0003GDWHG\u00030DUFK\u0003\u0015 \u000f\u0003\u0015\u0013\u0014 \u0003DQG\u0003RWKHU\u0003DFFRXQWLQJ\u0003SULQFLSOHV\u0003JHQHUDOO\\\u0003DFFHSWHG\u0003LQ\u0003,QGLD\u0011 7KH DERYH FRQVROLGDWHG ILQDQFLDO UHVXOWV KDYH EHHQ UHYLHZHG E\\ WKH $XGLW &RPPLWWHH DQG DSSURYHG E\\ WKH %RDUG RI 'LUHFWRUV RI WKH &RPSDQ\\ DW WKHLU PHHWLQJV KHOG RQ $XJXVW\u0003\u0013\u0018\u000f\u0003\u0015\u0013\u0015\u0019\u0003DQG\u0003$XJXVW\u0003\u0013\u0019\u000f\u0003\u0015\u0013\u0015\u0019\u0003UHVSHFWLYHO\\\u0011 $GGLWLRQDO GLVFORVXUH DV SHU 5HJXODWLRQ \u0018\u0015 \u0017 DQG 5HJXODWLRQ \u0018\u0017 \u0016 RI 6HFXULWLHV DQG ([FKDQJH %RDUG RI ,QGLD /LVWLQJ",
+            "word_count": 195,
+            "character_count": 1852,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0027",
+            "chunk_index": 27,
+            "text": "UHYLHZHG E\\ WKH $XGLW &RPPLWWHH DQG DSSURYHG E\\ WKH %RDUG RI 'LUHFWRUV RI WKH &RPSDQ\\ DW WKHLU PHHWLQJV KHOG RQ $XJXVW\u0003\u0013\u0018\u000f\u0003\u0015\u0013\u0015\u0019\u0003DQG\u0003$XJXVW\u0003\u0013\u0019\u000f\u0003\u0015\u0013\u0015\u0019\u0003UHVSHFWLYHO\\\u0011 $GGLWLRQDO GLVFORVXUH DV SHU 5HJXODWLRQ \u0018\u0015 \u0017 DQG 5HJXODWLRQ \u0018\u0017 \u0016 RI 6HFXULWLHV DQG ([FKDQJH %RDUG RI ,QGLD /LVWLQJ 2EOLJDWLRQV DQG 'LVFORVXUH 5HTXLUHPHQWV 5HJXODWLRQV\u000f\u0003\u0015\u0013\u0014\u0018\u0011 \u0006\u00032Q\u0003DQQXDOLVHG\u0003EDVLV 3XUVXDQW\u0003WR\u0003&ODXVH\u0003\u0018\u0015 \u001a \u000f\u0003WKHUH\u0003ZHUH\u0003QR\u0003GHYLDWLRQV\u0003LQ\u0003WKH\u0003XVH\u0003RI\u0003SURFHHGV\u0003RI\u0003LVVXH\u0003RI\u0003OLVWHG\u0003QRQ\u0010FRQYHUWLEOH\u0003GHEHQWXUHV\u0003IURP\u0003WKH\u0003REMHFWV\u0003VWDWHG\u0003LQ\u0003WKH\u0003RIIHU\u0003GRFXPHQW\u0011 \u0003,QFOXGHV\u0003UHYHQXH\u0003DGMXVWHG\u0003XQGHU\u0003,QG\u0003$6\u0003\u0014\u0014\u0018\u0003 SULQFLSDO\u0003YV\u0003DJHQW\u0003FRQVLGHUDWLRQ \u0003DV\u0003JLYHQ\u0003LQ\u0003WKH\u0003WDEOH\u0003EHORZ\u0003VHJPHQW\u0003UHSRUWLQJ\u0011 \u0003,QFOXGHV\u0003LQYHQWRU\\\u0003UHODWLQJ\u0003WR\u0003DJHQF\\\u0003EXVLQHVV\u0003FODVVLILHG\u0003DQG\u0003UHSRUWHG\u0003XQGHU\u0003FXUUHQW\u0003DVVHWV\u0011 K L 3DUWLFXODUV 7KUHH\u0003PRQWKV\u0003HQGHG\u0003 \u00031RW\u0003$SSOLFDEOH\u0003EHLQJ\u0003D\u0003/LVWHG\u0003HQWLW\\\u0003\u0003 6$09$5'+$1$\u0003027+(5621\u0003\u0003,17(51$7,21$/\u0003/,0,7('\u0003 &,1\u0003\u0010\u0003/\u0016\u0018\u0014\u0013\u00190+\u0014 \u001b\u00193/&\u0015\u001b\u0017\u0018\u0014\u0013 5HJG\u0011\u00032IILFH \u00038QLW\u0003\u001a\u0013\u0018\u000f\u0003&\u0003:LQJ\u000f\u000321(\u0003%.&\u000f\u0003*\u0003%ORFN\u000f\u0003%DQGUD\u0003.XUOD\u0003&RPSOH[\u000f\u0003%DQGUD\u0003(DVW\u000f\u00030XPEDL\u0003±\u0003\u0017\u0013\u0013\u0013\u0018\u0014 81$8',7('\u0003&2162/,'$7('\u0003),1$1&,$/\u00035(68/76\u0003)25\u00037+(\u000348$57(5\u0003(1'('\u0003-81(\u0003\u0016\u0013\u000f\u0003\u0015\u0013\u0015\u0019 7KH ILJXUHV RI WKH ODVW TXDUWHU DUH WKH EDODQFLQJ ILJXUHV EHWZHHQ DXGLWHG ILJXUHV LQ UHVSHFW RI WKH IXOO ILQDQFLDO \\HDU DQG WKH XQDXGLWHG SXEOLVKHG \\HDU\u0010WR\u0010GDWH ILJXUHV IRU QLQH PRQWKV\u0003HQGHG\u000f\u0003EHLQJ\u0003WKH\u0003GDWH\u0003RI\u0003WKH\u0003HQG\u0003RI\u0003WKH\u0003WKLUG\u0003TXDUWHU\u0003RI\u0003WKH\u0003ILQDQFLDO\u0003\\HDU\u0003ZKLFK\u0003ZHUH\u0003VXEMHFWHG\u0003WR\u0003OLPLWHG\u0003UHYLHZ\u0011 )LJXUHV\u0003RI\u0003SUHYLRXV\u0003\\HDU\u0003\u0012\u0003SHULRGV\u0003KDYH\u0003EHHQ\u0003UHFODVVLILHG\u0003\u0012\u0003UHJURXSHG\u000f\u0003ZKHUHYHU\u0003QHFHVVDU\\\u0011 ) LQDQFH FRVW FRPSULVHV RI ,QWHUHVW RQ ERUURZLQJV\u000f OHDVH OLDELOLWLHV GHILQHG EHQHILW REOLJDWLRQV IRU HPSOR\\HHV\u000f FRVW LQFXUUHG RQ IDFWRULQJ RI WUDGH UHFHLYDEOHV\u000f LQWHUHVW RQ &RPSXOVRULO\\ &RQYHUWLEOH 'HEHQWXUHV\u000f EDQN FKDUJHV\u000f IRUHLJQ H[FKDQJH GLIIHUHQFHV UHODWHG WR ERUURZLQJ\u000f SURFHVVLQJ DQG FRPPLWPHQW IHH DQG DQ\\ RWKHU LQWHUHVW \u0012 ILQDQFH FKDUJHV\u0011 ,QWHUHVW RQ FRPSXOVRULO\\ &RQYHUWLEOH 'HEHQWXUHV DJJUHJDWLQJ WR ,15 \u0018\u0018\u0011\u0017\u0015 FURUHV\u000f ,15 \u0018\u0016\u0011\u0014\u0015 FURUHV DQG ,15 \u0018\u0017\u0011\u001b\u0014 FURUHV IRU WKH TXDUWHU HQGHG -XQH \u0016\u0013\u000f \u0015\u0013\u0015\u0019\u000f -XQH \u0016\u0013\u000f \u0015\u0013\u0015\u0018 DQG 0DUFK \u0016\u0014\u000f \u0015\u0013\u0015\u0019 DQG ,15 \u0015\u0014\u001b\u0011\u0016\u0017 FURUHV IRU WKH \\HDU HQGHG 0DUFK \u0016\u0014\u000f \u0015\u0013\u0015\u0019 LQFOXGHV DGGLWLRQDO QRQ\u0010FDVK FKDUJH DPRXQWLQJ WR ,15 \u0016\u0014\u0011\u0014\u0013 FURUHV\u000f ,15 \u0015\u001b\u0011\u001b\u0013 FURUHV\u000f ,15 \u0016\u0013\u0011\u001a\u001a FURUHV DQG ,15 \u0014\u0015\u0013\u0011\u001b\u0018 FURUHV IRU WKH UHVSHFWLYH SHULRGV\u0011´ 7KHVH FRVWV DUH UHFRJQLVHG RQ DQ DPRUWLVHG FRVW EDVLV\u000f",
+            "word_count": 214,
+            "character_count": 2264,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0028",
+            "chunk_index": 28,
+            "text": "FURUHV IRU WKH \\HDU HQGHG 0DUFK \u0016\u0014\u000f \u0015\u0013\u0015\u0019 LQFOXGHV DGGLWLRQDO QRQ\u0010FDVK FKDUJH DPRXQWLQJ WR ,15 \u0016\u0014\u0011\u0014\u0013 FURUHV\u000f ,15 \u0015\u001b\u0011\u001b\u0013 FURUHV\u000f ,15 \u0016\u0013\u0011\u001a\u001a FURUHV DQG ,15 \u0014\u0015\u0013\u0011\u001b\u0018 FURUHV IRU WKH UHVSHFWLYH SHULRGV\u0011´ 7KHVH FRVWV DUH UHFRJQLVHG RQ DQ DPRUWLVHG FRVW EDVLV\u000f DV SHU WKH WHUPV RI WKH FRQWUDFW ZKLFK\u0003ZLOO\u0003EH\u0003GXH\u0003IRU\u0003FRQYHUVLRQ\u0003LQWR\u0003HTXLW\\\u0003EHWZHHQ\u00036HSWHPEHU\u0003\u0016\u0013\u000f\u0003\u0015\u0013\u0015\u0019\u0003WR\u00036HSWHPEHU\u0003\u0015\u0013\u000f\u0003\u0015\u0013\u0015\u001a\u0003 L\u0011H\u0011\u0003PDWXULW\\\u0003GDWH \u000f\u0003DV\u0003SHU\u0003WKH\u0003WHUPV\u0003DQG\u0003FRQGLWLRQV\u0003RI\u0003WKH\u0003LVVXH\u0011 7KH &RPSDQ\\ KDV ILOHG WKH UHOHYDQW GLVFORVXUHV DV SHU 6(%, FLUFXODU &LUFXODU 1R\u0011 6(%,\u0012+2\u0012''+6\u0012&,5\u00123\u0012\u0015\u0013\u0015\u0014\u0012\u0019\u0014\u0016 GDWHG $XJXVW \u0014\u0013\u000f \u0015\u0013\u0015\u0014\u000f DV XSGDWHG RQ $SULO \u0014\u0016\u000f \u0015\u0013\u0015\u0015\u000f DSSOLFDEOH\u0003WR\u0003/DUJH\u0003&RUSRUDWH\u0003%RUURZHUV\u0011 7KH *URXS KDV FRPSOHWHG DFTXLVLWLRQ RI UHPDLQLQJ \u0018\u0014\b HTXLW\\ VWDNH LQ 1LVVLQ $GYDQFHG &RDWLQJ ,QGR &R\u0011 3ULYDWH /LPLWHG KHUHLQDIWHU UHIHUUHG WR DV ³1LVVLQ ,QGLD´ RQ $SULO \u0016\u0013\u000f \u0015\u0013\u0015\u0019\u0011 3RVW FRPSOHWLRQ RI WKH WUDQVDFWLRQ\u000f 1LVVLQ ,QGLD KDV EHFRPH LQGLUHFW ZKROO\\ RZQHG VXEVLGLDU\\ RI WKH &RPSDQ\\\u0011 ) LQDQFLDO UHVXOWV RI 1LVVLQ ,QGLD KDYH EHHQ IXOO\\ FRQVROLGDWHG\u0003IRU\u0003SRVW\u0003DFTXLVLWLRQ\u0003SHULRG\u0003LQ\u0003WKLV\u0003FRQVROLGDWHG\u0003ILQDQFLDO\u0003UHVXOW\u0011 6XEVHTXHQW WR TXDUWHU HQGHG -XQH \u0016\u0013\u000f \u0015\u0013\u0015\u0019 WKH *URXS KDV FRPSOHWHG DFTXLVLWLRQ RI D EXVLQHVV LQFOXGLQJ DVVHWV DQG FHUWDLQ UHDO HVWDWH RI 1H[DQV $XWRHOHFWULF *PE+ (OHNWURNRQWDFW *PE+ DQG VKDUHV LQ WKH IRUHLJQ VXEVLGLDULHV RI 1H[DQV DXWRHOHFWULF *PE+ (OHNWURNRQWDFW *PE+ RQ -XO\\ \u0013\u0016\u000f \u0015\u0013\u0015\u0019 DQG E \u001b\u0014\b VWDNH LQ /RQJ\u0003WHUP\u0003ERUURZLQJ\u0003LQFOXGLQJ\u0003FXUUHQW\u0003PDWXULWLHV\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV\u0003\u000e\u0003 VKRUW\u0003WHUP\u0003ERUURZLQJ\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV \u0003\u0012\u00036KDUHKROGHUV\u0003HTXLW\\@ 'HEW\u0003VHUYLFH\u0003FRYHUDJH\u0003UDWLR\u0003 LQ\u0003WLPHV \u0006 > (DUQLQJV\u0003EHIRUH\u0003ILQDQFH\u0003FRVW\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003OHDVH\u0003OLDELOLWLHV\u000f\u0003 GHSUHFLDWLRQ\u0003DQG\u0003DPRUWLVDWLRQ\u000f\u0003GLYLGHQG\u0003LQFRPH\u000f\u0003LQWHUHVW\u0003LQFRPH\u000f\u0003ORVV\u0003RQ\u0003VDOH\u0003RI\u0003 33(\u0003DQG\u0003H[FHSWLRQDO\u0003LWHPV\u0003EXW\u0003DIWHU\u0003WD[ \u0003\u0012\u0003 ) LQDQFH\u0003FRVWV\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003 RQ\u0003OHDVH\u0003OLDELOLWLHV\u0003\u000e\u0003VFKHGXOHG\u0003SULQFLSDO\u0003UHSD\\PHQWV\u0003RI\u0003ORQJ\u0003WHUP\u0003ERUURZLQJ\u0003 GXULQJ\u0003WKH\u0003QH[W\u0003WZHOYH\u0003PRQWKV @ \u0003\u0003\u0003\u0003\u0003\u0003\u00032Q\u00036WDQGDORQH\u0003EDVLV ) LQDQFH FRVW FRPSULVHV RI ,QWHUHVW RQ ERUURZLQJV\u000f",
+            "word_count": 202,
+            "character_count": 1994,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0029",
+            "chunk_index": 29,
+            "text": "RI 1H[DQV DXWRHOHFWULF *PE+ (OHNWURNRQWDFW *PE+ RQ -XO\\ \u0013\u0016\u000f \u0015\u0013\u0015\u0019 DQG E \u001b\u0014\b VWDNH LQ /RQJ\u0003WHUP\u0003ERUURZLQJ\u0003LQFOXGLQJ\u0003FXUUHQW\u0003PDWXULWLHV\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV\u0003\u000e\u0003 VKRUW\u0003WHUP\u0003ERUURZLQJ\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV \u0003\u0012\u00036KDUHKROGHUV\u0003HTXLW\\@ 'HEW\u0003VHUYLFH\u0003FRYHUDJH\u0003UDWLR\u0003 LQ\u0003WLPHV \u0006 > (DUQLQJV\u0003EHIRUH\u0003ILQDQFH\u0003FRVW\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003OHDVH\u0003OLDELOLWLHV\u000f\u0003 GHSUHFLDWLRQ\u0003DQG\u0003DPRUWLVDWLRQ\u000f\u0003GLYLGHQG\u0003LQFRPH\u000f\u0003LQWHUHVW\u0003LQFRPH\u000f\u0003ORVV\u0003RQ\u0003VDOH\u0003RI\u0003 33(\u0003DQG\u0003H[FHSWLRQDO\u0003LWHPV\u0003EXW\u0003DIWHU\u0003WD[ \u0003\u0012\u0003 ) LQDQFH\u0003FRVWV\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003 RQ\u0003OHDVH\u0003OLDELOLWLHV\u0003\u000e\u0003VFKHGXOHG\u0003SULQFLSDO\u0003UHSD\\PHQWV\u0003RI\u0003ORQJ\u0003WHUP\u0003ERUURZLQJ\u0003 GXULQJ\u0003WKH\u0003QH[W\u0003WZHOYH\u0003PRQWKV @ \u0003\u0003\u0003\u0003\u0003\u0003\u00032Q\u00036WDQGDORQH\u0003EDVLV ) LQDQFH FRVW FRPSULVHV RI ,QWHUHVW RQ ERUURZLQJV\u000f OHDVH OLDELOLWLHV GHILQHG EHQHILW REOLJDWLRQV IRU HPSOR\\HHV\u000f LQWHUHVW RQ &RPSXOVRULO\\ &RQYHUWLEOH 'HEHQWXUHV\u000f EDQN FKDUJHV\u000f IRUHLJQ H[FKDQJH GLIIHUHQFHV UHODWHG WR ERUURZLQJ\u000f SURFHVVLQJ DQG FRPPLWPHQW IHH DQG DQ\\ RWKHU LQWHUHVW \u0012 ILQDQFH FKDUJHV\u0011 ,QWHUHVW RQ FRPSXOVRULO\\ &RQYHUWLEOH 'HEHQWXUHV DJJUHJDWLQJ WR ,15 \u0018\u0018\u0011\u0017\u0015 FURUHV\u000f ,15 \u0018\u0016\u0011\u0014\u0015 FURUHV DQG ,15 \u0018\u0017\u0011\u001b\u0014 FURUHV IRU WKH TXDUWHU HQGHG -XQH \u0016\u0013\u000f \u0015\u0013\u0015\u0019\u000f -XQH \u0016\u0013\u000f \u0015\u0013\u0015\u0018 DQG 0DUFK \u0016\u0014\u000f \u0015\u0013\u0015\u0019 DQG ,15 \u0015\u0014\u001b\u0011\u0016\u0017 FURUHV IRU WKH \\HDU HQGHG 0DUFK \u0016\u0014\u000f \u0015\u0013\u0015\u0019 LQFOXGHV DGGLWLRQDO QRQ\u0010FDVK FKDUJH DPRXQWLQJ WR ,15 \u0016\u0014\u0011\u0014\u0013 FURUHV\u000f ,15 \u0015\u001b\u0011\u001b\u0013 FURUHV\u000f ,15 \u0016\u0013\u0011\u001a\u001a FURUHV DQG ,15 \u0014\u0015\u0013\u0011\u001b\u0018 FURUHV IRU WKH UHVSHFWLYH SHULRGV\u0011´ 7KHVH FRVWV DUH UHFRJQLVHG RQ DQ DPRUWLVHG FRVW EDVLV\u000f DV SHU WKH WHUPV RI WKH FRQWUDFW ZKLFK ZLOO EH GXH IRU FRQYHUVLRQ\u0003LQWR\u0003HTXLW\\\u0003EHWZHHQ\u00036HSWHPEHU\u0003\u0016\u0013\u000f\u0003\u0015\u0013\u0015\u0019\u0003WR\u00036HSWHPEHU\u0003\u0015\u0013\u000f\u0003\u0015\u0013\u0015\u001a\u0003 L\u0011H\u0011\u0003PDWXULW\\\u0003GDWH \u000f\u0003DV\u0003SHU\u0003WKH\u0003WHUPV\u0003DQG\u0003FRQGLWLRQV\u0003RI\u0003WKH\u0003LVVXH\u0011 7KH &RPSDQ\\ KDV RSWHG QRW WR GLVFORVH VHJPHQW LQIRUPDWLRQ LQ WKH VWDQGDORQH ILQDQFLDO UHVXOWV DQG GLVFORVH VHJPHQW LQIRUPDWLRQ LQ WKH FRQVROLGDWHG ILQDQFLDO UHVXOWV RQO\\\u0003LQ\u0003DFFRUGDQFH\u0003ZLWK\u0003SDUD\u0003\u0017\u0003RI\u0003,QG\u0003$6\u0003\u0014\u0013\u001b\u0003\u00052SHUDWLQJ\u00036HJPHQWV\u0005\u0003DV\u0003WKH\u0003&RPSDQ\\\u0003SUHVHQWV\u0003FRQVROLGDWHG\u0003ILQDQFLDO\u0003UHVXOWV\u0003DORQJ\u0003ZLWK\u00036WDQGDORQH\u0003ILQDQFLDO\u0003UHVXOWV\u0011 \u0006\u00032Q\u0003DQQXDOLVHG\u0003EDVLV 3XUVXDQW\u0003WR\u0003&ODXVH\u0003\u0018\u0015 \u001a \u000f\u0003WKHUH\u0003ZHUH\u0003QR\u0003GHYLDWLRQV\u0003LQ\u0003WKH\u0003XVH\u0003RI\u0003SURFHHGV\u0003RI\u0003LVVXH\u0003RI\u0003OLVWHG\u0003QRQ\u0010FRQYHUWLEOH\u0003GHEHQWXUHV\u0003IURP\u0003WKH\u0003REMHFWV\u0003VWDWHG\u0003LQ\u0003WKH\u0003RIIHU\u0003GRFXPHQW\u0011 \u0003,QFOXGHV\u0003UHYHQXH\u0003DGMXVWHG\u0003XQGHU\u0003,QG\u0003$6\u0003\u0014\u0014\u0018\u0003 SULQFLSDO\u0003YV\u0003DJHQW\u0003FRQVLGHUDWLRQ \u0011 2SHUDWLQJ\u0003PDUJLQ\u0003 \b > 3URILW\u0003EHIRUH\u0003WD[\u0003\u0010\u0003RWKHU\u0003LQFRPH\u0003\u000e\u0003)LQDQFH\u0003FRVWV\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003 OHDVH\u0003OLDELOLWLHV\u0003\u000e\u0003H[FHSWLRQDO\u0003H[SHQVHV \u0003\u00125HYHQXH\u0003IURP\u0003RSHUDWLRQV@ 1HW\u0003SURILW\u0003PDUJLQ\u0003 \b 3URILW\u0003\u0012\u0003 ORVV \u0003IRU\u0003WKH\u0003SHULRG\u0003\u0012\u00035HYHQXH\u0003IURP\u0003RSHUDWLRQV ,QYHQWRU\\\u0003WXUQRYHU\u0003 LQ\u0003WLPHV \u0006 &RVW\u0003RI\u0003JRRGV\u0003VROG \u0003\u0012\u0003$YHUDJH\u0003LQYHQWRULHV\u0003 K %DG\u0003GHEWV\u0003WR\u0003DFFRXQW\u0003UHFHLYDEOH\u0003UDWLR\u0003 LQ\u0003WLPHV",
+            "word_count": 210,
+            "character_count": 2568,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0030",
+            "chunk_index": 30,
+            "text": "WKH VWDQGDORQH ILQDQFLDO UHVXOWV DQG GLVFORVH VHJPHQW LQIRUPDWLRQ LQ WKH FRQVROLGDWHG ILQDQFLDO UHVXOWV RQO\\\u0003LQ\u0003DFFRUGDQFH\u0003ZLWK\u0003SDUD\u0003\u0017\u0003RI\u0003,QG\u0003$6\u0003\u0014\u0013\u001b\u0003\u00052SHUDWLQJ\u00036HJPHQWV\u0005\u0003DV\u0003WKH\u0003&RPSDQ\\\u0003SUHVHQWV\u0003FRQVROLGDWHG\u0003ILQDQFLDO\u0003UHVXOWV\u0003DORQJ\u0003ZLWK\u00036WDQGDORQH\u0003ILQDQFLDO\u0003UHVXOWV\u0011 \u0006\u00032Q\u0003DQQXDOLVHG\u0003EDVLV 3XUVXDQW\u0003WR\u0003&ODXVH\u0003\u0018\u0015 \u001a \u000f\u0003WKHUH\u0003ZHUH\u0003QR\u0003GHYLDWLRQV\u0003LQ\u0003WKH\u0003XVH\u0003RI\u0003SURFHHGV\u0003RI\u0003LVVXH\u0003RI\u0003OLVWHG\u0003QRQ\u0010FRQYHUWLEOH\u0003GHEHQWXUHV\u0003IURP\u0003WKH\u0003REMHFWV\u0003VWDWHG\u0003LQ\u0003WKH\u0003RIIHU\u0003GRFXPHQW\u0011 \u0003,QFOXGHV\u0003UHYHQXH\u0003DGMXVWHG\u0003XQGHU\u0003,QG\u0003$6\u0003\u0014\u0014\u0018\u0003 SULQFLSDO\u0003YV\u0003DJHQW\u0003FRQVLGHUDWLRQ \u0011 2SHUDWLQJ\u0003PDUJLQ\u0003 \b > 3URILW\u0003EHIRUH\u0003WD[\u0003\u0010\u0003RWKHU\u0003LQFRPH\u0003\u000e\u0003)LQDQFH\u0003FRVWV\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003 OHDVH\u0003OLDELOLWLHV\u0003\u000e\u0003H[FHSWLRQDO\u0003H[SHQVHV \u0003\u00125HYHQXH\u0003IURP\u0003RSHUDWLRQV@ 1HW\u0003SURILW\u0003PDUJLQ\u0003 \b 3URILW\u0003\u0012\u0003 ORVV \u0003IRU\u0003WKH\u0003SHULRG\u0003\u0012\u00035HYHQXH\u0003IURP\u0003RSHUDWLRQV ,QYHQWRU\\\u0003WXUQRYHU\u0003 LQ\u0003WLPHV \u0006 &RVW\u0003RI\u0003JRRGV\u0003VROG \u0003\u0012\u0003$YHUDJH\u0003LQYHQWRULHV\u0003 K %DG\u0003GHEWV\u0003WR\u0003DFFRXQW\u0003UHFHLYDEOH\u0003UDWLR\u0003 LQ\u0003WLPHV \u0003 QRW\u0003DQQXDOLVHG %DG\u0003GHEWV\u0003\u0012\u0003$YHUDJH\u0003WUDGH\u0003UHFHLYDEOHV /RQJ\u0003WHUP\u0003GHEW\u0003WR\u0003ZRUNLQJ\u0003FDSLWDO\u0003 LQ\u0003WLPHV >/RQJ\u0003WHUP\u0003ERUURZLQJV\u0003LQFOXGLQJ\u0003FXUUHQW\u0003PDWXULWLHV\u000f\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV\u0003 \u0012 &XUUHQW\u0003DVVHWV\u0003\u0010\u0003FXUUHQW\u0003OLDELOLWLHV\u0003H[FOXGLQJ\u0003FXUUHQW\u0003PDWXULWLHV\u0003RI\u0003ORQJ\u0003WHUP\u0003 ERUURZLQJV\u0003DQG\u0003LQFOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV @ 1HW\u0003ZRUWK\u0003 ,15\u0003LQ\u0003&URUHV (TXLW\\\u0003DWWULEXWDEOH\u0003WR\u0003RZQHUV\u0003RI\u0003WKH\u0003&RPSDQ\\\u0003\u0010\u0003RWKHU\u0003UHVHUYHV\u0003\u0010\u0003UHVHUYH\u0003RQ\u0003 DPDOJDPDWLRQ\u0003\u0010\u0003FDSLWDO\u0003UHVHUYH 3URILW\u0003\u0012\u0003 ORVV \u0003IRU\u0003WKH\u0003SHULRG\u0003 ,15\u0003LQ\u0003&URUHV %DVLF\u0003 \u0003GLOXWHG\u0003HDUQLQJV\u0003SHU\u0003VKDUH\u0003 QRW\u0003DQQXDOLVHG 'HEHQWXUH\u0003UHGHPSWLRQ\u0003UHVHUYH \u00031RW\u0003$SSOLFDEOH\u0003EHLQJ\u0003D\u0003/LVWHG\u0003HQWLW\\\u0003\u0003 6$09$5'+$1$\u0003027+(5621\u0003\u0003,17(51$7,21$/\u0003/,0,7(' 7KUHH\u0003PRQWKV\u0003HQGHG\u0003 $GGLWLRQDO\u0003GLVFORVXUH\u0003DV\u0003SHU\u00035HJXODWLRQ\u0003\u0018\u0015 \u0017 \u0003DQG\u0003\u0018\u0017 \u0016 \u0003RI\u00036HFXULWLHV\u0003DQG\u0003([FKDQJH\u0003%RDUG\u0003RI\u0003,QGLD\u0003 /LVWLQJ\u00032EOLJDWLRQV\u0003DQG\u0003'LVFORVXUH\u00035HTXLUHPHQWV \u00035HJXODWLRQV\u000f\u0003\u0015\u0013\u0014\u0018\u0011 7KHVH VWDQGDORQH ILQDQFLDO UHVXOWV RI WKH &RPSDQ\\ KDYH EHHQ SUHSDUHG LQ DFFRUGDQFH ZLWK WKH UHFRJQLWLRQ DQG PHDVXUHPHQW SULQFLSOHV SUHVFULEHG LQ ,QGLDQ $FFRXQWLQJ 6WDQGDUGV ,QG $6 DV QRWLILHG E\\ 0LQLVWU\\ RI &RUSRUDWH $IIDLUV SXUVXDQW WR 6HFWLRQ \u0014\u0016\u0016 RI WKH &RPSDQLHV $FW \u0015\u0013\u0014\u0016 UHDG ZLWK UXOH \u0016 RI WKH &RPSDQLHV ,QGLDQ $FFRXQWLQJ 6WDQGDUGV UXOHV\u000f \u0015\u0013\u0014\u0018 DV DPHQGHG DQG LQ WHUPV RI UHJXODWLRQ \u0016\u0016 DQG \u0018\u0015 RI WKH 6(%, /LVWLQJ 2EOLJDWLRQV DQG 'LVFORVXUH 5HTXLUHPHQWV 5HJXODWLRQV\u000f \u0015\u0013\u0014\u0018\u000f 6(%, &LUFXODU\u00031R\u0011\u0003&,5\u0012&)'\u0012&'0\u0014\u0012\u0017\u0017\u0012\u0015\u0013\u0014 \u0003GDWHG\u00030DUFK\u0003\u0015 \u000f\u0003\u0015\u0013\u0014 \u0003DQG\u0003RWKHU\u0003DFFRXQWLQJ\u0003SULQFLSOHV\u0003JHQHUDOO\\\u0003DFFHSWHG\u0003LQ\u0003,QGLD\u0011 5HJG\u0011\u00032IILFH \u00038QLW\u0003\u001a\u0013\u0018\u000f\u0003&\u0003:LQJ\u000f\u000321(\u0003%.&\u000f\u0003*\u0003%ORFN\u000f\u0003%DQGUD\u0003.XUOD\u0003&RPSOH[\u000f\u0003%DQGUD\u0003(DVW\u000f\u00030XPEDL\u0003±\u0003\u0017\u0013\u0013\u0013\u0018\u0014 81$8',7('\u000367$1'$/21(\u0003),1$1&,$/\u00035(68/76\u0003)25\u00037+(\u000348$57(5\u0003(1'('\u0003-81(\u0003\u0016\u0013\u000f\u0003\u0015\u0013\u0015\u0019 &,1\u0003\u0010\u0003/\u0016\u0018\u0014\u0013\u00190+\u0014 \u001b\u00193/&\u0015\u001b\u0017\u0018\u0014\u0013 7KH DERYH VWDQGDORQH ILQDQFLDO UHVXOWV KDYH EHHQ UHYLHZHG E\\ WKH $XGLW &RPPLWWHH DQG DSSURYHG E\\ WKH %RDUG RI 'LUHFWRUV RI WKH &RPSDQ\\ DW WKHLU PHHWLQJV KHOG RQ $XJXVW\u0003\u0013\u0018\u000f\u0003\u0015\u0013\u0015\u0019\u0003DQG\u0003$XJXVW\u0003\u0013\u0019\u000f\u0003\u0015\u0013\u0015\u0019\u0003UHVSHFWLYHO\\\u0011 \u0003\u0003\u0003\u0003\u0003\u0003\u00032Q\u0003&RQVROLGDWHG\u0003EDVLV\u0003 5HIHU\u0003QRWH\u0003WR\u0003WKH\u0003FRQVROLGDWHG\u0003ILQDQFLDO\u0003UHVXOWV\u0003IRU\u0003 UDWLR 3DUWLFXODUV )LJXUHV\u0003RI\u0003SUHYLRXV\u0003\\HDU\u0003\u0012\u0003SHULRGV\u0003KDYH\u0003EHHQ\u0003UHFODVVLILHG\u0003\u0012\u0003UHJURXSHG\u000f\u0003ZKHUHYHU\u0003QHFHVVDU\\\u0011 'HEWRUV\u0003WXUQRYHU\u0003 LQ\u0003WLPHV \u0006 5HYHQXH\u0003IURP\u0003FRQWUDFW\u0003ZLWK\u0003FXVWRPHUV \u0003\u0003\u0012\u0003$YHUDJH\u0003WUDGH\u0003UHFHLYDEOHV &XUUHQW\u0003UDWLR\u0003 LQ\u0003WLPHV >&XUUHQW\u0003DVVHWV\u0003\u0012 \u0003&XUUHQW\u0003OLDELOLWLHV\u0003\u0010\u0003FXUUHQW\u0003PDWXULWLHV\u0003RI\u0003ORQJ\u0003WHUP\u0003ERUURZLQJV @ &XUUHQW\u0003OLDELOLW\\\u0003UDWLR\u0003 LQ\u0003WLPHV &XUUHQW\u0003OLDELOLW\\\u0003\u0012\u00037RWDO\u0003OLDELOLW\\ 7RWDO\u0003GHEW\u0003WR\u0003WRWDO\u0003DVVHWV\u0003 LQ\u0003WLPHV > /RQJ\u0003WHUP\u0003ERUURZLQJ\u0003LQFOXGLQJ\u0003FXUUHQW\u0003PDWXULWLHV\u000f\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV\u0003\u000e\u0003 VKRUW\u0003WHUP\u0003ERUURZLQJ\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV \u0003\u0012\u00037RWDO\u0003DVVHWV @ ,QWHUHVW\u0003VHUYLFH\u0003FRYHUDJH\u0003UDWLR\u0003 LQ\u0003WLPHV > (DUQLQJV\u0003EHIRUH\u0003ILQDQFH\u0003FRVW\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003OHDVH\u0003OLDELOLWLHV\u000f\u0003 GHSUHFLDWLRQ\u0003DQG\u0003DPRUWLVDWLRQ\u000f\u0003GLYLGHQG\u0003LQFRPH\u000f\u0003LQWHUHVW\u0003LQFRPH\u000f\u0003ORVV\u0003RQ\u0003VDOH\u0003RI\u0003 33(\u000f\u00036KDUH\u0003RI\u0003SURILW\u0012 ORVV \u0003RI\u0003$VVRFLDWHV\u0003DQG\u0003-RLQW\u0003YHQWXUHV\u0003DQG\u0003H[FHSWLRQDO\u0003 LWHPV\u0003EXW\u0003DIWHU\u0003WD[ \u0003\u0012\u0003 )LQDQFH\u0003FRVWV\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003OHDVH\u0003OLDELOLWLHV @",
+            "word_count": 220,
+            "character_count": 3773,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        },
+        {
+            "chunk_id": "pdf_SAMIL-Unaudited-Financial-Results-for-Q1FY27_chunk_0031",
+            "chunk_index": 31,
+            "text": "KHOG RQ $XJXVW\u0003\u0013\u0018\u000f\u0003\u0015\u0013\u0015\u0019\u0003DQG\u0003$XJXVW\u0003\u0013\u0019\u000f\u0003\u0015\u0013\u0015\u0019\u0003UHVSHFWLYHO\\\u0011 \u0003\u0003\u0003\u0003\u0003\u0003\u00032Q\u0003&RQVROLGDWHG\u0003EDVLV\u0003 5HIHU\u0003QRWH\u0003WR\u0003WKH\u0003FRQVROLGDWHG\u0003ILQDQFLDO\u0003UHVXOWV\u0003IRU\u0003 UDWLR 3DUWLFXODUV )LJXUHV\u0003RI\u0003SUHYLRXV\u0003\\HDU\u0003\u0012\u0003SHULRGV\u0003KDYH\u0003EHHQ\u0003UHFODVVLILHG\u0003\u0012\u0003UHJURXSHG\u000f\u0003ZKHUHYHU\u0003QHFHVVDU\\\u0011 'HEWRUV\u0003WXUQRYHU\u0003 LQ\u0003WLPHV \u0006 5HYHQXH\u0003IURP\u0003FRQWUDFW\u0003ZLWK\u0003FXVWRPHUV \u0003\u0003\u0012\u0003$YHUDJH\u0003WUDGH\u0003UHFHLYDEOHV &XUUHQW\u0003UDWLR\u0003 LQ\u0003WLPHV >&XUUHQW\u0003DVVHWV\u0003\u0012 \u0003&XUUHQW\u0003OLDELOLWLHV\u0003\u0010\u0003FXUUHQW\u0003PDWXULWLHV\u0003RI\u0003ORQJ\u0003WHUP\u0003ERUURZLQJV @ &XUUHQW\u0003OLDELOLW\\\u0003UDWLR\u0003 LQ\u0003WLPHV &XUUHQW\u0003OLDELOLW\\\u0003\u0012\u00037RWDO\u0003OLDELOLW\\ 7RWDO\u0003GHEW\u0003WR\u0003WRWDO\u0003DVVHWV\u0003 LQ\u0003WLPHV > /RQJ\u0003WHUP\u0003ERUURZLQJ\u0003LQFOXGLQJ\u0003FXUUHQW\u0003PDWXULWLHV\u000f\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV\u0003\u000e\u0003 VKRUW\u0003WHUP\u0003ERUURZLQJ\u0003H[FOXGLQJ\u0003OHDVH\u0003OLDELOLWLHV \u0003\u0012\u00037RWDO\u0003DVVHWV @ ,QWHUHVW\u0003VHUYLFH\u0003FRYHUDJH\u0003UDWLR\u0003 LQ\u0003WLPHV > (DUQLQJV\u0003EHIRUH\u0003ILQDQFH\u0003FRVW\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003OHDVH\u0003OLDELOLWLHV\u000f\u0003 GHSUHFLDWLRQ\u0003DQG\u0003DPRUWLVDWLRQ\u000f\u0003GLYLGHQG\u0003LQFRPH\u000f\u0003LQWHUHVW\u0003LQFRPH\u000f\u0003ORVV\u0003RQ\u0003VDOH\u0003RI\u0003 33(\u000f\u00036KDUH\u0003RI\u0003SURILW\u0012 ORVV \u0003RI\u0003$VVRFLDWHV\u0003DQG\u0003-RLQW\u0003YHQWXUHV\u0003DQG\u0003H[FHSWLRQDO\u0003 LWHPV\u0003EXW\u0003DIWHU\u0003WD[ \u0003\u0012\u0003 )LQDQFH\u0003FRVWV\u0003RWKHU\u0003WKDQ\u0003ILQDQFH\u0003FRVW\u0003RQ\u0003OHDVH\u0003OLDELOLWLHV @ 6HFXULW\\\u0003FRYHU\u0003IRU\u0003WKH\u0003VHFXUHG\u00031&'V\u0003LVVXHG Pankaj Mital Digitally signed by Pankaj Mital Date: 2026.08.06 09:42:44 +05'30' LAKSH VAAMAN SEHGAL Digitally signed by LAKSH VAAMAN SEHGAL Date: 2026.08.06 09:44:57 +05'30'",
+            "word_count": 65,
+            "character_count": 1295,
+            "metadata": {
+                "source_file": "SAMIL-Unaudited-Financial-Results-for-Q1FY27.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
+                "keywords": [
+                    {
+                        "keyword": "limited",
+                        "score": 0.3572
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.2601
+                    },
+                    {
+                        "keyword": "de",
+                        "score": 0.2292
+                    },
+                    {
+                        "keyword": "wkh",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "smr",
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "ri",
+                        "score": 0.163
+                    },
+                    {
+                        "keyword": "dqg",
+                        "score": 0.1528
+                    },
+                    {
+                        "keyword": "limited motherson",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "pkc",
+                        "score": 0.1273
+                    },
+                    {
+                        "keyword": "sas",
+                        "score": 0.1238
+                    },
+                    {
+                        "keyword": "smr automotive",
+                        "score": 0.1222
+                    },
+                    {
+                        "keyword": "holding",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "samvardhana motherson",
+                        "score": 0.1068
+                    },
+                    {
+                        "keyword": "samvardhana",
+                        "score": 0.1068
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:11.739186"
+            }
+        }
+    ]
+}

@@ -1,0 +1,395 @@
+{
+    "document_metadata": {
+        "source_file": "company_business-divisions.json",
+        "source_type": "website",
+        "title": "Business Divisions - Motherson Group",
+        "source_url": "https://www.motherson.com/company/business-divisions",
+        "chunk_count": 5,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-23T15:45:14.295570"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_company_business-divisions_chunk_0001",
+            "chunk_index": 1,
+            "text": "Business Divisions - Motherson Group AI Search menu Business Divisions Motherson Group serves its customers with multiple products and services through its 13 business divisions. With the support of the customers, these divisions continue to grow stronger and become more diverse. helping Motherson move closer to its Vision of being a globally preferred sustainable solutions provider. The three major divisions of the group are Wiring Harness, Vision Systems and Modules and Polymer Products, which contribute significantly to the group’s revenues. Below are the 13 business divisions of Motherson. Wiring Harness The Wiring Harness division of Motherson is a full-service system supplier with complete in-house design, development and manufacturing capability. It is one of the most vertically integrated business divisions with a product range promoting technological advancement across the automotive and non-automotive sectors it supplies to. Vision Systems Motherson is one of the leading global suppliers of vision systems to the automotive industry, and the product range includes interior mirrors, exterior mirrors and camera-based detection, which it supplies to almost all major OEMs. Vision Systems is aided by strong vertical integration and provides full-service solutions to its customers. Modules & Polymer Products The division encompasses the largest business line in Motherson.",
+            "word_count": 200,
+            "character_count": 1397,
+            "metadata": {
+                "source_file": "company_business-divisions.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions",
+                "title": "Business Divisions - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "division",
+                        "score": 0.4483
+                    },
+                    {
+                        "keyword": "supply",
+                        "score": 0.1754
+                    },
+                    {
+                        "keyword": "product",
+                        "score": 0.1709
+                    },
+                    {
+                        "keyword": "industry",
+                        "score": 0.1709
+                    },
+                    {
+                        "keyword": "cookie",
+                        "score": 0.1481
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1347
+                    },
+                    {
+                        "keyword": "solution",
+                        "score": 0.1212
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "service",
+                        "score": 0.1196
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1196
+                    },
+                    {
+                        "keyword": "module",
+                        "score": 0.1129
+                    },
+                    {
+                        "keyword": "division motherson",
+                        "score": 0.1078
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.0969
+                    },
+                    {
+                        "keyword": "automotive industry",
+                        "score": 0.0904
+                    },
+                    {
+                        "keyword": "capability",
+                        "score": 0.0904
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:07.056002"
+            }
+        },
+        {
+            "chunk_id": "website_company_business-divisions_chunk_0002",
+            "chunk_index": 2,
+            "text": "mirrors and camera-based detection, which it supplies to almost all major OEMs. Vision Systems is aided by strong vertical integration and provides full-service solutions to its customers. Modules & Polymer Products The division encompasses the largest business line in Motherson. It develops and produces a highly diversified product range from simple plastic parts to highly integrated systems and modules, supplying to OEMs globally. The group also exhibits capabilities in mould design and tooling. Integrated Assemblies The division specialises in integrated premium module assembly and delivery solutions for the automotive industry. As a prominent global provider of services for the automotive industry, we work closely with customers and hold a leading position as a cockpit module integrator. With advanced technical expertise, the division upholds high-quality standards and aligns with the industry’s electrification transition. Vehicle Systems The division delivers precision-engineered metal components and assemblies that enhance vehicle performance, safety, energy efficiency and emissions control. With expertise spanning exhaust systems, brake discs, drive systems and motor components for electrified vehicles, it supports global OEMs across the evolving mobility ecosystem. Elastomers The Elastomers division supplies a wide range of elastomer-based solutions and products to a spectrum of industries, including automotive, medical, home appliances, and general industrial applications. The in-house rubber mixing facilities guarantee extensive technical capabilities in the formulation and development of rubber compounds.",
+            "word_count": 220,
+            "character_count": 1643,
+            "metadata": {
+                "source_file": "company_business-divisions.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions",
+                "title": "Business Divisions - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "division",
+                        "score": 0.4483
+                    },
+                    {
+                        "keyword": "supply",
+                        "score": 0.1754
+                    },
+                    {
+                        "keyword": "product",
+                        "score": 0.1709
+                    },
+                    {
+                        "keyword": "industry",
+                        "score": 0.1709
+                    },
+                    {
+                        "keyword": "cookie",
+                        "score": 0.1481
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1347
+                    },
+                    {
+                        "keyword": "solution",
+                        "score": 0.1212
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "service",
+                        "score": 0.1196
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1196
+                    },
+                    {
+                        "keyword": "module",
+                        "score": 0.1129
+                    },
+                    {
+                        "keyword": "division motherson",
+                        "score": 0.1078
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.0969
+                    },
+                    {
+                        "keyword": "automotive industry",
+                        "score": 0.0904
+                    },
+                    {
+                        "keyword": "capability",
+                        "score": 0.0904
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:07.056002"
+            }
+        },
+        {
+            "chunk_id": "website_company_business-divisions_chunk_0003",
+            "chunk_index": 3,
+            "text": "supplies a wide range of elastomer-based solutions and products to a spectrum of industries, including automotive, medical, home appliances, and general industrial applications. The in-house rubber mixing facilities guarantee extensive technical capabilities in the formulation and development of rubber compounds. Lighting & Electronics The division consists of a spectrum of businesses that focus on OEM supplies and also do business through direct channels. The product portfolio includes exterior lighting and electronics, passenger car HVAC & compressors, body control module, struts, shock absorbers and products for backward integration. The division also engages in the area of direct B2B supply Precision Metals & Modules The division is a full system solutions provider for any metal processing, including integration of higher-level assembly. It offers an array of products in precision machining; modules like cabins for off-highway vehicles and HVAC systems; body parts, and process equipment to a wide spectrum of industries Technology & Industrial Solutions The division focuses on technology, engineering, and manufacturing solutions. It sustains the digital foundation of the group’s global operations. It also caters to external clients from different industries globally. This division has a futuristic approach to understanding industry trends and providing solutions. The division has also forayed into telematics.",
+            "word_count": 201,
+            "character_count": 1435,
+            "metadata": {
+                "source_file": "company_business-divisions.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions",
+                "title": "Business Divisions - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "division",
+                        "score": 0.4483
+                    },
+                    {
+                        "keyword": "supply",
+                        "score": 0.1754
+                    },
+                    {
+                        "keyword": "product",
+                        "score": 0.1709
+                    },
+                    {
+                        "keyword": "industry",
+                        "score": 0.1709
+                    },
+                    {
+                        "keyword": "cookie",
+                        "score": 0.1481
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1347
+                    },
+                    {
+                        "keyword": "solution",
+                        "score": 0.1212
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "service",
+                        "score": 0.1196
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1196
+                    },
+                    {
+                        "keyword": "module",
+                        "score": 0.1129
+                    },
+                    {
+                        "keyword": "division motherson",
+                        "score": 0.1078
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.0969
+                    },
+                    {
+                        "keyword": "automotive industry",
+                        "score": 0.0904
+                    },
+                    {
+                        "keyword": "capability",
+                        "score": 0.0904
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:07.056002"
+            }
+        },
+        {
+            "chunk_id": "website_company_business-divisions_chunk_0004",
+            "chunk_index": 4,
+            "text": "It sustains the digital foundation of the group’s global operations. It also caters to external clients from different industries globally. This division has a futuristic approach to understanding industry trends and providing solutions. The division has also forayed into telematics. Logistics Solutions The Logistics Solutions division of Motherson aims to bring in efficiency, technology and specialisation in the automotive supply chain. It deals with the logistics of finished vehicles in both the groups’ internal supply chain as well as for external customers. Aerospace The Aerospace division of Motherson brings the current capabilities of the group in areas such as wiring harnesses and plastics into the aerospace industry by providing integrated solutions. The division is simultaneously engaged in developing new products in order to increase its foothold in this segment. Health & Medical The division is driven by its purpose of positively impacting lives globally by helping people become healthy and stay healthy. The division works towards realising this by providing products, solutions and services that help people manage and improve their health and enable people to access affordable care of the highest quality Services The division consists of businesses that engage in direct sales and services to end customers and support their manufacturing operations.",
+            "word_count": 204,
+            "character_count": 1381,
+            "metadata": {
+                "source_file": "company_business-divisions.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions",
+                "title": "Business Divisions - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "division",
+                        "score": 0.4483
+                    },
+                    {
+                        "keyword": "supply",
+                        "score": 0.1754
+                    },
+                    {
+                        "keyword": "product",
+                        "score": 0.1709
+                    },
+                    {
+                        "keyword": "industry",
+                        "score": 0.1709
+                    },
+                    {
+                        "keyword": "cookie",
+                        "score": 0.1481
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1347
+                    },
+                    {
+                        "keyword": "solution",
+                        "score": 0.1212
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "service",
+                        "score": 0.1196
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1196
+                    },
+                    {
+                        "keyword": "module",
+                        "score": 0.1129
+                    },
+                    {
+                        "keyword": "division motherson",
+                        "score": 0.1078
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.0969
+                    },
+                    {
+                        "keyword": "automotive industry",
+                        "score": 0.0904
+                    },
+                    {
+                        "keyword": "capability",
+                        "score": 0.0904
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:07.056002"
+            }
+        },
+        {
+            "chunk_id": "website_company_business-divisions_chunk_0005",
+            "chunk_index": 5,
+            "text": "that help people manage and improve their health and enable people to access affordable care of the highest quality Services The division consists of businesses that engage in direct sales and services to end customers and support their manufacturing operations. The business portfolio includes an industrial park, manufacturing engineering, consultation, project management and turnkey supplies to the automotive industry ✕ × We use functional, analytical and third-party cookies to ensure that this website functions optimally. Learn more about our cookie policy Allow cookies Change cookie settings close Cookies on this website We place functional cookies in order for this website to function properly and analytical cookies with which we can measure the use of the website. These cookies do not use personal data. Give your consent below for cookies that do process personal data. Learn more about our cookie policy I want Google Maps Yes No This allows you to use Google Maps on this website and allows the placement of cookies by Google Maps, this platform can follow you and use your internet behavior for other purposes. I allow Analytics Tools Yes No This allows us to analyze the use of our website. This does not include any personal data and cannot identify you on third-party websites - including those of analytics providers Save",
+            "word_count": 215,
+            "character_count": 1345,
+            "metadata": {
+                "source_file": "company_business-divisions.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions",
+                "title": "Business Divisions - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "division",
+                        "score": 0.4483
+                    },
+                    {
+                        "keyword": "supply",
+                        "score": 0.1754
+                    },
+                    {
+                        "keyword": "product",
+                        "score": 0.1709
+                    },
+                    {
+                        "keyword": "industry",
+                        "score": 0.1709
+                    },
+                    {
+                        "keyword": "cookie",
+                        "score": 0.1481
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1347
+                    },
+                    {
+                        "keyword": "solution",
+                        "score": 0.1212
+                    },
+                    {
+                        "keyword": "automotive",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "service",
+                        "score": 0.1196
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1196
+                    },
+                    {
+                        "keyword": "module",
+                        "score": 0.1129
+                    },
+                    {
+                        "keyword": "division motherson",
+                        "score": 0.1078
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.0969
+                    },
+                    {
+                        "keyword": "automotive industry",
+                        "score": 0.0904
+                    },
+                    {
+                        "keyword": "capability",
+                        "score": 0.0904
+                    }
+                ],
+                "processed_at": "2026-12-23T15:45:07.056002"
+            }
+        }
+    ]
+}
