@@ -1,4 +1,3 @@
-
 import pymupdf
 from pathlib import Path
 

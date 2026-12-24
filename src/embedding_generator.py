@@ -1,4 +1,3 @@
-
 import json
 from pathlib import Path
 from datetime import datetime
@@ -6,7 +5,6 @@ from datetime import datetime
 import faiss
 import numpy as np
 from sentence_transformers import SentenceTransformer
-
 
 class EmbeddingGenerator:
 
