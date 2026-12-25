@@ -1,0 +1,532 @@
+{
+    "metadata": {
+        "source_file": "company_partnerships.json",
+        "source_type": "website",
+        "source_url": "https://www.motherson.com/company/partnerships",
+        "title": "Partnerships - Motherson Group",
+        "processed_at": "2026-12-25T11:02:36.440010"
+    },
+    "processed_text": "Partnerships Motherson believes in the power of collaborations. We have a strong track record when it comes to forming partnerships. Over the years, Motherson has forged long term collaborations with global technology leaders for different products, technologies and customer requirements. The power of collaborating It all started with Sumitomo, a joint venture that we formed over three decades ago and is still existing. Today, Motherson is working together with partners from different countries. These partnerships operate across various business divisions, products and technologies, and cater to a broad variety of customer needs. An important precondition for the success of our joint ventures is to ensure that Motherson and its partners are complementary to each other. Also, our collaborations always need to be mutually beneficial. Each partner brings specialised knowledge and methodologies, and the latest technologies and products, to help our customers maintain their competitive edge. In turn, our partners benefit from our substantial network of manufacturing capabilities, customers, technologies and know-how. Working together with our partners, we consistently create products and offer services fulfilling and catering to the present and emerging needs of our customers. We have been very fortunate with our collaborators and are very grateful for everything we have learned from them.",
+    "sentences": [
+        "Partnerships Motherson believes in the power of collaborations.",
+        "We have a strong track record when it comes to forming partnerships.",
+        "Over the years, Motherson has forged long term collaborations with global technology leaders for different products, technologies and customer requirements.",
+        "The power of collaborating It all started with Sumitomo, a joint venture that we formed over three decades ago and is still existing.",
+        "Today, Motherson is working together with partners from different countries.",
+        "These partnerships operate across various business divisions, products and technologies, and cater to a broad variety of customer needs.",
+        "An important precondition for the success of our joint ventures is to ensure that Motherson and its partners are complementary to each other.",
+        "Also, our collaborations always need to be mutually beneficial.",
+        "Each partner brings specialised knowledge and methodologies, and the latest technologies and products, to help our customers maintain their competitive edge.",
+        "In turn, our partners benefit from our substantial network of manufacturing capabilities, customers, technologies and know-how.",
+        "Working together with our partners, we consistently create products and offer services fulfilling and catering to the present and emerging needs of our customers.",
+        "We have been very fortunate with our collaborators and are very grateful for everything we have learned from them."
+    ],
+    "tokens": [
+        "Partnerships",
+        "Motherson",
+        "believes",
+        "in",
+        "the",
+        "power",
+        "of",
+        "collaborations",
+        "We",
+        "have",
+        "a",
+        "strong",
+        "track",
+        "record",
+        "when",
+        "it",
+        "comes",
+        "to",
+        "forming",
+        "partnerships",
+        "Over",
+        "the",
+        "years",
+        "Motherson",
+        "has",
+        "forged",
+        "long",
+        "term",
+        "collaborations",
+        "with",
+        "global",
+        "technology",
+        "leaders",
+        "for",
+        "different",
+        "products",
+        "technologies",
+        "and",
+        "customer",
+        "requirements",
+        "The",
+        "power",
+        "of",
+        "collaborating",
+        "It",
+        "all",
+        "started",
+        "with",
+        "Sumitomo",
+        "a",
+        "joint",
+        "venture",
+        "that",
+        "we",
+        "formed",
+        "over",
+        "three",
+        "decades",
+        "ago",
+        "and",
+        "is",
+        "still",
+        "existing",
+        "Today",
+        "Motherson",
+        "is",
+        "working",
+        "together",
+        "with",
+        "partners",
+        "from",
+        "different",
+        "countries",
+        "These",
+        "partnerships",
+        "operate",
+        "across",
+        "various",
+        "business",
+        "divisions",
+        "products",
+        "and",
+        "technologies",
+        "and",
+        "cater",
+        "to",
+        "a",
+        "broad",
+        "variety",
+        "of",
+        "customer",
+        "needs",
+        "An",
+        "important",
+        "precondition",
+        "for",
+        "the",
+        "success",
+        "of",
+        "our",
+        "joint",
+        "ventures",
+        "is",
+        "to",
+        "ensure",
+        "that",
+        "Motherson",
+        "and",
+        "its",
+        "partners",
+        "are",
+        "complementary",
+        "to",
+        "each",
+        "other",
+        "Also",
+        "our",
+        "collaborations",
+        "always",
+        "need",
+        "to",
+        "be",
+        "mutually",
+        "beneficial",
+        "Each",
+        "partner",
+        "brings",
+        "specialised",
+        "knowledge",
+        "and",
+        "methodologies",
+        "and",
+        "the",
+        "latest",
+        "technologies",
+        "and",
+        "products",
+        "to",
+        "help",
+        "our",
+        "customers",
+        "maintain",
+        "their",
+        "competitive",
+        "edge",
+        "In",
+        "turn",
+        "our",
+        "partners",
+        "benefit",
+        "from",
+        "our",
+        "substantial",
+        "network",
+        "of",
+        "manufacturing",
+        "capabilities",
+        "customers",
+        "technologies",
+        "and",
+        "know",
+        "how",
+        "Working",
+        "together",
+        "with",
+        "our",
+        "partners",
+        "we",
+        "consistently",
+        "create",
+        "products",
+        "and",
+        "offer",
+        "services",
+        "fulfilling",
+        "and",
+        "catering",
+        "to",
+        "the",
+        "present",
+        "and",
+        "emerging",
+        "needs",
+        "of",
+        "our",
+        "customers",
+        "We",
+        "have",
+        "been",
+        "very",
+        "fortunate",
+        "with",
+        "our",
+        "collaborators",
+        "and",
+        "are",
+        "very",
+        "grateful",
+        "for",
+        "everything",
+        "we",
+        "have",
+        "learned",
+        "from",
+        "them"
+    ],
+    "filtered_tokens": [
+        "partnerships",
+        "motherson",
+        "believe",
+        "power",
+        "collaboration",
+        "strong",
+        "track",
+        "record",
+        "come",
+        "form",
+        "partnership",
+        "year",
+        "motherson",
+        "forge",
+        "long",
+        "term",
+        "collaboration",
+        "global",
+        "technology",
+        "leader",
+        "different",
+        "product",
+        "technology",
+        "customer",
+        "requirement",
+        "power",
+        "collaborate",
+        "start",
+        "sumitomo",
+        "joint",
+        "venture",
+        "form",
+        "decade",
+        "ago",
+        "exist",
+        "today",
+        "motherson",
+        "work",
+        "partner",
+        "different",
+        "country",
+        "partnership",
+        "operate",
+        "business",
+        "division",
+        "product",
+        "technology",
+        "cater",
+        "broad",
+        "variety",
+        "customer",
+        "need",
+        "important",
+        "precondition",
+        "success",
+        "joint",
+        "venture",
+        "ensure",
+        "motherson",
+        "partner",
+        "complementary",
+        "collaboration",
+        "need",
+        "mutually",
+        "beneficial",
+        "partner",
+        "bring",
+        "specialised",
+        "knowledge",
+        "methodology",
+        "late",
+        "technology",
+        "product",
+        "help",
+        "customer",
+        "maintain",
+        "competitive",
+        "edge",
+        "turn",
+        "partner",
+        "benefit",
+        "substantial",
+        "network",
+        "manufacturing",
+        "capability",
+        "customer",
+        "technology",
+        "know",
+        "work",
+        "partner",
+        "consistently",
+        "create",
+        "product",
+        "offer",
+        "service",
+        "fulfil",
+        "cater",
+        "present",
+        "emerge",
+        "need",
+        "customer",
+        "fortunate",
+        "collaborator",
+        "grateful",
+        "learn"
+    ],
+    "named_entities": [
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "the years",
+            "label": "DATE",
+            "description": "Absolute or relative dates or periods"
+        },
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "Sumitomo",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "three decades ago",
+            "label": "DATE",
+            "description": "Absolute or relative dates or periods"
+        },
+        {
+            "text": "Today",
+            "label": "DATE",
+            "description": "Absolute or relative dates or periods"
+        },
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        }
+    ],
+    "word_frequency": [
+        {
+            "word": "technology",
+            "frequency": 5
+        },
+        {
+            "word": "customer",
+            "frequency": 5
+        },
+        {
+            "word": "partner",
+            "frequency": 5
+        },
+        {
+            "word": "motherson",
+            "frequency": 4
+        },
+        {
+            "word": "product",
+            "frequency": 4
+        },
+        {
+            "word": "collaboration",
+            "frequency": 3
+        },
+        {
+            "word": "need",
+            "frequency": 3
+        },
+        {
+            "word": "power",
+            "frequency": 2
+        },
+        {
+            "word": "form",
+            "frequency": 2
+        },
+        {
+            "word": "partnership",
+            "frequency": 2
+        },
+        {
+            "word": "different",
+            "frequency": 2
+        },
+        {
+            "word": "joint",
+            "frequency": 2
+        },
+        {
+            "word": "venture",
+            "frequency": 2
+        },
+        {
+            "word": "work",
+            "frequency": 2
+        },
+        {
+            "word": "cater",
+            "frequency": 2
+        },
+        {
+            "word": "partnerships",
+            "frequency": 1
+        },
+        {
+            "word": "believe",
+            "frequency": 1
+        },
+        {
+            "word": "strong",
+            "frequency": 1
+        },
+        {
+            "word": "track",
+            "frequency": 1
+        },
+        {
+            "word": "record",
+            "frequency": 1
+        }
+    ],
+    "statistics": {
+        "character_count": 2404,
+        "word_count": 205,
+        "filtered_word_count": 105,
+        "sentence_count": 12,
+        "unique_words": 75,
+        "average_sentence_length": 17.08
+    },
+    "keywords": [
+        {
+            "keyword": "partner",
+            "score": 0.3222
+        },
+        {
+            "keyword": "technology",
+            "score": 0.2686
+        },
+        {
+            "keyword": "collaboration",
+            "score": 0.2163
+        },
+        {
+            "keyword": "customer",
+            "score": 0.206
+        },
+        {
+            "keyword": "need",
+            "score": 0.2005
+        },
+        {
+            "keyword": "product",
+            "score": 0.1961
+        },
+        {
+            "keyword": "cater",
+            "score": 0.1864
+        },
+        {
+            "keyword": "power",
+            "score": 0.1534
+        },
+        {
+            "keyword": "form",
+            "score": 0.1502
+        },
+        {
+            "keyword": "joint venture",
+            "score": 0.1472
+        },
+        {
+            "keyword": "joint",
+            "score": 0.1472
+        },
+        {
+            "keyword": "partnership",
+            "score": 0.1442
+        },
+        {
+            "keyword": "motherson",
+            "score": 0.1433
+        },
+        {
+            "keyword": "different",
+            "score": 0.1414
+        },
+        {
+            "keyword": "venture",
+            "score": 0.1387
+        }
+    ]
+}

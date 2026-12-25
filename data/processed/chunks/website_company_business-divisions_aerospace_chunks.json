@@ -1,0 +1,167 @@
+{
+    "document_metadata": {
+        "source_file": "company_business-divisions_aerospace.json",
+        "source_type": "website",
+        "title": "Aerospace - Motherson Group",
+        "source_url": "https://www.motherson.com/company/business-divisions/aerospace",
+        "chunk_count": 2,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:32.806473"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_company_business-divisions_aerospace_chunk_0001",
+            "chunk_index": 1,
+            "text": "Business Division Aerospace Providing integrated solutions and product advancements to Aerospace customers globally Aerospace The Aerospace division is making significant strides to become a full system solutions provider for Aerospace customers globally. The division covers a wide spectrum with expertise in crafting wiring harnesses for commercial jets and cruise ships, producing cabin harnesses for single-aisle aircraft, manufacturing aero-engine components, structural components, and sub-assemblies for all commercial aircraft programs. To better serve customers both in India and overseas, the Aerospace division closely collaborates with other business divisions of Motherson and takes up greenfield and brownfield projects. Leveraging our global leadership in plastic technologies, the group specialises in developing thermoplastic parts and hybrid components. In the wiring harness segment, the division is recognised as a qualified source for machined components and sub-assemblies by major OEMs in the aerospace industry, continuously evolving to deliver cutting-edge solutions, particularly for aircraft interior components. Certified to the highest quality management standards in the aerospace industry, the division’s key certifications include AS9100D and NADCAP (Nadcap)-certified special processes and treatment facility. Number of facilities 20 Number of countries 4 Products Products in this division include: Electrical Wiring Interconnect System (EWIS)",
+            "word_count": 192,
+            "character_count": 1477,
+            "metadata": {
+                "source_file": "company_business-divisions_aerospace.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions/aerospace",
+                "title": "Aerospace - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "aerospace",
+                        "score": 0.4477
+                    },
+                    {
+                        "keyword": "division",
+                        "score": 0.3272
+                    },
+                    {
+                        "keyword": "sub assembly",
+                        "score": 0.2179
+                    },
+                    {
+                        "keyword": "sub",
+                        "score": 0.1946
+                    },
+                    {
+                        "keyword": "component",
+                        "score": 0.1941
+                    },
+                    {
+                        "keyword": "aero",
+                        "score": 0.1394
+                    },
+                    {
+                        "keyword": "harness",
+                        "score": 0.1321
+                    },
+                    {
+                        "keyword": "wiring",
+                        "score": 0.1272
+                    },
+                    {
+                        "keyword": "facility number",
+                        "score": 0.1183
+                    },
+                    {
+                        "keyword": "address",
+                        "score": 0.1165
+                    },
+                    {
+                        "keyword": "private limited",
+                        "score": 0.115
+                    },
+                    {
+                        "keyword": "find complete",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "complete address",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "assembly",
+                        "score": 0.1108
+                    },
+                    {
+                        "keyword": "private",
+                        "score": 0.1066
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:31.890180"
+            }
+        },
+        {
+            "chunk_id": "website_company_business-divisions_aerospace_chunk_0002",
+            "chunk_index": 2,
+            "text": "quality management standards in the aerospace industry, the division’s key certifications include AS9100D and NADCAP (Nadcap)-certified special processes and treatment facility. Number of facilities 20 Number of countries 4 Products Products in this division include: Electrical Wiring Interconnect System (EWIS) Machining & Sub Assembly Tubes & Ducts Surface Treatment Sheet Metals Structural Components Companies Companies Aero Treatments Private Limited CIM Tools Private Limited Motherson Aerospace SAS (MAS) SMAST Looking for a specific Motherson Address? Find it in our complete address directory Find it in our complete address directory",
+            "word_count": 88,
+            "character_count": 644,
+            "metadata": {
+                "source_file": "company_business-divisions_aerospace.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions/aerospace",
+                "title": "Aerospace - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "aerospace",
+                        "score": 0.4477
+                    },
+                    {
+                        "keyword": "division",
+                        "score": 0.3272
+                    },
+                    {
+                        "keyword": "sub assembly",
+                        "score": 0.2179
+                    },
+                    {
+                        "keyword": "sub",
+                        "score": 0.1946
+                    },
+                    {
+                        "keyword": "component",
+                        "score": 0.1941
+                    },
+                    {
+                        "keyword": "aero",
+                        "score": 0.1394
+                    },
+                    {
+                        "keyword": "harness",
+                        "score": 0.1321
+                    },
+                    {
+                        "keyword": "wiring",
+                        "score": 0.1272
+                    },
+                    {
+                        "keyword": "facility number",
+                        "score": 0.1183
+                    },
+                    {
+                        "keyword": "address",
+                        "score": 0.1165
+                    },
+                    {
+                        "keyword": "private limited",
+                        "score": 0.115
+                    },
+                    {
+                        "keyword": "find complete",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "complete address",
+                        "score": 0.112
+                    },
+                    {
+                        "keyword": "assembly",
+                        "score": 0.1108
+                    },
+                    {
+                        "keyword": "private",
+                        "score": 0.1066
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:31.890180"
+            }
+        }
+    ]
+}

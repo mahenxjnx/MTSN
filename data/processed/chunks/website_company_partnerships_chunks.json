@@ -1,0 +1,91 @@
+{
+    "document_metadata": {
+        "source_file": "company_partnerships.json",
+        "source_type": "website",
+        "title": "Partnerships - Motherson Group",
+        "source_url": "https://www.motherson.com/company/partnerships",
+        "chunk_count": 1,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:33.837091"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_company_partnerships_chunk_0001",
+            "chunk_index": 1,
+            "text": "Partnerships Motherson believes in the power of collaborations. We have a strong track record when it comes to forming partnerships. Over the years, Motherson has forged long term collaborations with global technology leaders for different products, technologies and customer requirements. The power of collaborating It all started with Sumitomo, a joint venture that we formed over three decades ago and is still existing. Today, Motherson is working together with partners from different countries. These partnerships operate across various business divisions, products and technologies, and cater to a broad variety of customer needs. An important precondition for the success of our joint ventures is to ensure that Motherson and its partners are complementary to each other. Also, our collaborations always need to be mutually beneficial. Each partner brings specialised knowledge and methodologies, and the latest technologies and products, to help our customers maintain their competitive edge. In turn, our partners benefit from our substantial network of manufacturing capabilities, customers, technologies and know-how. Working together with our partners, we consistently create products and offer services fulfilling and catering to the present and emerging needs of our customers. We have been very fortunate with our collaborators and are very grateful for everything we have learned from them.",
+            "word_count": 204,
+            "character_count": 1407,
+            "metadata": {
+                "source_file": "company_partnerships.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/partnerships",
+                "title": "Partnerships - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "partner",
+                        "score": 0.3222
+                    },
+                    {
+                        "keyword": "technology",
+                        "score": 0.2686
+                    },
+                    {
+                        "keyword": "collaboration",
+                        "score": 0.2163
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.206
+                    },
+                    {
+                        "keyword": "need",
+                        "score": 0.2005
+                    },
+                    {
+                        "keyword": "product",
+                        "score": 0.1961
+                    },
+                    {
+                        "keyword": "cater",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "power",
+                        "score": 0.1534
+                    },
+                    {
+                        "keyword": "form",
+                        "score": 0.1502
+                    },
+                    {
+                        "keyword": "joint venture",
+                        "score": 0.1472
+                    },
+                    {
+                        "keyword": "joint",
+                        "score": 0.1472
+                    },
+                    {
+                        "keyword": "partnership",
+                        "score": 0.1442
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1433
+                    },
+                    {
+                        "keyword": "different",
+                        "score": 0.1414
+                    },
+                    {
+                        "keyword": "venture",
+                        "score": 0.1387
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:36.440010"
+            }
+        }
+    ]
+}

@@ -4,19 +4,19 @@
         "source_type": "website",
         "title": "Careers and internships - Motherson Group",
         "source_url": "https://www.motherson.com/people/careers-and-internships",
-        "chunk_count": 3,
+        "chunk_count": 2,
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-23T15:45:14.752194"
+        "chunked_at": "2026-12-25T11:03:34.707064"
     },
     "chunks": [
         {
             "chunk_id": "website_people_careers-and-internships_chunk_0001",
             "chunk_index": 1,
-            "text": "Careers and internships - Motherson Group AI Search menu People Be part of something bigger Our Global Family at Motherson At Motherson, we’re a diverse, global family united by a shared purpose. Together, we strive to create extraordinary experiences and create value for all our stakeholders, including our people. We believe in building a culture of care and support where everyone feels valued and empowered to grow. At Motherson, you'll be part of something bigger than yourself, where your contributions matter and your growth is valued. If you are seeking a workplace where lifelong friendship and meaningful work come together, make Motherson your professional home. More about life at Motherson Your career opportunities Our Employer Value Proposition At Motherson, sustainability is at the heart of everything we do. Our vision is to be a globally preferred sustainable solutions provider, embedding sustainability into every aspect of our operations—from managing energy and water to engaging with suppliers and preserving biodiversity. Our EVP, the Motherson way of working, is built around three interconnected stories that reflect our values and culture: The Individual The Collective The Common Purpose We believe everybody can achieve extraordinary things. Our focus is on nurturing individual talents and fostering a culture where personal growth is encouraged and celebrated.",
-            "word_count": 209,
-            "character_count": 1393,
+            "text": "People Be part of something bigger Our Global Family at Motherson At Motherson, we’re a diverse, global family united by a shared purpose. Together, we strive to create extraordinary experiences and create value for all our stakeholders, including our people. We believe in building a culture of care and support where everyone feels valued and empowered to grow. At Motherson, you'll be part of something bigger than yourself, where your contributions matter and your growth is valued. If you are seeking a workplace where lifelong friendship and meaningful work come together, make Motherson your professional home. More about life at Motherson Your career opportunities Our Employer Value Proposition At Motherson, sustainability is at the heart of everything we do. Our vision is to be a globally preferred sustainable solutions provider, embedding sustainability into every aspect of our operations—from managing energy and water to engaging with suppliers and preserving biodiversity. Our EVP, the Motherson way of working, is built around three interconnected stories that reflect our values and culture: The Individual The Collective The Common Purpose We believe everybody can achieve extraordinary things. Our focus is on nurturing individual talents and fostering a culture where personal growth is encouraged and celebrated. Through education and training programs, we support your journey to become the best version of yourself. We stand together.",
+            "word_count": 219,
+            "character_count": 1460,
             "metadata": {
                 "source_file": "people_careers-and-internships.json",
                 "source_type": "website",
@@ -24,75 +24,75 @@
                 "title": "Careers and internships - Motherson Group",
                 "keywords": [
                     {
-                        "keyword": "cookie",
-                        "score": 0.2596
+                        "keyword": "extraordinary",
+                        "score": 0.2047
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1886
-                    },
-                    {
-                        "keyword": "value",
-                        "score": 0.1591
-                    },
-                    {
-                        "keyword": "global family",
-                        "score": 0.1417
-                    },
-                    {
-                        "keyword": "culture",
-                        "score": 0.1417
-                    },
-                    {
-                        "keyword": "family",
-                        "score": 0.1417
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.132
-                    },
-                    {
-                        "keyword": "use",
-                        "score": 0.1265
-                    },
-                    {
-                        "keyword": "extraordinary",
-                        "score": 0.1188
+                        "score": 0.2002
                     },
                     {
                         "keyword": "motherson way",
-                        "score": 0.1188
+                        "score": 0.1971
                     },
                     {
-                        "keyword": "career",
-                        "score": 0.1188
+                        "keyword": "value",
+                        "score": 0.194
                     },
                     {
-                        "keyword": "allow",
-                        "score": 0.118
+                        "keyword": "culture",
+                        "score": 0.1843
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.106
+                        "score": 0.1791
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1054
+                        "keyword": "family",
+                        "score": 0.1787
+                    },
+                    {
+                        "keyword": "achieve extraordinary",
+                        "score": 0.1783
+                    },
+                    {
+                        "keyword": "career opportunity",
+                        "score": 0.1565
+                    },
+                    {
+                        "keyword": "big",
+                        "score": 0.1565
+                    },
+                    {
+                        "keyword": "growth",
+                        "score": 0.1546
                     },
                     {
                         "keyword": "way",
-                        "score": 0.1025
+                        "score": 0.1493
+                    },
+                    {
+                        "keyword": "working",
+                        "score": 0.1487
+                    },
+                    {
+                        "keyword": "common",
+                        "score": 0.1269
+                    },
+                    {
+                        "keyword": "collective",
+                        "score": 0.1228
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:07.634591"
+                "processed_at": "2026-12-25T11:02:39.489131"
             }
         },
         {
             "chunk_id": "website_people_careers-and-internships_chunk_0002",
             "chunk_index": 2,
-            "text": "interconnected stories that reflect our values and culture: The Individual The Collective The Common Purpose We believe everybody can achieve extraordinary things. Our focus is on nurturing individual talents and fostering a culture where personal growth is encouraged and celebrated. Through education and training programs, we support your journey to become the best version of yourself. We stand together. We stand together as a diverse, global family. Our strength lies in collaboration, mutual respect, and humility. Every role is vital, and when we work together, we achieve extraordinary outcomes. We focus on return on trust. Our common purpose is rooted in delivering value and building trust with all stakeholders. We strive for long-term success by focusing on sustainable growth, customer satisfaction, and innovation. Our commitment to integrity and excellence guides everything we do. What Sets Us Apart These three elements shape Motherson and our way of life. Our EVP, the Motherson way of working encompasses all aspects that differentiate us, from our commitment to diversity and inclusion to our emphasis on personal growth and collective success. Sustainability Performance Overview Discover the sustainability metrics for each of our entities, showcasing their unique contributions and progress towards our shared environmental goals. Your career opportunities ✕ × We use functional, analytical and third-party cookies to ensure that this website functions optimally.",
-            "word_count": 218,
-            "character_count": 1488,
+            "text": "achieve extraordinary things. Our focus is on nurturing individual talents and fostering a culture where personal growth is encouraged and celebrated. Through education and training programs, we support your journey to become the best version of yourself. We stand together. We stand together as a diverse, global family. Our strength lies in collaboration, mutual respect, and humility. Every role is vital, and when we work together, we achieve extraordinary outcomes. We focus on return on trust. Our common purpose is rooted in delivering value and building trust with all stakeholders. We strive for long-term success by focusing on sustainable growth, customer satisfaction, and innovation. Our commitment to integrity and excellence guides everything we do. What Sets Us Apart These three elements shape Motherson and our way of life. Our EVP, the Motherson way of working encompasses all aspects that differentiate us, from our commitment to diversity and inclusion to our emphasis on personal growth and collective success. Sustainability Performance Overview Discover the sustainability metrics for each of our entities, showcasing their unique contributions and progress towards our shared environmental goals. Your career opportunities",
+            "word_count": 183,
+            "character_count": 1247,
             "metadata": {
                 "source_file": "people_careers-and-internships.json",
                 "source_type": "website",
@@ -100,143 +100,67 @@
                 "title": "Careers and internships - Motherson Group",
                 "keywords": [
                     {
-                        "keyword": "cookie",
-                        "score": 0.2596
+                        "keyword": "extraordinary",
+                        "score": 0.2047
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1886
-                    },
-                    {
-                        "keyword": "value",
-                        "score": 0.1591
-                    },
-                    {
-                        "keyword": "global family",
-                        "score": 0.1417
-                    },
-                    {
-                        "keyword": "culture",
-                        "score": 0.1417
-                    },
-                    {
-                        "keyword": "family",
-                        "score": 0.1417
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.132
-                    },
-                    {
-                        "keyword": "use",
-                        "score": 0.1265
-                    },
-                    {
-                        "keyword": "extraordinary",
-                        "score": 0.1188
+                        "score": 0.2002
                     },
                     {
                         "keyword": "motherson way",
-                        "score": 0.1188
-                    },
-                    {
-                        "keyword": "career",
-                        "score": 0.1188
-                    },
-                    {
-                        "keyword": "allow",
-                        "score": 0.118
-                    },
-                    {
-                        "keyword": "sustainability",
-                        "score": 0.106
-                    },
-                    {
-                        "keyword": "personal",
-                        "score": 0.1054
-                    },
-                    {
-                        "keyword": "way",
-                        "score": 0.1025
-                    }
-                ],
-                "processed_at": "2026-12-23T15:45:07.634591"
-            }
-        },
-        {
-            "chunk_id": "website_people_careers-and-internships_chunk_0003",
-            "chunk_index": 3,
-            "text": "Overview Discover the sustainability metrics for each of our entities, showcasing their unique contributions and progress towards our shared environmental goals. Your career opportunities ✕ × We use functional, analytical and third-party cookies to ensure that this website functions optimally. Learn more about our cookie policy Allow cookies Change cookie settings close Cookies on this website We place functional cookies in order for this website to function properly and analytical cookies with which we can measure the use of the website. These cookies do not use personal data. Give your consent below for cookies that do process personal data. Learn more about our cookie policy I want Google Maps Yes No This allows you to use Google Maps on this website and allows the placement of cookies by Google Maps, this platform can follow you and use your internet behavior for other purposes. I allow Analytics Tools Yes No This allows us to analyze the use of our website. This does not include any personal data and cannot identify you on third-party websites - including those of analytics providers Save",
-            "word_count": 180,
-            "character_count": 1110,
-            "metadata": {
-                "source_file": "people_careers-and-internships.json",
-                "source_type": "website",
-                "source_url": "https://www.motherson.com/people/careers-and-internships",
-                "title": "Careers and internships - Motherson Group",
-                "keywords": [
-                    {
-                        "keyword": "cookie",
-                        "score": 0.2596
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1886
+                        "score": 0.1971
                     },
                     {
                         "keyword": "value",
-                        "score": 0.1591
-                    },
-                    {
-                        "keyword": "global family",
-                        "score": 0.1417
+                        "score": 0.194
                     },
                     {
                         "keyword": "culture",
-                        "score": 0.1417
-                    },
-                    {
-                        "keyword": "family",
-                        "score": 0.1417
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.132
-                    },
-                    {
-                        "keyword": "use",
-                        "score": 0.1265
-                    },
-                    {
-                        "keyword": "extraordinary",
-                        "score": 0.1188
-                    },
-                    {
-                        "keyword": "motherson way",
-                        "score": 0.1188
-                    },
-                    {
-                        "keyword": "career",
-                        "score": 0.1188
-                    },
-                    {
-                        "keyword": "allow",
-                        "score": 0.118
+                        "score": 0.1843
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.106
+                        "score": 0.1791
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1054
+                        "keyword": "family",
+                        "score": 0.1787
+                    },
+                    {
+                        "keyword": "achieve extraordinary",
+                        "score": 0.1783
+                    },
+                    {
+                        "keyword": "career opportunity",
+                        "score": 0.1565
+                    },
+                    {
+                        "keyword": "big",
+                        "score": 0.1565
+                    },
+                    {
+                        "keyword": "growth",
+                        "score": 0.1546
                     },
                     {
                         "keyword": "way",
-                        "score": 0.1025
+                        "score": 0.1493
+                    },
+                    {
+                        "keyword": "working",
+                        "score": 0.1487
+                    },
+                    {
+                        "keyword": "common",
+                        "score": 0.1269
+                    },
+                    {
+                        "keyword": "collective",
+                        "score": 0.1228
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:07.634591"
+                "processed_at": "2026-12-25T11:02:39.489131"
             }
         }
     ]

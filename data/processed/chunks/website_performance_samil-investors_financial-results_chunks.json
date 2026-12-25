@@ -1,0 +1,91 @@
+{
+    "document_metadata": {
+        "source_file": "performance_samil-investors_financial-results.json",
+        "source_type": "website",
+        "title": "Financial Performance and Quarterly Results - Motherson Group",
+        "source_url": "https://www.motherson.com/performance/samil-investors/financial-results",
+        "chunk_count": 1,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:34.939719"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_performance_samil-investors_financial-results_chunk_0001",
+            "chunk_index": 1,
+            "text": "Financial Performance and Quarterly Results One of SAMIL’s core values is keeping investors and customers well-informed about the company’s results and progress. Unaudited and audited quarterly and yearly reports, press releases, and informative summary presentations are only one click away. Page 2026-2027 2025-2026 2024-2025 2023-2024 2022-2023 2021-2022 2020-2021 2019-2020 2018-2019 2017-2018 2016-2017 2015-2016 2014-2015 2013-2014 2012-2013 2011-2012 2010-2011 2009-2010 2008-2009 2007-2008 2006-2007 2005-2006 2004-2005 2003-2004 2002-2003 Q2 SAMIL Presentation on Results Q2 FY27 (PDF | 9.4 mB) SAMIL Press Release on Q2 FY27 Results (PDF | 495 kB) SAMIL Unaudited Financial Results for Q2 FY27 (PDF | 796 kB) Q1 SAMIL Presentation on Results Q1 FY27 (PDF | 11.3 mB) SAMIL Press Release on Q1 FY27 Results (PDF | 347 kB) SAMIL Unaudited Financial Results for Q1 FY27 (PDF | 641 kB)",
+            "word_count": 132,
+            "character_count": 890,
+            "metadata": {
+                "source_file": "performance_samil-investors_financial-results.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/performance/samil-investors/financial-results",
+                "title": "Financial Performance and Quarterly Results - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "pdf",
+                        "score": 0.3772
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.3085
+                    },
+                    {
+                        "keyword": "pdf kb",
+                        "score": 0.2793
+                    },
+                    {
+                        "keyword": "kb",
+                        "score": 0.2793
+                    },
+                    {
+                        "keyword": "results pdf",
+                        "score": 0.2402
+                    },
+                    {
+                        "keyword": "result pdf",
+                        "score": 0.2402
+                    },
+                    {
+                        "keyword": "results",
+                        "score": 0.2304
+                    },
+                    {
+                        "keyword": "samil unaudited",
+                        "score": 0.1699
+                    },
+                    {
+                        "keyword": "press release",
+                        "score": 0.1683
+                    },
+                    {
+                        "keyword": "presentation",
+                        "score": 0.1683
+                    },
+                    {
+                        "keyword": "result",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "samil press",
+                        "score": 0.1602
+                    },
+                    {
+                        "keyword": "presentation result",
+                        "score": 0.1602
+                    },
+                    {
+                        "keyword": "samil presentation",
+                        "score": 0.1602
+                    },
+                    {
+                        "keyword": "release results",
+                        "score": 0.1602
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:40.221839"
+            }
+        }
+    ]
+}

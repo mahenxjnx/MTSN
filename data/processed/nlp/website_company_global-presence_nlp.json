@@ -1,0 +1,602 @@
+{
+    "metadata": {
+        "source_file": "company_global-presence.json",
+        "source_type": "website",
+        "source_url": "https://www.motherson.com/company/global-presence",
+        "title": "Global Presence - Motherson Group",
+        "processed_at": "2026-12-25T11:02:35.447973"
+    },
+    "processed_text": "Global Presence Motherson supports customers through over 475 facilities in 47 countries across North America, South America, Europe, Africa, Middle East, Asia Pacific and Australia. Customers are served globally by over 205,000 professionals, who are all part of Motherson. Looking for a specific Motherson address? Find it in our address directory. Find it in our address directory. Globally present, regionally supported Motherson is expanding its ventures across the globe at a high pace. To support this growth and the well-being of all of our branches, teams and employees, the six regional headquarters, the ‘Regional Chairman’s Offices’ were established. The Regional Chairman’s Offices act autonomously for their respective regions and cover the following regional departments and responsibilities: mergers and acquisitions, legal and corporate affairs, TTF (treasury, tax, finance), internal audits, deep dive teams, performance enhancement teams, human capital, regional communication, administration. The regional headquarters are located in all the core automotive regions of the world: Americas China Europe and North Africa Japan South Asia, Middle East and Mauritius South East Asia, Australia, South Africa and South Korea",
+    "sentences": [
+        "Global Presence Motherson supports customers through over 475 facilities in 47 countries across North America, South America, Europe, Africa, Middle East, Asia Pacific and Australia.",
+        "Customers are served globally by over 205,000 professionals, who are all part of Motherson.",
+        "Looking for a specific Motherson address?",
+        "Find it in our address directory.",
+        "Find it in our address directory.",
+        "Globally present, regionally supported Motherson is expanding its ventures across the globe at a high pace.",
+        "To support this growth and the well-being of all of our branches, teams and employees, the six regional headquarters, the ‘Regional Chairman’s Offices’ were established.",
+        "The Regional Chairman’s Offices act autonomously for their respective regions and cover the following regional departments and responsibilities: mergers and acquisitions, legal and corporate affairs, TTF (treasury, tax, finance), internal audits, deep dive teams, performance enhancement teams, human capital, regional communication, administration.",
+        "The regional headquarters are located in all the core automotive regions of the world: Americas China Europe and North Africa Japan South Asia, Middle East and Mauritius South East Asia, Australia, South Africa and South Korea"
+    ],
+    "tokens": [
+        "Global",
+        "Presence",
+        "Motherson",
+        "supports",
+        "customers",
+        "through",
+        "over",
+        "475",
+        "facilities",
+        "in",
+        "47",
+        "countries",
+        "across",
+        "North",
+        "America",
+        "South",
+        "America",
+        "Europe",
+        "Africa",
+        "Middle",
+        "East",
+        "Asia",
+        "Pacific",
+        "and",
+        "Australia",
+        "Customers",
+        "are",
+        "served",
+        "globally",
+        "by",
+        "over",
+        "205,000",
+        "professionals",
+        "who",
+        "are",
+        "all",
+        "part",
+        "of",
+        "Motherson",
+        "Looking",
+        "for",
+        "a",
+        "specific",
+        "Motherson",
+        "address",
+        "Find",
+        "it",
+        "in",
+        "our",
+        "address",
+        "directory",
+        "Find",
+        "it",
+        "in",
+        "our",
+        "address",
+        "directory",
+        "Globally",
+        "present",
+        "regionally",
+        "supported",
+        "Motherson",
+        "is",
+        "expanding",
+        "its",
+        "ventures",
+        "across",
+        "the",
+        "globe",
+        "at",
+        "a",
+        "high",
+        "pace",
+        "To",
+        "support",
+        "this",
+        "growth",
+        "and",
+        "the",
+        "well",
+        "being",
+        "of",
+        "all",
+        "of",
+        "our",
+        "branches",
+        "teams",
+        "and",
+        "employees",
+        "the",
+        "six",
+        "regional",
+        "headquarters",
+        "the",
+        "Regional",
+        "Chairman",
+        "’s",
+        "Offices",
+        "were",
+        "established",
+        "The",
+        "Regional",
+        "Chairman",
+        "’s",
+        "Offices",
+        "act",
+        "autonomously",
+        "for",
+        "their",
+        "respective",
+        "regions",
+        "and",
+        "cover",
+        "the",
+        "following",
+        "regional",
+        "departments",
+        "and",
+        "responsibilities",
+        "mergers",
+        "and",
+        "acquisitions",
+        "legal",
+        "and",
+        "corporate",
+        "affairs",
+        "TTF",
+        "treasury",
+        "tax",
+        "finance",
+        "internal",
+        "audits",
+        "deep",
+        "dive",
+        "teams",
+        "performance",
+        "enhancement",
+        "teams",
+        "human",
+        "capital",
+        "regional",
+        "communication",
+        "administration",
+        "The",
+        "regional",
+        "headquarters",
+        "are",
+        "located",
+        "in",
+        "all",
+        "the",
+        "core",
+        "automotive",
+        "regions",
+        "of",
+        "the",
+        "world",
+        "Americas",
+        "China",
+        "Europe",
+        "and",
+        "North",
+        "Africa",
+        "Japan",
+        "South",
+        "Asia",
+        "Middle",
+        "East",
+        "and",
+        "Mauritius",
+        "South",
+        "East",
+        "Asia",
+        "Australia",
+        "South",
+        "Africa",
+        "and",
+        "South",
+        "Korea"
+    ],
+    "filtered_tokens": [
+        "global",
+        "presence",
+        "motherson",
+        "support",
+        "customer",
+        "facility",
+        "country",
+        "north",
+        "america",
+        "south",
+        "america",
+        "europe",
+        "africa",
+        "middle",
+        "east",
+        "asia",
+        "pacific",
+        "australia",
+        "customer",
+        "serve",
+        "globally",
+        "professional",
+        "motherson",
+        "look",
+        "specific",
+        "motherson",
+        "address",
+        "find",
+        "address",
+        "directory",
+        "find",
+        "address",
+        "directory",
+        "globally",
+        "present",
+        "regionally",
+        "support",
+        "motherson",
+        "expand",
+        "venture",
+        "globe",
+        "high",
+        "pace",
+        "support",
+        "growth",
+        "branch",
+        "team",
+        "employee",
+        "regional",
+        "headquarter",
+        "regional",
+        "chairman",
+        "offices",
+        "establish",
+        "regional",
+        "chairman",
+        "offices",
+        "act",
+        "autonomously",
+        "respective",
+        "region",
+        "cover",
+        "follow",
+        "regional",
+        "department",
+        "responsibility",
+        "merger",
+        "acquisition",
+        "legal",
+        "corporate",
+        "affair",
+        "ttf",
+        "treasury",
+        "tax",
+        "finance",
+        "internal",
+        "audits",
+        "deep",
+        "dive",
+        "team",
+        "performance",
+        "enhancement",
+        "team",
+        "human",
+        "capital",
+        "regional",
+        "communication",
+        "administration",
+        "regional",
+        "headquarter",
+        "locate",
+        "core",
+        "automotive",
+        "region",
+        "world",
+        "americas",
+        "china",
+        "europe",
+        "north",
+        "africa",
+        "japan",
+        "south",
+        "asia",
+        "middle",
+        "east",
+        "mauritius",
+        "south",
+        "east",
+        "asia",
+        "australia",
+        "south",
+        "africa",
+        "south",
+        "korea"
+    ],
+    "named_entities": [
+        {
+            "text": "Presence Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "475",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "47",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "North America",
+            "label": "LOC",
+            "description": "Non-GPE locations, mountain ranges, bodies of water"
+        },
+        {
+            "text": "South America",
+            "label": "LOC",
+            "description": "Non-GPE locations, mountain ranges, bodies of water"
+        },
+        {
+            "text": "Europe",
+            "label": "LOC",
+            "description": "Non-GPE locations, mountain ranges, bodies of water"
+        },
+        {
+            "text": "Africa",
+            "label": "LOC",
+            "description": "Non-GPE locations, mountain ranges, bodies of water"
+        },
+        {
+            "text": "Middle East",
+            "label": "LOC",
+            "description": "Non-GPE locations, mountain ranges, bodies of water"
+        },
+        {
+            "text": "Asia Pacific",
+            "label": "LOC",
+            "description": "Non-GPE locations, mountain ranges, bodies of water"
+        },
+        {
+            "text": "Australia",
+            "label": "GPE",
+            "description": "Countries, cities, states"
+        },
+        {
+            "text": "over 205,000",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "six",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "TTF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "treasury",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "Americas China Europe",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "North Africa",
+            "label": "GPE",
+            "description": "Countries, cities, states"
+        },
+        {
+            "text": "Japan",
+            "label": "GPE",
+            "description": "Countries, cities, states"
+        },
+        {
+            "text": "South Asia",
+            "label": "LOC",
+            "description": "Non-GPE locations, mountain ranges, bodies of water"
+        },
+        {
+            "text": "Middle East",
+            "label": "LOC",
+            "description": "Non-GPE locations, mountain ranges, bodies of water"
+        },
+        {
+            "text": "Mauritius South East Asia",
+            "label": "LOC",
+            "description": "Non-GPE locations, mountain ranges, bodies of water"
+        },
+        {
+            "text": "Australia",
+            "label": "GPE",
+            "description": "Countries, cities, states"
+        },
+        {
+            "text": "South Africa",
+            "label": "GPE",
+            "description": "Countries, cities, states"
+        },
+        {
+            "text": "South Korea",
+            "label": "GPE",
+            "description": "Countries, cities, states"
+        }
+    ],
+    "word_frequency": [
+        {
+            "word": "regional",
+            "frequency": 6
+        },
+        {
+            "word": "south",
+            "frequency": 5
+        },
+        {
+            "word": "motherson",
+            "frequency": 4
+        },
+        {
+            "word": "support",
+            "frequency": 3
+        },
+        {
+            "word": "africa",
+            "frequency": 3
+        },
+        {
+            "word": "east",
+            "frequency": 3
+        },
+        {
+            "word": "asia",
+            "frequency": 3
+        },
+        {
+            "word": "address",
+            "frequency": 3
+        },
+        {
+            "word": "team",
+            "frequency": 3
+        },
+        {
+            "word": "customer",
+            "frequency": 2
+        },
+        {
+            "word": "north",
+            "frequency": 2
+        },
+        {
+            "word": "america",
+            "frequency": 2
+        },
+        {
+            "word": "europe",
+            "frequency": 2
+        },
+        {
+            "word": "middle",
+            "frequency": 2
+        },
+        {
+            "word": "australia",
+            "frequency": 2
+        },
+        {
+            "word": "globally",
+            "frequency": 2
+        },
+        {
+            "word": "find",
+            "frequency": 2
+        },
+        {
+            "word": "directory",
+            "frequency": 2
+        },
+        {
+            "word": "headquarter",
+            "frequency": 2
+        },
+        {
+            "word": "chairman",
+            "frequency": 2
+        }
+    ],
+    "statistics": {
+        "character_count": 2239,
+        "word_count": 179,
+        "filtered_word_count": 114,
+        "sentence_count": 9,
+        "unique_words": 77,
+        "average_sentence_length": 19.89
+    },
+    "keywords": [
+        {
+            "keyword": "regional",
+            "score": 0.397
+        },
+        {
+            "keyword": "south",
+            "score": 0.2949
+        },
+        {
+            "keyword": "asia",
+            "score": 0.2036
+        },
+        {
+            "keyword": "africa",
+            "score": 0.1892
+        },
+        {
+            "keyword": "chairman offices",
+            "score": 0.1842
+        },
+        {
+            "keyword": "offices",
+            "score": 0.169
+        },
+        {
+            "keyword": "east",
+            "score": 0.16
+        },
+        {
+            "keyword": "team",
+            "score": 0.1487
+        },
+        {
+            "keyword": "regional chairman",
+            "score": 0.1475
+        },
+        {
+            "keyword": "middle east",
+            "score": 0.1475
+        },
+        {
+            "keyword": "address",
+            "score": 0.1411
+        },
+        {
+            "keyword": "middle",
+            "score": 0.1394
+        },
+        {
+            "keyword": "region",
+            "score": 0.1323
+        },
+        {
+            "keyword": "address directory",
+            "score": 0.1261
+        },
+        {
+            "keyword": "america",
+            "score": 0.1261
+        }
+    ]
+}

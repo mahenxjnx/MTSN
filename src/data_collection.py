@@ -6,7 +6,7 @@ import time
 import re
 
 from datetime import datetime
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 # --------------------------------
 # 1. PROJECT PATH
@@ -111,6 +111,21 @@ def collect_website_data(url):
             strip=True
         )
 
+        # Photos that have a description (skips logos and icons)
+        images = []
+
+        for image in soup.find_all("img"):
+
+            src = image.get("data-src") or image.get("src") or ""
+            alt = (image.get("alt") or "").strip()
+            path = src.split("?")[0].lower()
+
+            if (
+                alt and "logo" not in (alt + path).lower()
+                and path.endswith((".jpg", ".jpeg", ".png", ".webp"))
+            ):
+                images.append({"src": urljoin(url, src), "alt": alt})
+
         # Prepare structured data
         page_data = {
             "source_url": url,
@@ -118,6 +133,7 @@ def collect_website_data(url):
             "headings": headings,
             "paragraphs": paragraphs,
             "content": content,
+            "images": images,
             "collected_at": datetime.now().isoformat()
         }
 

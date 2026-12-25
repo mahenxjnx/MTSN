@@ -1,0 +1,91 @@
+{
+    "document_metadata": {
+        "source_file": "the-motherson-way_our-vision.json",
+        "source_type": "website",
+        "title": "Our Vision - Motherson Group",
+        "source_url": "https://www.motherson.com/the-motherson-way/our-vision",
+        "chunk_count": 1,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:35.696209"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_the-motherson-way_our-vision_chunk_0001",
+            "chunk_index": 1,
+            "text": "Our Vision “To be a globally preferred sustainable solutions provider.” Motherson’s vision was established in 1995, and updated in 2021, with the word 'sustainable' purposefully added, reflecting our commitment to long-term responsibility as we continue to deliver world-class sustainable solutions that empower our partners to succeed.",
+            "word_count": 46,
+            "character_count": 336,
+            "metadata": {
+                "source_file": "the-motherson-way_our-vision.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/the-motherson-way/our-vision",
+                "title": "Our Vision - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "sustainable solution",
+                        "score": 0.3581
+                    },
+                    {
+                        "keyword": "sustainable",
+                        "score": 0.3281
+                    },
+                    {
+                        "keyword": "vision",
+                        "score": 0.2609
+                    },
+                    {
+                        "keyword": "motherson vision",
+                        "score": 0.2554
+                    },
+                    {
+                        "keyword": "world class",
+                        "score": 0.211
+                    },
+                    {
+                        "keyword": "solution",
+                        "score": 0.2
+                    },
+                    {
+                        "keyword": "class",
+                        "score": 0.1987
+                    },
+                    {
+                        "keyword": "empower",
+                        "score": 0.1933
+                    },
+                    {
+                        "keyword": "prefer sustainable",
+                        "score": 0.1882
+                    },
+                    {
+                        "keyword": "vision globally",
+                        "score": 0.1882
+                    },
+                    {
+                        "keyword": "prefer",
+                        "score": 0.1835
+                    },
+                    {
+                        "keyword": "globally prefer",
+                        "score": 0.1835
+                    },
+                    {
+                        "keyword": "update",
+                        "score": 0.1672
+                    },
+                    {
+                        "keyword": "add",
+                        "score": 0.1636
+                    },
+                    {
+                        "keyword": "solution provider",
+                        "score": 0.1602
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:42.174303"
+            }
+        }
+    ]
+}

@@ -4,19 +4,19 @@
         "source_type": "website",
         "title": "Motherson Group",
         "source_url": "https://www.motherson.com/",
-        "chunk_count": 5,
+        "chunk_count": 4,
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-23T15:45:14.696924"
+        "chunked_at": "2026-12-25T11:03:34.543065"
     },
     "chunks": [
         {
             "chunk_id": "website_homepage_chunk_0001",
             "chunk_index": 1,
-            "text": "Motherson Group AI Search menu The Motherson story Proud to be part of * Annual Report 2025-26 Updates for our investors A diversified global design, engineering, manufacturing, assembly, and logistics specialist Motherson delivers full system solutions to customers across a wide range of industries, leveraging its expertise in design, engineering, manufacturing, assembly, and logistics. Recognised as one of the world’s leading automotive suppliers to OEMs, Motherson continues to set benchmarks in quality and innovation. The company has also successfully diversified into new and emerging segments, including technology and industrial solutions, health and medical, aerospace, and logistics. About Us Investors in Motherson Investors play a pivotal role in the Motherson growth story, with diverse opportunities to join us on our journey of progress, value creation, and sustainable success. Explore this section to discover how you can be part of our vision. Investor relations Performance Company Updates • Financial Performance And Quarterly Results SAMIL Presentation on Results Q2 FY27 . PDF — 9.4 mB • Financial Performance And Quarterly Results SAMIL Press Release on Q2 FY27 Results . PDF — 495 kB • Financial Performance And Quarterly Results SAMIL Presentation on Results Q1 FY27 . PDF — 11.3 mB • Financial Performance And Quarterly Results SAMIL Press Release on Q1 FY27 Results .",
-            "word_count": 211,
-            "character_count": 1398,
+            "text": "The Motherson story Proud to be part of * Annual Report 2025-26 Updates for our investors A diversified global design, engineering, manufacturing, assembly, and logistics specialist Motherson delivers full system solutions to customers across a wide range of industries, leveraging its expertise in design, engineering, manufacturing, assembly, and logistics. Recognised as one of the world’s leading automotive suppliers to OEMs, Motherson continues to set benchmarks in quality and innovation. The company has also successfully diversified into new and emerging segments, including technology and industrial solutions, health and medical, aerospace, and logistics. About Us Investors in Motherson Investors play a pivotal role in the Motherson growth story, with diverse opportunities to join us on our journey of progress, value creation, and sustainable success. Explore this section to discover how you can be part of our vision. Investor relations Performance Company Updates • Financial Performance And Quarterly Results SAMIL Presentation on Results Q2 FY27 . PDF — 9.4 mB • Financial Performance And Quarterly Results SAMIL Press Release on Q2 FY27 Results . PDF — 495 kB • Financial Performance And Quarterly Results SAMIL Presentation on Results Q1 FY27 . PDF — 11.3 mB • Financial Performance And Quarterly Results SAMIL Press Release on Q1 FY27 Results . PDF — 347 kB • New Reports SAMIL Annual Report 2025-26 .",
+            "word_count": 218,
+            "character_count": 1424,
             "metadata": {
                 "source_file": "homepage.json",
                 "source_type": "website",
@@ -25,74 +25,74 @@
                 "keywords": [
                     {
                         "keyword": "results samil",
-                        "score": 0.4043
-                    },
-                    {
-                        "keyword": "samil",
-                        "score": 0.3742
+                        "score": 0.4503
                     },
                     {
                         "keyword": "results",
-                        "score": 0.3625
+                        "score": 0.4016
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.3173
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.2339
+                        "score": 0.1983
                     },
                     {
                         "keyword": "samil presentation",
-                        "score": 0.1779
-                    },
-                    {
-                        "keyword": "pdf",
-                        "score": 0.1626
+                        "score": 0.1981
                     },
                     {
                         "keyword": "performance quarterly",
-                        "score": 0.1617
+                        "score": 0.1801
                     },
                     {
                         "keyword": "quarterly results",
-                        "score": 0.1617
+                        "score": 0.1801
                     },
                     {
-                        "keyword": "presentation",
-                        "score": 0.1491
+                        "keyword": "pdf",
+                        "score": 0.1697
                     },
                     {
                         "keyword": "samil press",
-                        "score": 0.1455
+                        "score": 0.1621
                     },
                     {
                         "keyword": "release results",
-                        "score": 0.1455
+                        "score": 0.1621
                     },
                     {
                         "keyword": "financial performance",
-                        "score": 0.1355
+                        "score": 0.1461
                     },
                     {
-                        "keyword": "quarterly",
-                        "score": 0.1169
+                        "keyword": "presentation",
+                        "score": 0.1388
                     },
                     {
                         "keyword": "presentation result",
-                        "score": 0.1132
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "quarterly",
+                        "score": 0.12
                     },
                     {
                         "keyword": "pdf mb",
-                        "score": 0.1084
+                        "score": 0.1169
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:07.468386"
+                "processed_at": "2026-12-25T11:02:38.578168"
             }
         },
         {
             "chunk_id": "website_homepage_chunk_0002",
             "chunk_index": 2,
-            "text": "on Q2 FY27 Results . PDF — 495 kB • Financial Performance And Quarterly Results SAMIL Presentation on Results Q1 FY27 . PDF — 11.3 mB • Financial Performance And Quarterly Results SAMIL Press Release on Q1 FY27 Results . PDF — 347 kB • New Reports SAMIL Annual Report 2025-26 . PDF — 40.4 mB • Financial Performance And Quarterly Results SAMIL Presentation on Results Q4 FY26 . PDF — 13.1 mB Company Updates • Financial Performance And Quarterly Results SAMIL Presentation on Results Q2 FY27 . PDF — 9.4 mB For more details • Financial Performance And Quarterly Results SAMIL Press Release on Q2 FY27 Results . PDF — 495 kB For more details • Financial Performance And Quarterly Results SAMIL Presentation on Results Q1 FY27 . PDF — 11.3 mB For more details • Financial Performance And Quarterly Results SAMIL Press Release on Q1 FY27 Results . PDF — 347 kB For more details • New Reports SAMIL Annual Report 2025-26 . PDF — 40.4 mB For more details • Financial Performance And Quarterly Results SAMIL Presentation on Results Q4 FY26 .",
-            "word_count": 185,
-            "character_count": 1035,
+            "text": "And Quarterly Results SAMIL Presentation on Results Q1 FY27 . PDF — 11.3 mB • Financial Performance And Quarterly Results SAMIL Press Release on Q1 FY27 Results . PDF — 347 kB • New Reports SAMIL Annual Report 2025-26 . PDF — 40.4 mB • Financial Performance And Quarterly Results SAMIL Presentation on Results Q4 FY26 . PDF — 13.1 mB Company Updates • Financial Performance And Quarterly Results SAMIL Presentation on Results Q2 FY27 . PDF — 9.4 mB For more details • Financial Performance And Quarterly Results SAMIL Press Release on Q2 FY27 Results . PDF — 495 kB For more details • Financial Performance And Quarterly Results SAMIL Presentation on Results Q1 FY27 . PDF — 11.3 mB For more details • Financial Performance And Quarterly Results SAMIL Press Release on Q1 FY27 Results . PDF — 347 kB For more details • New Reports SAMIL Annual Report 2025-26 . PDF — 40.4 mB For more details • Financial Performance And Quarterly Results SAMIL Presentation on Results Q4 FY26 .",
+            "word_count": 173,
+            "character_count": 977,
             "metadata": {
                 "source_file": "homepage.json",
                 "source_type": "website",
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "results samil",
-                        "score": 0.4043
-                    },
-                    {
-                        "keyword": "samil",
-                        "score": 0.3742
+                        "score": 0.4503
                     },
                     {
                         "keyword": "results",
-                        "score": 0.3625
+                        "score": 0.4016
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.3173
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.2339
+                        "score": 0.1983
                     },
                     {
                         "keyword": "samil presentation",
-                        "score": 0.1779
-                    },
-                    {
-                        "keyword": "pdf",
-                        "score": 0.1626
+                        "score": 0.1981
                     },
                     {
                         "keyword": "performance quarterly",
-                        "score": 0.1617
+                        "score": 0.1801
                     },
                     {
                         "keyword": "quarterly results",
-                        "score": 0.1617
+                        "score": 0.1801
                     },
                     {
-                        "keyword": "presentation",
-                        "score": 0.1491
+                        "keyword": "pdf",
+                        "score": 0.1697
                     },
                     {
                         "keyword": "samil press",
-                        "score": 0.1455
+                        "score": 0.1621
                     },
                     {
                         "keyword": "release results",
-                        "score": 0.1455
+                        "score": 0.1621
                     },
                     {
                         "keyword": "financial performance",
-                        "score": 0.1355
+                        "score": 0.1461
                     },
                     {
-                        "keyword": "quarterly",
-                        "score": 0.1169
+                        "keyword": "presentation",
+                        "score": 0.1388
                     },
                     {
                         "keyword": "presentation result",
-                        "score": 0.1132
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "quarterly",
+                        "score": 0.12
                     },
                     {
                         "keyword": "pdf mb",
-                        "score": 0.1084
+                        "score": 0.1169
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:07.468386"
+                "processed_at": "2026-12-25T11:02:38.578168"
             }
         },
         {
@@ -177,74 +177,74 @@
                 "keywords": [
                     {
                         "keyword": "results samil",
-                        "score": 0.4043
-                    },
-                    {
-                        "keyword": "samil",
-                        "score": 0.3742
+                        "score": 0.4503
                     },
                     {
                         "keyword": "results",
-                        "score": 0.3625
+                        "score": 0.4016
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.3173
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.2339
+                        "score": 0.1983
                     },
                     {
                         "keyword": "samil presentation",
-                        "score": 0.1779
-                    },
-                    {
-                        "keyword": "pdf",
-                        "score": 0.1626
+                        "score": 0.1981
                     },
                     {
                         "keyword": "performance quarterly",
-                        "score": 0.1617
+                        "score": 0.1801
                     },
                     {
                         "keyword": "quarterly results",
-                        "score": 0.1617
+                        "score": 0.1801
                     },
                     {
-                        "keyword": "presentation",
-                        "score": 0.1491
+                        "keyword": "pdf",
+                        "score": 0.1697
                     },
                     {
                         "keyword": "samil press",
-                        "score": 0.1455
+                        "score": 0.1621
                     },
                     {
                         "keyword": "release results",
-                        "score": 0.1455
+                        "score": 0.1621
                     },
                     {
                         "keyword": "financial performance",
-                        "score": 0.1355
+                        "score": 0.1461
                     },
                     {
-                        "keyword": "quarterly",
-                        "score": 0.1169
+                        "keyword": "presentation",
+                        "score": 0.1388
                     },
                     {
                         "keyword": "presentation result",
-                        "score": 0.1132
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "quarterly",
+                        "score": 0.12
                     },
                     {
                         "keyword": "pdf mb",
-                        "score": 0.1084
+                        "score": 0.1169
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:07.468386"
+                "processed_at": "2026-12-25T11:02:38.578168"
             }
         },
         {
             "chunk_id": "website_homepage_chunk_0004",
             "chunk_index": 4,
-            "text": "Financial Results for Q2 FY26 More investor updates Our Carbon Net Zero Ambition Sustainability The Motherson Way Make with Motherson Looking for a specific Motherson address? Find out at our complete address directory. Find out at our complete address directory. Ordinary people doing extraordinary things Your career opportunities Your career opportunities What people say Brazil Daniella Viola Modules & Polymer Products Division Germany Eric Harloff Service Division China Jack Li Integrated Assemblies Spain Manuel Gasca Vision Systems Division Germany Maria Gutierrez Service Division Germany Pedro dos Santos Service Division Serbia Violeta Djordjevic Modules & Polymer Products Division India Virendra Raghunathrao Rode Health & Medical Serbia Dusica Filic Wiring Harness Division Business divisions Wiring Harness Vision Systems Modules & Polymer Products Integrated Assemblies Vehicle Systems Elastomers Lighting & Electronics Precision Metals & Modules Technology & Industrial Solutions Logistics Solutions Aerospace Health & Medical Services ✕ × We use functional, analytical and third-party cookies to ensure that this website functions optimally. Learn more about our cookie policy Allow cookies Change cookie settings close Cookies on this website We place functional cookies in order for this website to function properly and analytical cookies with which we can measure the use of the website. These cookies do not use personal data. Give your consent below for cookies that do process personal data.",
-            "word_count": 218,
-            "character_count": 1517,
+            "text": "Financial Results for Q2 FY26 More investor updates Our Carbon Net Zero Ambition Sustainability The Motherson Way Make with Motherson Looking for a specific Motherson address? Find out at our complete address directory. Find out at our complete address directory. Ordinary people doing extraordinary things Your career opportunities Your career opportunities What people say Brazil Daniella Viola Modules & Polymer Products Division Germany Eric Harloff Service Division China Jack Li Integrated Assemblies Spain Manuel Gasca Vision Systems Division Germany Maria Gutierrez Service Division Germany Pedro dos Santos Service Division Serbia Violeta Djordjevic Modules & Polymer Products Division India Virendra Raghunathrao Rode Health & Medical Serbia Dusica Filic Wiring Harness Division Business divisions Wiring Harness Vision Systems Modules & Polymer Products Integrated Assemblies Vehicle Systems Elastomers Lighting & Electronics Precision Metals & Modules Technology & Industrial Solutions Logistics Solutions Aerospace Health & Medical Services",
+            "word_count": 143,
+            "character_count": 1053,
             "metadata": {
                 "source_file": "homepage.json",
                 "source_type": "website",
@@ -253,142 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "results samil",
-                        "score": 0.4043
-                    },
-                    {
-                        "keyword": "samil",
-                        "score": 0.3742
+                        "score": 0.4503
                     },
                     {
                         "keyword": "results",
-                        "score": 0.3625
-                    },
-                    {
-                        "keyword": "financial",
-                        "score": 0.2339
-                    },
-                    {
-                        "keyword": "samil presentation",
-                        "score": 0.1779
-                    },
-                    {
-                        "keyword": "pdf",
-                        "score": 0.1626
-                    },
-                    {
-                        "keyword": "performance quarterly",
-                        "score": 0.1617
-                    },
-                    {
-                        "keyword": "quarterly results",
-                        "score": 0.1617
-                    },
-                    {
-                        "keyword": "presentation",
-                        "score": 0.1491
-                    },
-                    {
-                        "keyword": "samil press",
-                        "score": 0.1455
-                    },
-                    {
-                        "keyword": "release results",
-                        "score": 0.1455
-                    },
-                    {
-                        "keyword": "financial performance",
-                        "score": 0.1355
-                    },
-                    {
-                        "keyword": "quarterly",
-                        "score": 0.1169
-                    },
-                    {
-                        "keyword": "presentation result",
-                        "score": 0.1132
-                    },
-                    {
-                        "keyword": "pdf mb",
-                        "score": 0.1084
-                    }
-                ],
-                "processed_at": "2026-12-23T15:45:07.468386"
-            }
-        },
-        {
-            "chunk_id": "website_homepage_chunk_0005",
-            "chunk_index": 5,
-            "text": "cookies in order for this website to function properly and analytical cookies with which we can measure the use of the website. These cookies do not use personal data. Give your consent below for cookies that do process personal data. Learn more about our cookie policy I want Google Maps Yes No This allows you to use Google Maps on this website and allows the placement of cookies by Google Maps, this platform can follow you and use your internet behavior for other purposes. I allow Analytics Tools Yes No This allows us to analyze the use of our website. This does not include any personal data and cannot identify you on third-party websites - including those of analytics providers Save close",
-            "word_count": 122,
-            "character_count": 699,
-            "metadata": {
-                "source_file": "homepage.json",
-                "source_type": "website",
-                "source_url": "https://www.motherson.com/",
-                "title": "Motherson Group",
-                "keywords": [
-                    {
-                        "keyword": "results samil",
-                        "score": 0.4043
+                        "score": 0.4016
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.3742
-                    },
-                    {
-                        "keyword": "results",
-                        "score": 0.3625
+                        "score": 0.3173
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.2339
+                        "score": 0.1983
                     },
                     {
                         "keyword": "samil presentation",
-                        "score": 0.1779
-                    },
-                    {
-                        "keyword": "pdf",
-                        "score": 0.1626
+                        "score": 0.1981
                     },
                     {
                         "keyword": "performance quarterly",
-                        "score": 0.1617
+                        "score": 0.1801
                     },
                     {
                         "keyword": "quarterly results",
-                        "score": 0.1617
+                        "score": 0.1801
                     },
                     {
-                        "keyword": "presentation",
-                        "score": 0.1491
+                        "keyword": "pdf",
+                        "score": 0.1697
                     },
                     {
                         "keyword": "samil press",
-                        "score": 0.1455
+                        "score": 0.1621
                     },
                     {
                         "keyword": "release results",
-                        "score": 0.1455
+                        "score": 0.1621
                     },
                     {
                         "keyword": "financial performance",
-                        "score": 0.1355
+                        "score": 0.1461
                     },
                     {
-                        "keyword": "quarterly",
-                        "score": 0.1169
+                        "keyword": "presentation",
+                        "score": 0.1388
                     },
                     {
                         "keyword": "presentation result",
-                        "score": 0.1132
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "quarterly",
+                        "score": 0.12
                     },
                     {
                         "keyword": "pdf mb",
-                        "score": 0.1084
+                        "score": 0.1169
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:07.468386"
+                "processed_at": "2026-12-25T11:02:38.578168"
             }
         }
     ]

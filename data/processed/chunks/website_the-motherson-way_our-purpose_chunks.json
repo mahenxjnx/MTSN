@@ -1,0 +1,91 @@
+{
+    "document_metadata": {
+        "source_file": "the-motherson-way_our-purpose.json",
+        "source_type": "website",
+        "title": "Our Purpose - Motherson Group",
+        "source_url": "https://www.motherson.com/the-motherson-way/our-purpose",
+        "chunk_count": 1,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:35.669304"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_the-motherson-way_our-purpose_chunk_0001",
+            "chunk_index": 1,
+            "text": "Our Purpose \"Together we strive to continuously delight all who put trust in us and go after seemingly impossible goals, so that we provide sustainable opportunities for our associates and are proud to be part of something larger than ourselves.\" For Motherson, it is important to understand why we do what we do. We believe our work matters, and it is focused on creating value for all our stakeholders. This conviction led us to embark on a collective journey to define our purpose. What is it that drives and inspires us every day.",
+            "word_count": 93,
+            "character_count": 534,
+            "metadata": {
+                "source_file": "the-motherson-way_our-purpose.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/the-motherson-way/our-purpose",
+                "title": "Our Purpose - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "purpose",
+                        "score": 0.2927
+                    },
+                    {
+                        "keyword": "inspire",
+                        "score": 0.2553
+                    },
+                    {
+                        "keyword": "focus create",
+                        "score": 0.2553
+                    },
+                    {
+                        "keyword": "continuously",
+                        "score": 0.2207
+                    },
+                    {
+                        "keyword": "collective",
+                        "score": 0.2207
+                    },
+                    {
+                        "keyword": "value stakeholder",
+                        "score": 0.2078
+                    },
+                    {
+                        "keyword": "create value",
+                        "score": 0.2078
+                    },
+                    {
+                        "keyword": "proud",
+                        "score": 0.2022
+                    },
+                    {
+                        "keyword": "define",
+                        "score": 0.2022
+                    },
+                    {
+                        "keyword": "strive",
+                        "score": 0.1969
+                    },
+                    {
+                        "keyword": "goal",
+                        "score": 0.1919
+                    },
+                    {
+                        "keyword": "journey",
+                        "score": 0.1873
+                    },
+                    {
+                        "keyword": "matter",
+                        "score": 0.1829
+                    },
+                    {
+                        "keyword": "day",
+                        "score": 0.1829
+                    },
+                    {
+                        "keyword": "important",
+                        "score": 0.1788
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:42.149713"
+            }
+        }
+    ]
+}

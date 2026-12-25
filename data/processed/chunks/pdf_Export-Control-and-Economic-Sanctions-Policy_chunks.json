@@ -1,0 +1,851 @@
+{
+    "document_metadata": {
+        "source_file": "Export-Control-and-Economic-Sanctions-Policy.txt",
+        "source_type": "pdf",
+        "title": "Export-Control-and-Economic-Sanctions-Policy",
+        "source_url": "",
+        "chunk_count": 11,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:31.113503"
+    },
+    "chunks": [
+        {
+            "chunk_id": "pdf_Export-Control-and-Economic-Sanctions-Policy_chunk_0001",
+            "chunk_index": 1,
+            "text": "--- Page 1 --- EXPORT CONTROL AND ECONOMIC SANCTIONS POLICY This Policy sets Motherson's principles on global export control and sanctions compliance: transaction screening, due diligence, controlled-data handling, anti-evasion and breach consequences. Area of application: Motherson group companies, employees, representatives, service providers, customers and contractors. Adopted by the Board of Directors of Samvardhana Motherson International Limited Version: 2 Release Date: November 5, 2026 Document Number: FY26-GP-15 Registered Office: Unit 705, C Wing, ONE BKC, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051, India Registration Number: L35106MH1986PLC284510 Email: Website: --- Page 2 --- EXPORT CONTROL AND ECONOMIC SANCTIONS POLICY Release Date: November 5, 2026 Document Number: FY26-GP-15 2 TABLE OF CONTENTS 1. INTRODUCTION ....................................................................................................................... 3 2. APPLICABILITY AND SCOPE .................................................................................................... 3 3. EXPORT CONTROL AND ECONOMIC SANCTIONS – KEY PRINCIPLES ................................. 4 4. OBLIGATIONS OF EMPLOYEES, SERVICE PROVIDERS AND CONTRACTORS ....................... 6 5. CONSEQUENCES OF BREACH ............................................................................................... 6 6. REPORTING MECHANISMS ..................................................................................................... 7 7. POLICY CLARIFICATIONS ........................................................................................................ 7 --- Page 3 --- EXPORT CONTROL AND ECONOMIC SANCTIONS POLICY Release Date: November 5, 2026 Document Number: FY26-GP-15 3 1. INTRODUCTION Motherson has a vision “to be a globally preferred sustainable solutions provider.”",
+            "word_count": 192,
+            "character_count": 1903,
+            "metadata": {
+                "source_file": "Export-Control-and-Economic-Sanctions-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Export-Control-and-Economic-Sanctions-Policy",
+                "keywords": [
+                    {
+                        "keyword": "export",
+                        "score": 0.4531
+                    },
+                    {
+                        "keyword": "export control",
+                        "score": 0.4334
+                    },
+                    {
+                        "keyword": "control economic",
+                        "score": 0.2709
+                    },
+                    {
+                        "keyword": "control",
+                        "score": 0.2584
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.2135
+                    },
+                    {
+                        "keyword": "sanction",
+                        "score": 0.2052
+                    },
+                    {
+                        "keyword": "economic",
+                        "score": 0.1665
+                    },
+                    {
+                        "keyword": "economic sanction",
+                        "score": 0.1486
+                    },
+                    {
+                        "keyword": "economic sanctions",
+                        "score": 0.1354
+                    },
+                    {
+                        "keyword": "sanctions",
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1217
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1135
+                    },
+                    {
+                        "keyword": "sanctions policy",
+                        "score": 0.1084
+                    },
+                    {
+                        "keyword": "page export",
+                        "score": 0.104
+                    },
+                    {
+                        "keyword": "service provider",
+                        "score": 0.1017
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:51.658938"
+            }
+        },
+        {
+            "chunk_id": "pdf_Export-Control-and-Economic-Sanctions-Policy_chunk_0002",
+            "chunk_index": 2,
+            "text": "..................................................................................................... 7 7. POLICY CLARIFICATIONS ........................................................................................................ 7 --- Page 3 --- EXPORT CONTROL AND ECONOMIC SANCTIONS POLICY Release Date: November 5, 2026 Document Number: FY26-GP-15 3 1. INTRODUCTION Motherson has a vision “to be a globally preferred sustainable solutions provider.” As a global company with a geographically diverse employee, customer, and partner base developing products with global reach, it is important for Motherson employees and all other stakeholders to understand export control and economic sanction rules, including those pertaining to deemed exports. Adherence to export control and sanctions laws is imperative to becoming a globally preferred solution provider. Motherson firmly believes that the import and export of goods, services and information, and the provision of funds for these transactions must comply with all the applicable laws, including sanctions, embargoes, regulations, government orders and policies. For the purposes of this Export Control and Economic Sanctions Policy (“Policy”), “Motherson” includes all the direct and indirect subsidiaries, associated companies, group companies, partnerships and joint ventures of Samvardhana Motherson International Limited. It is important to understand that violation of export control and sanction laws and rules may result in penalties, including fines, imprisonment, loss of export privileges and also has the potential to disrupt the existing business relationship of Motherson.",
+            "word_count": 206,
+            "character_count": 1648,
+            "metadata": {
+                "source_file": "Export-Control-and-Economic-Sanctions-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Export-Control-and-Economic-Sanctions-Policy",
+                "keywords": [
+                    {
+                        "keyword": "export",
+                        "score": 0.4531
+                    },
+                    {
+                        "keyword": "export control",
+                        "score": 0.4334
+                    },
+                    {
+                        "keyword": "control economic",
+                        "score": 0.2709
+                    },
+                    {
+                        "keyword": "control",
+                        "score": 0.2584
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.2135
+                    },
+                    {
+                        "keyword": "sanction",
+                        "score": 0.2052
+                    },
+                    {
+                        "keyword": "economic",
+                        "score": 0.1665
+                    },
+                    {
+                        "keyword": "economic sanction",
+                        "score": 0.1486
+                    },
+                    {
+                        "keyword": "economic sanctions",
+                        "score": 0.1354
+                    },
+                    {
+                        "keyword": "sanctions",
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1217
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1135
+                    },
+                    {
+                        "keyword": "sanctions policy",
+                        "score": 0.1084
+                    },
+                    {
+                        "keyword": "page export",
+                        "score": 0.104
+                    },
+                    {
+                        "keyword": "service provider",
+                        "score": 0.1017
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:51.658938"
+            }
+        },
+        {
+            "chunk_id": "pdf_Export-Control-and-Economic-Sanctions-Policy_chunk_0003",
+            "chunk_index": 3,
+            "text": "Limited. It is important to understand that violation of export control and sanction laws and rules may result in penalties, including fines, imprisonment, loss of export privileges and also has the potential to disrupt the existing business relationship of Motherson. The purpose of this Policy isto (i) increase awareness of the basic requirements of export control and sanctions laws; (ii) set forth Motherson’s approach to identifying and managing export controls and economic sanctions related risks; (iii) set forth the principles and measures that Motherson follows to comply with export control and economic sanction rules and regulations; and (iv) identify, mitigate, and manage trade controls risk in the jurisdictions where it operates. 2. APPLICABILITY AND SCOPE The Policy emphasizes the importance of export control and economic sanctions in the international business of Motherson, with respect to its representatives, employees, and contractors and provides a basis for conducting business within the group. Motherson companies and employees are expected to comply with all specific local legislation and other applicable legislation on export control and economic sanction in relation to their day-to-day operations. This Policy is approved at board level of Motherson and shall be implemented in letter and spirit by the management of Motherson. --- Page 4 --- EXPORT CONTROL AND ECONOMIC SANCTIONS POLICY Release Date: November 5, 2026 Document Number:",
+            "word_count": 218,
+            "character_count": 1471,
+            "metadata": {
+                "source_file": "Export-Control-and-Economic-Sanctions-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Export-Control-and-Economic-Sanctions-Policy",
+                "keywords": [
+                    {
+                        "keyword": "export",
+                        "score": 0.4531
+                    },
+                    {
+                        "keyword": "export control",
+                        "score": 0.4334
+                    },
+                    {
+                        "keyword": "control economic",
+                        "score": 0.2709
+                    },
+                    {
+                        "keyword": "control",
+                        "score": 0.2584
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.2135
+                    },
+                    {
+                        "keyword": "sanction",
+                        "score": 0.2052
+                    },
+                    {
+                        "keyword": "economic",
+                        "score": 0.1665
+                    },
+                    {
+                        "keyword": "economic sanction",
+                        "score": 0.1486
+                    },
+                    {
+                        "keyword": "economic sanctions",
+                        "score": 0.1354
+                    },
+                    {
+                        "keyword": "sanctions",
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1217
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1135
+                    },
+                    {
+                        "keyword": "sanctions policy",
+                        "score": 0.1084
+                    },
+                    {
+                        "keyword": "page export",
+                        "score": 0.104
+                    },
+                    {
+                        "keyword": "service provider",
+                        "score": 0.1017
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:51.658938"
+            }
+        },
+        {
+            "chunk_id": "pdf_Export-Control-and-Economic-Sanctions-Policy_chunk_0004",
+            "chunk_index": 4,
+            "text": "operations. This Policy is approved at board level of Motherson and shall be implemented in letter and spirit by the management of Motherson. --- Page 4 --- EXPORT CONTROL AND ECONOMIC SANCTIONS POLICY Release Date: November 5, 2026 Document Number: FY26-GP-15 4 3. EXPORT CONTROL AND ECONOMIC SANCTIONS – KEY PRINCIPLES Motherson recognises that the solutions, services, products, deliverables, and goods (collectively, “Products”) it supplies may be subject to the export control and sanctions laws of many countries based on the applicable jurisdictions including, but not limited to: 3.1. India (the Foreign Trade (Development and Regulation) Act) and SCOMET guidelines; 3.2. US (the International Traffic in Arms Regulations (“ITAR”)); the Export Administration Regulations (“EAR”), administered by the Bureau of Industry and Security (“BIS”)); and the Office of Foreign Assets Control (“OFAC”) of the US Department of the Treasury; 3.3. EU (Regulation EC 428/2009, applicable to all EU Member States and EU sanctions programs); 3.4. Japan (the Foreign Exchange and Foreign Trade Act); 3.5. Singapore (the Strategic Goods (Control) Act)); 3.6. South Africa (the National Conventional Arms Control Act, and the International Trade Administration Act); 3.7. Canada (Controlled Goods Program); and 3.8. China (Export Control Law of PRC). Motherson does not permit sales or exports of its Products to unauthorized users or for unauthorized use.",
+            "word_count": 214,
+            "character_count": 1445,
+            "metadata": {
+                "source_file": "Export-Control-and-Economic-Sanctions-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Export-Control-and-Economic-Sanctions-Policy",
+                "keywords": [
+                    {
+                        "keyword": "export",
+                        "score": 0.4531
+                    },
+                    {
+                        "keyword": "export control",
+                        "score": 0.4334
+                    },
+                    {
+                        "keyword": "control economic",
+                        "score": 0.2709
+                    },
+                    {
+                        "keyword": "control",
+                        "score": 0.2584
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.2135
+                    },
+                    {
+                        "keyword": "sanction",
+                        "score": 0.2052
+                    },
+                    {
+                        "keyword": "economic",
+                        "score": 0.1665
+                    },
+                    {
+                        "keyword": "economic sanction",
+                        "score": 0.1486
+                    },
+                    {
+                        "keyword": "economic sanctions",
+                        "score": 0.1354
+                    },
+                    {
+                        "keyword": "sanctions",
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1217
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1135
+                    },
+                    {
+                        "keyword": "sanctions policy",
+                        "score": 0.1084
+                    },
+                    {
+                        "keyword": "page export",
+                        "score": 0.104
+                    },
+                    {
+                        "keyword": "service provider",
+                        "score": 0.1017
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:51.658938"
+            }
+        },
+        {
+            "chunk_id": "pdf_Export-Control-and-Economic-Sanctions-Policy_chunk_0005",
+            "chunk_index": 5,
+            "text": "Conventional Arms Control Act, and the International Trade Administration Act); 3.7. Canada (Controlled Goods Program); and 3.8. China (Export Control Law of PRC). Motherson does not permit sales or exports of its Products to unauthorized users or for unauthorized use. This means that Motherson does not permit sales or export to anyone located in jurisdictions under any trade embargo or identified as a denied or restricted party for receipt of particular information or goods. Therefore, Motherson employees are expected to: (i) verify if a transaction is prohibited or if it requires an export authorization. Motherson employees are required to screen potential transactions and customers to determine if the transaction can proceed, with an export authorization, if necessary, or must be halted if the transaction triggers concerns in one or more screens. The screening requirement applies to all orders including those eligible for export without an export authorization. Screening may focus on, as necessary: • Jurisdiction / applicable country; • Classification of the product; • Embargoed countries / “countries of concern”; • Restricted parties (entities or persons); • Red flags; and --- Page 5 --- EXPORT CONTROL AND ECONOMIC SANCTIONS POLICY Release Date: November 5, 2026 Document Number:",
+            "word_count": 197,
+            "character_count": 1303,
+            "metadata": {
+                "source_file": "Export-Control-and-Economic-Sanctions-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Export-Control-and-Economic-Sanctions-Policy",
+                "keywords": [
+                    {
+                        "keyword": "export",
+                        "score": 0.4531
+                    },
+                    {
+                        "keyword": "export control",
+                        "score": 0.4334
+                    },
+                    {
+                        "keyword": "control economic",
+                        "score": 0.2709
+                    },
+                    {
+                        "keyword": "control",
+                        "score": 0.2584
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.2135
+                    },
+                    {
+                        "keyword": "sanction",
+                        "score": 0.2052
+                    },
+                    {
+                        "keyword": "economic",
+                        "score": 0.1665
+                    },
+                    {
+                        "keyword": "economic sanction",
+                        "score": 0.1486
+                    },
+                    {
+                        "keyword": "economic sanctions",
+                        "score": 0.1354
+                    },
+                    {
+                        "keyword": "sanctions",
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1217
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1135
+                    },
+                    {
+                        "keyword": "sanctions policy",
+                        "score": 0.1084
+                    },
+                    {
+                        "keyword": "page export",
+                        "score": 0.104
+                    },
+                    {
+                        "keyword": "service provider",
+                        "score": 0.1017
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:51.658938"
+            }
+        },
+        {
+            "chunk_id": "pdf_Export-Control-and-Economic-Sanctions-Policy_chunk_0006",
+            "chunk_index": 6,
+            "text": "country; • Classification of the product; • Embargoed countries / “countries of concern”; • Restricted parties (entities or persons); • Red flags; and --- Page 5 --- EXPORT CONTROL AND ECONOMIC SANCTIONS POLICY Release Date: November 5, 2026 Document Number: FY26-GP-15 5 • End-use and end-user (screening for nuclear / chemical / biological weapons / missiles use / military use in an arms embargoed country). (ii) perform due diligence of Motherson’s customers’ and suppliers’ business operations and activities. The employees must examine this closely to determine if the likely end-use is export-controlled, or if there is a risk of potential diversion to a restricted party or country. (iii) understand that the business may involve the transfer or receipt of a customer’s data and related information. (iv) take precautions in transfer of export-controlled data to other parties without appropriate export authorizations, in any context, including through e-mail, internet transfer, visual presentations, meetings, and telephone calls. As the deﬁnition of controlled data may be very broad, activities related to transfer of controlled data can potentially give rise to signiﬁcant risks to Motherson. As such, this Policy requires Motherson’s customers not to provide Motherson with any export- controlled data.",
+            "word_count": 196,
+            "character_count": 1317,
+            "metadata": {
+                "source_file": "Export-Control-and-Economic-Sanctions-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Export-Control-and-Economic-Sanctions-Policy",
+                "keywords": [
+                    {
+                        "keyword": "export",
+                        "score": 0.4531
+                    },
+                    {
+                        "keyword": "export control",
+                        "score": 0.4334
+                    },
+                    {
+                        "keyword": "control economic",
+                        "score": 0.2709
+                    },
+                    {
+                        "keyword": "control",
+                        "score": 0.2584
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.2135
+                    },
+                    {
+                        "keyword": "sanction",
+                        "score": 0.2052
+                    },
+                    {
+                        "keyword": "economic",
+                        "score": 0.1665
+                    },
+                    {
+                        "keyword": "economic sanction",
+                        "score": 0.1486
+                    },
+                    {
+                        "keyword": "economic sanctions",
+                        "score": 0.1354
+                    },
+                    {
+                        "keyword": "sanctions",
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1217
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1135
+                    },
+                    {
+                        "keyword": "sanctions policy",
+                        "score": 0.1084
+                    },
+                    {
+                        "keyword": "page export",
+                        "score": 0.104
+                    },
+                    {
+                        "keyword": "service provider",
+                        "score": 0.1017
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:51.658938"
+            }
+        },
+        {
+            "chunk_id": "pdf_Export-Control-and-Economic-Sanctions-Policy_chunk_0007",
+            "chunk_index": 7,
+            "text": "deﬁnition of controlled data may be very broad, activities related to transfer of controlled data can potentially give rise to signiﬁcant risks to Motherson. As such, this Policy requires Motherson’s customers not to provide Motherson with any export- controlled data. However, in instances where the project with the customer requires the exchange of controlled data, such project must be reviewed as soon as possible by the export compliance team, and the customer should speciﬁcally identify export-controlled data prior to sharing it with Motherson employees. (v) comply with applicable export control regulations, trade embargo, or the relevant applicable restrictions imposed by the country(ies) of export or import. (vi) comply with restrictions imposed on sales or export to, or transactions or purchases with, individuals or entities that appear on any sanctions list prohibiting transactions with such persons, or, if permitted under certain conditions, strictly complies with such conditions. (vii) ensure denial of sales or export of its Products to any person or entity in any country, for the purposes of developing weapons of mass destruction and their delivery systems, including nuclear weapons. --- Page 6 --- EXPORT CONTROL AND ECONOMIC SANCTIONS POLICY Release Date: November 5, 2026 Document Number: FY26-GP-15 6 4. OBLIGATIONS OF EMPLOYEES, SERVICE PROVIDERS AND CONTRACTORS 4.1.",
+            "word_count": 208,
+            "character_count": 1401,
+            "metadata": {
+                "source_file": "Export-Control-and-Economic-Sanctions-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Export-Control-and-Economic-Sanctions-Policy",
+                "keywords": [
+                    {
+                        "keyword": "export",
+                        "score": 0.4531
+                    },
+                    {
+                        "keyword": "export control",
+                        "score": 0.4334
+                    },
+                    {
+                        "keyword": "control economic",
+                        "score": 0.2709
+                    },
+                    {
+                        "keyword": "control",
+                        "score": 0.2584
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.2135
+                    },
+                    {
+                        "keyword": "sanction",
+                        "score": 0.2052
+                    },
+                    {
+                        "keyword": "economic",
+                        "score": 0.1665
+                    },
+                    {
+                        "keyword": "economic sanction",
+                        "score": 0.1486
+                    },
+                    {
+                        "keyword": "economic sanctions",
+                        "score": 0.1354
+                    },
+                    {
+                        "keyword": "sanctions",
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1217
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1135
+                    },
+                    {
+                        "keyword": "sanctions policy",
+                        "score": 0.1084
+                    },
+                    {
+                        "keyword": "page export",
+                        "score": 0.104
+                    },
+                    {
+                        "keyword": "service provider",
+                        "score": 0.1017
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:51.658938"
+            }
+        },
+        {
+            "chunk_id": "pdf_Export-Control-and-Economic-Sanctions-Policy_chunk_0008",
+            "chunk_index": 8,
+            "text": "developing weapons of mass destruction and their delivery systems, including nuclear weapons. --- Page 6 --- EXPORT CONTROL AND ECONOMIC SANCTIONS POLICY Release Date: November 5, 2026 Document Number: FY26-GP-15 6 4. OBLIGATIONS OF EMPLOYEES, SERVICE PROVIDERS AND CONTRACTORS 4.1. Applicable Motherson employees, service providers, customers and contractors must read and apply this Policy and ensure compliance with this Policy. Under no circumstances may a Motherson employee, service provider, or customer act to avoid export control and trade sanctions obligations or detection of a relationship or transaction that would breach this Policy. 4.2. Motherson and its employees, service providers, customers, and contractors shall not structure any transaction to evade applicable export control or economic sanctions or this Policy. This includes, but is not limited to, advising customers and others to amend any information or documents to include false or misleading information, to omit accurate information, or changing, removing, or omitting information from a transaction or any business record that would otherwise lead to detection of an export control or economic sanctions issue. 4.3.",
+            "word_count": 173,
+            "character_count": 1199,
+            "metadata": {
+                "source_file": "Export-Control-and-Economic-Sanctions-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Export-Control-and-Economic-Sanctions-Policy",
+                "keywords": [
+                    {
+                        "keyword": "export",
+                        "score": 0.4531
+                    },
+                    {
+                        "keyword": "export control",
+                        "score": 0.4334
+                    },
+                    {
+                        "keyword": "control economic",
+                        "score": 0.2709
+                    },
+                    {
+                        "keyword": "control",
+                        "score": 0.2584
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.2135
+                    },
+                    {
+                        "keyword": "sanction",
+                        "score": 0.2052
+                    },
+                    {
+                        "keyword": "economic",
+                        "score": 0.1665
+                    },
+                    {
+                        "keyword": "economic sanction",
+                        "score": 0.1486
+                    },
+                    {
+                        "keyword": "economic sanctions",
+                        "score": 0.1354
+                    },
+                    {
+                        "keyword": "sanctions",
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1217
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1135
+                    },
+                    {
+                        "keyword": "sanctions policy",
+                        "score": 0.1084
+                    },
+                    {
+                        "keyword": "page export",
+                        "score": 0.104
+                    },
+                    {
+                        "keyword": "service provider",
+                        "score": 0.1017
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:51.658938"
+            }
+        },
+        {
+            "chunk_id": "pdf_Export-Control-and-Economic-Sanctions-Policy_chunk_0009",
+            "chunk_index": 9,
+            "text": "or documents to include false or misleading information, to omit accurate information, or changing, removing, or omitting information from a transaction or any business record that would otherwise lead to detection of an export control or economic sanctions issue. 4.3. Motherson and its employees, service providers, customers, and contractors acknowledge that they may be subject to the export control or economic sanctions laws not only of the country or countries in which they live and work, but also of the country or countries of which they are a citizen, permanent resident, or visa holder. In addition, mere presence in a country, even on a transitory basis, may make them subject to the laws of that country while they are within or transiting through it. It is the responsibility of each and every such individual or entity to understand and meet their export control or economic sanctions obligations as a citizen of a particular country or as a result of their presence in a particular country.",
+            "word_count": 165,
+            "character_count": 1007,
+            "metadata": {
+                "source_file": "Export-Control-and-Economic-Sanctions-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Export-Control-and-Economic-Sanctions-Policy",
+                "keywords": [
+                    {
+                        "keyword": "export",
+                        "score": 0.4531
+                    },
+                    {
+                        "keyword": "export control",
+                        "score": 0.4334
+                    },
+                    {
+                        "keyword": "control economic",
+                        "score": 0.2709
+                    },
+                    {
+                        "keyword": "control",
+                        "score": 0.2584
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.2135
+                    },
+                    {
+                        "keyword": "sanction",
+                        "score": 0.2052
+                    },
+                    {
+                        "keyword": "economic",
+                        "score": 0.1665
+                    },
+                    {
+                        "keyword": "economic sanction",
+                        "score": 0.1486
+                    },
+                    {
+                        "keyword": "economic sanctions",
+                        "score": 0.1354
+                    },
+                    {
+                        "keyword": "sanctions",
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1217
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1135
+                    },
+                    {
+                        "keyword": "sanctions policy",
+                        "score": 0.1084
+                    },
+                    {
+                        "keyword": "page export",
+                        "score": 0.104
+                    },
+                    {
+                        "keyword": "service provider",
+                        "score": 0.1017
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:51.658938"
+            }
+        },
+        {
+            "chunk_id": "pdf_Export-Control-and-Economic-Sanctions-Policy_chunk_0010",
+            "chunk_index": 10,
+            "text": "is the responsibility of each and every such individual or entity to understand and meet their export control or economic sanctions obligations as a citizen of a particular country or as a result of their presence in a particular country. 5. CONSEQUENCES OF BREACH Failure to comply with relevant export control laws constitutes a breach of legal or regulatory requirements and this Policy, and can expose Motherson to significant reputational damage, legal and regulatory actions, and financial loss, and can expose individual employees, service providers, customers, and contractors involved in any violation to substantial fines and imprisonment. Motherson has a zero-tolerance approach to intentional violations of this Policy or applicable export control and economic sanction regimes. If an employee fails to comply with this Policy, then he or she may be subject to disciplinary action that may include dismissal from employment. Disciplinary measures will depend on the circumstances of the violation and will be applied in a manner consistent with Motherson policies. In addition, employees who violate --- Page 7 --- EXPORT CONTROL AND ECONOMIC SANCTIONS POLICY Release Date: November 5, 2026 Document Number: FY26-GP-15 7 the law during the course of their employment may also be subject to criminal and civil action.",
+            "word_count": 203,
+            "character_count": 1328,
+            "metadata": {
+                "source_file": "Export-Control-and-Economic-Sanctions-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Export-Control-and-Economic-Sanctions-Policy",
+                "keywords": [
+                    {
+                        "keyword": "export",
+                        "score": 0.4531
+                    },
+                    {
+                        "keyword": "export control",
+                        "score": 0.4334
+                    },
+                    {
+                        "keyword": "control economic",
+                        "score": 0.2709
+                    },
+                    {
+                        "keyword": "control",
+                        "score": 0.2584
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.2135
+                    },
+                    {
+                        "keyword": "sanction",
+                        "score": 0.2052
+                    },
+                    {
+                        "keyword": "economic",
+                        "score": 0.1665
+                    },
+                    {
+                        "keyword": "economic sanction",
+                        "score": 0.1486
+                    },
+                    {
+                        "keyword": "economic sanctions",
+                        "score": 0.1354
+                    },
+                    {
+                        "keyword": "sanctions",
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1217
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1135
+                    },
+                    {
+                        "keyword": "sanctions policy",
+                        "score": 0.1084
+                    },
+                    {
+                        "keyword": "page export",
+                        "score": 0.104
+                    },
+                    {
+                        "keyword": "service provider",
+                        "score": 0.1017
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:51.658938"
+            }
+        },
+        {
+            "chunk_id": "pdf_Export-Control-and-Economic-Sanctions-Policy_chunk_0011",
+            "chunk_index": 11,
+            "text": "addition, employees who violate --- Page 7 --- EXPORT CONTROL AND ECONOMIC SANCTIONS POLICY Release Date: November 5, 2026 Document Number: FY26-GP-15 7 the law during the course of their employment may also be subject to criminal and civil action. Motherson may terminate a business relationship with any service provider, customer, or contractor, including terminating all contracts and agreements in force between Motherson and any such party, by means of written notice to the respective party, with immediate effect, without need of judicial recourse, and without liability for compensation or damages of any type or nature in favour of the said party. 6. REPORTING MECHANISMS Motherson has established a Whistleblower Policy, which aims to provide an avenue for Motherson employees to raise their concerns on any Unethical and Improper Practices including non-compliance, and is available at Any non-compliance with this Policy can be raised i) directly with the Chairman, CEO, COO, Head Legal, or any Business Head of the Company or ii) by raising a complaint pursuant to the Whistleblower Policy. 7. POLICY CLARIFICATIONS For any clarifications with regard to the Policy, employees can approach the RCO Policy Administrators by sending an e-mail to the Group Policy email ID Any such email should contain the policy name in the subject line.",
+            "word_count": 211,
+            "character_count": 1349,
+            "metadata": {
+                "source_file": "Export-Control-and-Economic-Sanctions-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Export-Control-and-Economic-Sanctions-Policy",
+                "keywords": [
+                    {
+                        "keyword": "export",
+                        "score": 0.4531
+                    },
+                    {
+                        "keyword": "export control",
+                        "score": 0.4334
+                    },
+                    {
+                        "keyword": "control economic",
+                        "score": 0.2709
+                    },
+                    {
+                        "keyword": "control",
+                        "score": 0.2584
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.2135
+                    },
+                    {
+                        "keyword": "sanction",
+                        "score": 0.2052
+                    },
+                    {
+                        "keyword": "economic",
+                        "score": 0.1665
+                    },
+                    {
+                        "keyword": "economic sanction",
+                        "score": 0.1486
+                    },
+                    {
+                        "keyword": "economic sanctions",
+                        "score": 0.1354
+                    },
+                    {
+                        "keyword": "sanctions",
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1217
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1135
+                    },
+                    {
+                        "keyword": "sanctions policy",
+                        "score": 0.1084
+                    },
+                    {
+                        "keyword": "page export",
+                        "score": 0.104
+                    },
+                    {
+                        "keyword": "service provider",
+                        "score": 0.1017
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:51.658938"
+            }
+        }
+    ]
+}

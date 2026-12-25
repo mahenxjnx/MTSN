@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-23T15:45:14.172018"
+        "chunked_at": "2026-12-25T11:03:32.191250"
     },
     "chunks": [
         {
@@ -24,75 +24,75 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
             "chunk_id": "pdf_SAMIL-Q2FY27-Presentation-on-Results_chunk_0002",
             "chunk_index": 2,
-            "text": "Unaudited Standalone and Consolidated Financial Results for the second quarter and half year ended September 30, 2026; 2. Limited Review Reports on the Standalone and Consolidated Financial Results for the second quarter and half year ended September 30, 2026; 3. Presentation on the performance of the Company for the second quarter and half year ended September 30, 2026; and 4. Copy of the Press Release issued by the Company. The Board Meeting of the Company commenced at 1200 Hours (IST) and concluded at 1450 Hours (IST). The results will be uploaded on Company’s website in compliance with Regulation 46(2)(I)(ii) and Regulation 62(1)(b)(ii) of the SEBI LODR and will be published in the newspapers in terms of Regulation 47(1) and Regulation 52(8) of the SEBI LODR. The above is for your information and records. Thanking you, Yours truly, For Samvardhana Motherson International Limited Alok Goel Company Secretary Regd Office: Unit – 705, C Wing, ONE BKC, G Block Bandra Kurla Complex, Bandra East Mumbai – 400051, Maharashtra (India) Tel: 022-61354800, Fax: 022-61354801 CIN No.: L35106MH1986PLC284510 Email: ALOK GOEL Digitally signed by ALOK GOEL Date: 2026.11.05 14:53:07 +05'30' --- Page 2 --- Q2 FY 2026-27 Results November 2026 Samvardhana Motherson International Limited. (All figures are Rs. in Crores unless specifically mentioned) --- Page 3 --- Key Highlights 01/02.",
-            "word_count": 216,
-            "character_count": 1388,
+            "text": "Unaudited Standalone and Consolidated Financial Results for the second quarter and half year ended September 30, 2026; 2. Limited Review Reports on the Standalone and Consolidated Financial Results for the second quarter and half year ended September 30, 2026; 3. Presentation on the performance of the Company for the second quarter and half year ended September 30, 2026; and 4. Copy of the Press Release issued by the Company. The Board Meeting of the Company commenced at 1200 Hours (IST) and concluded at 1450 Hours (IST). The results will be uploaded on Company’s website in compliance with Regulation 46(2)(I)(ii) and Regulation 62(1)(b)(ii) of the SEBI LODR and will be published in the newspapers in terms of Regulation 47(1) and Regulation 52(8) of the SEBI LODR. The above is for your information and records. Thanking you, Yours truly, For Samvardhana Motherson International Limited Alok Goel Company Secretary Regd Office: Unit – 705, C Wing, ONE BKC, G Block Bandra Kurla Complex, Bandra East Mumbai – 400051, Maharashtra (India) Tel: 022-61354800, Fax: 022-61354801 CIN No.: L35106MH1986PLC284510 Email: ALOK GOEL Digitally signed by ALOK GOEL Date: 2026.11.05 14:53:07 +05'30' --- Page 2 --- Q2 FY 2026 - 27 Results November 2026 Samvardhana Motherson International Limited . (All figures are Rs. in Crores unless specifically mentioned) --- Page 3 --- Key Highlights 01/02.",
+            "word_count": 219,
+            "character_count": 1391,
             "metadata": {
                 "source_file": "SAMIL-Q2FY27-Presentation-on-Results.txt",
                 "source_type": "pdf",
@@ -100,75 +100,75 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
             "chunk_id": "pdf_SAMIL-Q2FY27-Presentation-on-Results_chunk_0003",
             "chunk_index": 3,
-            "text": "GOEL Digitally signed by ALOK GOEL Date: 2026.11.05 14:53:07 +05'30' --- Page 2 --- Q2 FY 2026-27 Results November 2026 Samvardhana Motherson International Limited. (All figures are Rs. in Crores unless specifically mentioned) --- Page 3 --- Key Highlights 01/02. Record Revenues cap off a strong First Half. External Environment (Q2FY27) 2 Notes : 1. Please refer slides 8&9 for details on Normalized PAT • Global LV production declined, led by China, while South Asia supported volumes; new launches to drive FY28 growth • Broad-based CV growth across North America, India and Europe lifted global CV production, with momentum expected to continue into H2FY27 • Copper prices continued to rise, increasing 6% QoQ, continuing commodity cost pressures • Softening crude oil prices eased input cost pressures during the quarter. However, prices have surged ~24% since Aug-end Performance at a glance. Q2FY27 vs Q2FY26. Revenue Rs 38,280 Crores 27% EBITDA Rs 3,353 Crores 23% Normalized PAT1 (Concern Share) Rs 1,175 Crores 37% H1FY27 vs H1FY26.",
+            "text": "by ALOK GOEL Date: 2026.11.05 14:53:07 +05'30' --- Page 2 --- Q2 FY 2026 - 27 Results November 2026 Samvardhana Motherson International Limited . (All figures are Rs. in Crores unless specifically mentioned) --- Page 3 --- Key Highlights 01/02. Record Revenues cap off a strong First Half. External Environment (Q2FY27) 2 Notes : 1. Please refer slides 8&9 for details on Normalized PAT • Global LV production declined, led by China, while South Asia supported volumes; new launches to drive FY28 growth • Broad-based CV growth across North America, India and Europe lifted global CV production, with momentum expected to continue into H2FY27 • Copper prices continued to rise, increasing 6% QoQ, continuing commodity cost pressures • Softening crude oil prices eased input cost pressures during the quarter. However, prices have surged ~24% since Aug-end Performance at a glance. Q2FY27 vs Q2FY26. Revenue Rs 38,280 Crores 27% EBITDA Rs 3,353 Crores 23% Normalized PAT1 (Concern Share) Rs 1,175 Crores 37% H1FY27 vs H1FY26.",
             "word_count": 164,
-            "character_count": 1043,
+            "character_count": 1024,
             "metadata": {
                 "source_file": "SAMIL-Q2FY27-Presentation-on-Results.txt",
                 "source_type": "pdf",
@@ -176,75 +176,75 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
             "chunk_id": "pdf_SAMIL-Q2FY27-Presentation-on-Results_chunk_0004",
             "chunk_index": 4,
-            "text": "cost pressures during the quarter. However, prices have surged ~24% since Aug-end Performance at a glance. Q2FY27 vs Q2FY26. Revenue Rs 38,280 Crores 27% EBITDA Rs 3,353 Crores 23% Normalized PAT1 (Concern Share) Rs 1,175 Crores 37% H1FY27 vs H1FY26. Revenue Rs 73,524 Crores 22% EBITDA Rs 6,457 Crores 25% Rs 2,207 Crores Normalized PAT1 (Concern Share) 45% Highest ever quarterly and half yearly revenue driven by acquisitions and strong growth in wiring harness business MPP margin improvement through cost optimization, offset rising input costs and acquired assets integration impacts --- Page 4 --- Key Highlights 02/02. Positioned for Sustained Growth. 3 Stable Net Leverage Ratio at 0.8x Strong balance sheet provides ample capacity to pursue inorganic growth Capex of Rs. 1,971 Crores (59% of EBITDA) Capex in-line with growth priorities and yearly guidance 01 New Acquisition Announced Capacity Expansion 01 plant operationalized during the quarter 05 expansions announced Adds MIL-spec connector capabilities to Motherson’s Aerospace and Defence portfolio, strengthening its position in EWIS (Electrical Wiring Interconnection Systems). Rotary Connectors (India); Circular Connectors and Interconnection Solutions • Aerospace • Defence Other Highlights Industries Served Strong Booked Business of USD 106 billion* All-time high • India • USA Key Geographies Served *Note: Booked business total excludes Consumer Electronics --- Page 5 --- 4 Macroeconomic and Automotive Industry Outlook.",
-            "word_count": 217,
-            "character_count": 1498,
+            "text": "cost pressures during the quarter. However, prices have surged ~24% since Aug-end Performance at a glance. Q2FY27 vs Q2FY26. Revenue Rs 38,280 Crores 27% EBITDA Rs 3,353 Crores 23% Normalized PAT1 (Concern Share) Rs 1,175 Crores 37% H1FY27 vs H1FY26. Revenue Rs 73,524 Crores 22% EBITDA Rs 6,457 Crores 25% Rs 2,207 Crores Normalized PAT1 (Concern Share) 45% Highest ever quarterly and half yearly revenue driven by acquisitions and strong growth in wiring harness business MPP margin improvement through cost optimization, offset rising input costs and acquired assets integration impacts --- Page 4 --- Key Highlights 02/02. Positioned for Sustained Growth. 3 Stable Net Leverage Ratio at 0.8x Strong balance sheet provides ample capacity to pursue inorganic growth Capex of Rs. 1,971 Crores (59% of EBITDA) Capex in-line with growth priorities and yearly guidance 01 New Acquisition Announced Capacity Expansion 01 plant operationalized during the quarter 05 expansions announced Adds MIL-spec connector capabilities to Motherson’s Aerospace and Defence portfolio, strengthening its position in EWIS (Electrical Wiring Interconnection Systems). Rotary Connectors (India); Circular Connectors and Interconnection Solutions • Aerospace • Defence Other Highlights Industries Served Strong Booked Business of USD 106 billion* All-time high • India • USA Key Geographies Served *Note: Booked business total excludes Consumer Electronics --- Page 5 --- 4 Macroeconomic and Automotive Industry Outlook .",
+            "word_count": 218,
+            "character_count": 1499,
             "metadata": {
                 "source_file": "SAMIL-Q2FY27-Presentation-on-Results.txt",
                 "source_type": "pdf",
@@ -252,75 +252,75 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
             "chunk_id": "pdf_SAMIL-Q2FY27-Presentation-on-Results_chunk_0005",
             "chunk_index": 5,
-            "text": "Aerospace • Defence Other Highlights Industries Served Strong Booked Business of USD 106 billion* All-time high • India • USA Key Geographies Served *Note: Booked business total excludes Consumer Electronics --- Page 5 --- 4 Macroeconomic and Automotive Industry Outlook. --- Page 6 --- 1,524 1,386 1,991 1,995 Q2FY25 Q2FY26 Q2FY27 Oct-26 3,691 1,761 4,468 4,429 Q2FY25 Q2FY26 Q2FY27 Oct-26 9,210 9,797 14,104 14,536 2,382 2,620 3,228 3,059 Q2FY25 Q2FY26 Q2FY27 Oct-26 Copper Aluminium Sources: Bloomberg 1. Based on average of spot rates for the quarter; 2. All the data points are average for the closing numbers for each month in the quarter EU, USA, India & China Inflation2 (in %) EU, USA , India & China Interest rates2 (in %) Copper & Aluminium USD / Metric Tonne1 World Container Index (USD2) CHINA INDIA USA EU 2.2 2.1 3.3 2.6 2.9 3.5 4.3 1.7 4.9 0.5 -0.2 0.7 Q2FY25 Q2FY26 Q2FY27 5.0% 4.3% 4.0% 3.6% 2.2% 2.7% 6.5% 5.5% 5.3% 3.4% 3.0% 3.0% Q2FY25 Q2FY26 Q2FY27 154% YoY & 7% QoQ due to ME crisis Geopolitical Tensions Driving Cost Inflation & Monetary Tightness. Polymer Price for Germany Euro/",
+            "text": "• Defence Other Highlights Industries Served Strong Booked Business of USD 106 billion* All-time high • India • USA Key Geographies Served *Note: Booked business total excludes Consumer Electronics --- Page 5 --- 4 Macroeconomic and Automotive Industry Outlook . --- Page 6 --- 1,524 1,386 1,991 1,995 Q2FY25 Q2FY26 Q2FY27 Oct-26 3,691 1,761 4,468 4,429 Q2FY25 Q2FY26 Q2FY27 Oct-26 9,210 9,797 14,104 14,536 2,382 2,620 3,228 3,059 Q2FY25 Q2FY26 Q2FY27 Oct-26 Copper Aluminium Sources: Bloomberg 1. Based on average of spot rates for the quarter; 2. All the data points are average for the closing numbers for each month in the quarter EU, USA, India & China Inflation2 (in %) EU, USA , India & China Interest rates2 (in %) Copper & Aluminium USD / Metric Tonne1 World Container Index (USD2) CHINA INDIA USA EU 2.2 2.1 3.3 2.6 2.9 3.5 4.3 1.7 4.9 0.5 -0.2 0.7 Q2FY25 Q2FY26 Q2FY27 5.0% 4.3% 4.0% 3.6% 2.2% 2.7% 6.5% 5.5% 5.3% 3.4% 3.0% 3.0% Q2FY25 Q2FY26 Q2FY27 154% YoY & 7% QoQ due to ME crisis Geopolitical Tensions Driving Cost Inflation & Monetary Tightness. Polymer Price for Germany Euro/",
             "word_count": 188,
-            "character_count": 1104,
+            "character_count": 1095,
             "metadata": {
                 "source_file": "SAMIL-Q2FY27-Presentation-on-Results.txt",
                 "source_type": "pdf",
@@ -328,67 +328,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -404,67 +404,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -480,67 +480,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -556,67 +556,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -632,67 +632,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -708,67 +708,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -784,67 +784,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -860,67 +860,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -936,67 +936,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -1012,75 +1012,75 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
             "chunk_id": "pdf_SAMIL-Q2FY27-Presentation-on-Results_chunk_0015",
             "chunk_index": 15,
-            "text": "1. Please refer to Slide 29 for definition of Effective net debt. CCD related debt has not been considered as it is a mandatorily convertible instrument without any actual payout of this debt, except for the contracted coupon rate 2. For less than 1 year old acquired assets, LTM EBITDA is considered for a like for like comparison for FY24 and FY25 Sustaining financial discipline and robust balance sheet strength (all figures are Rs. in Crores) Stable Leverage Ratio despite sizeable acquisitions and capex Stable Leverage Underpinned by Disciplined Capital Allocation and Prudent Growth Investments. 13 --- Page 15 --- 14 Focus on long- term value creation with industry agnostic capabilities. --- Page 16 --- Component Design Prototyping Supply chain management Advanced Manufacturing Assembly & Integration Project lifecycle management Sales & Marketing Support Sustainability Trained Human Capital Financial Prudence Agile plant setup Experienced management team Own IT infrastructure management Seamless integration of acquired entities Well diversified global presence Fastest to React to customer requirements Operational Capabilities Mindset Capabilities Automotive Rolling Stock Logistics Aerospace Consumer Electronics Health & Medical Technology and Software Semi Conductor Not yet company.",
-            "word_count": 186,
-            "character_count": 1304,
+            "text": "1. Please refer to Slide 29 for definition of Effective net debt. CCD related debt has not been considered as it is a mandatorily convertible instrument without any actual payout of this debt, except for the contracted coupon rate 2. For less than 1 year old acquired assets, LTM EBITDA is considered for a like for like comparison for FY24 and FY25 Sustaining financial discipline and robust balance sheet strength (all figures are Rs. in Crores) Stable Leverage Ratio despite sizeable acquisitions and capex Stable Leverage Underpinned by Disciplined Capital Allocation and Prudent Growth Investments. 13 --- Page 15 --- 14 Focus on long - term value creation with industry agnostic capabilities. --- Page 16 --- Component Design Prototyping Supply chain management Advanced Manufacturing Assembly & Integration Project lifecycle management Sales & Marketing Support Sustainability Trained Human Capital Financial Prudence Agile plant setup Experienced management team Own IT infrastructure management Seamless integration of acquired entities Well diversified global presence Fastest to React to customer requirements Operational Capabilities Mindset Capabilities Automotive Rolling Stock Logistics Aerospace Consumer Electronics Health & Medical Technology and Software Semi Conductor Not yet company.",
+            "word_count": 187,
+            "character_count": 1305,
             "metadata": {
                 "source_file": "SAMIL-Q2FY27-Presentation-on-Results.txt",
                 "source_type": "pdf",
@@ -1088,67 +1088,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -1164,67 +1164,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -1240,67 +1240,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -1316,67 +1316,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -1392,67 +1392,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -1468,67 +1468,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -1544,67 +1544,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -1620,67 +1620,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -1696,67 +1696,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -1772,67 +1772,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -1848,67 +1848,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -1924,67 +1924,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -2000,67 +2000,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -2076,67 +2076,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -2152,67 +2152,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -2228,67 +2228,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -2304,67 +2304,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -2380,67 +2380,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -2456,67 +2456,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -2532,67 +2532,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -2608,67 +2608,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         },
         {
@@ -2684,67 +2684,67 @@
                 "title": "SAMIL-Q2FY27-Presentation-on-Results",
                 "keywords": [
                     {
-                        "keyword": "ebitda",
-                        "score": 0.26
-                    },
-                    {
                         "keyword": "revenue",
-                        "score": 0.2579
+                        "score": 0.3008
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2451
+                        "score": 0.2682
+                    },
+                    {
+                        "keyword": "ebitda",
+                        "score": 0.254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1992
+                        "score": 0.2322
                     },
                     {
                         "keyword": "page",
-                        "score": 0.1827
-                    },
-                    {
-                        "keyword": "india",
-                        "score": 0.1413
-                    },
-                    {
-                        "keyword": "revenue ebitda",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.1336
+                        "score": 0.1529
                     },
                     {
                         "keyword": "yoy yoy",
-                        "score": 0.1189
+                        "score": 0.1519
                     },
                     {
-                        "keyword": "cost",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "debt",
-                        "score": 0.1114
-                    },
-                    {
-                        "keyword": "expansion",
-                        "score": 0.1058
+                        "keyword": "revenue ebitda",
+                        "score": 0.1463
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.104
-                    },
-                    {
-                        "keyword": "figure",
-                        "score": 0.104
+                        "score": 0.1329
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.0965
+                        "score": 0.1149
+                    },
+                    {
+                        "keyword": "expansion",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1099
+                    },
+                    {
+                        "keyword": "debt",
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "capacity expansion",
+                        "score": 0.1044
+                    },
+                    {
+                        "keyword": "india",
+                        "score": 0.1029
+                    },
+                    {
+                        "keyword": "figure",
+                        "score": 0.1016
                     }
                 ],
-                "processed_at": "2026-12-23T15:45:10.139887"
+                "processed_at": "2026-12-25T11:03:18.576810"
             }
         }
     ]

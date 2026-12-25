@@ -1,0 +1,395 @@
+{
+    "document_metadata": {
+        "source_file": "performance.json",
+        "source_type": "website",
+        "title": "Be part of something bigger",
+        "source_url": "https://www.motherson.com/performance",
+        "chunk_count": 5,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:34.831071"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_performance_chunk_0001",
+            "chunk_index": 1,
+            "text": "Creating long-term value for all stakeholders Return on trust Our life as a listed company A multi-pronged approach to growth Investors in Motherson Performance Performance Creating long term value for all stakeholders Creating long term value for all stakeholders In order to build a company that can thrive for generations, we focus on creating value for all stakeholders. For us this is interconnected. It’s building trust and creating relationships that endure so that we grow and prosper together. Performance Return on trust Return on trust By consistently meeting the requirements of our stakeholders, we create opportunities for deeper collaboration and invite them to engage with us in new ventures. We build value through long-term relationships. While return on investment is important, the true key to our success lies in the return on trust. Our long-term financial health hinges on this return on trust. Hear our COO, speak about ‘Trust’ Performance Our life as a listed company Our life as a listed company In 1993, we were a relatively small company focused on the Indian market. We had great customers, and to reach our full potential, we became a publicly listed company. This pivotal decision opened doors to new opportunities and investments that would shape our future.",
+            "word_count": 206,
+            "character_count": 1290,
+            "metadata": {
+                "source_file": "performance.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/performance",
+                "title": "Be part of something bigger",
+                "keywords": [
+                    {
+                        "keyword": "trust",
+                        "score": 0.2261
+                    },
+                    {
+                        "keyword": "mswil",
+                        "score": 0.2063
+                    },
+                    {
+                        "keyword": "return",
+                        "score": 0.2045
+                    },
+                    {
+                        "keyword": "acquisition",
+                        "score": 0.1739
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1728
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.1673
+                    },
+                    {
+                        "keyword": "performance",
+                        "score": 0.1666
+                    },
+                    {
+                        "keyword": "president",
+                        "score": 0.1578
+                    },
+                    {
+                        "keyword": "long term",
+                        "score": 0.1554
+                    },
+                    {
+                        "keyword": "growth",
+                        "score": 0.1501
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1392
+                    },
+                    {
+                        "keyword": "long",
+                        "score": 0.1381
+                    },
+                    {
+                        "keyword": "create",
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "term",
+                        "score": 0.1337
+                    },
+                    {
+                        "keyword": "entity",
+                        "score": 0.1321
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:39.679750"
+            }
+        },
+        {
+            "chunk_id": "website_performance_chunk_0002",
+            "chunk_index": 2,
+            "text": "a relatively small company focused on the Indian market. We had great customers, and to reach our full potential, we became a publicly listed company. This pivotal decision opened doors to new opportunities and investments that would shape our future. In 2022, the entire group was reorganised and now operates with two listed entities: Samvardhana Motherson International Limited (SAMIL) and Motherson Sumi Wiring India Limited (MSWIL). Hear it from President – Group Strategy & Transformation Performance A multi-pronged approach to growth A multi-pronged approach to growth Motherson’s growth strategy has three pillars. These are organic growth, strategic acquisitions, and joint venture partnerships. This model allows us to leverage our strengths while exploring new markets. We focus on enhancing our core operations, revitalising struggling companies through targeted acquisitions, and promoting innovation through partnerships. Read more on our acquisitions. Performance Performance Hear it from President – Group Strategy & Transformation \"In 2022, we focused on leading the reorganisation project at Motherson,\" says Kunal Malani, President – Group Strategy & Transformation, Samvardhana Motherson International Limited (SAMIL). \"The goal was clear: to create greater simplicity, synergy, and unity across Motherson operations.\" This restructuring was not just about changing our corporate structure; it was about positioning Motherson for long-term growth.",
+            "word_count": 205,
+            "character_count": 1468,
+            "metadata": {
+                "source_file": "performance.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/performance",
+                "title": "Be part of something bigger",
+                "keywords": [
+                    {
+                        "keyword": "trust",
+                        "score": 0.2261
+                    },
+                    {
+                        "keyword": "mswil",
+                        "score": 0.2063
+                    },
+                    {
+                        "keyword": "return",
+                        "score": 0.2045
+                    },
+                    {
+                        "keyword": "acquisition",
+                        "score": 0.1739
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1728
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.1673
+                    },
+                    {
+                        "keyword": "performance",
+                        "score": 0.1666
+                    },
+                    {
+                        "keyword": "president",
+                        "score": 0.1578
+                    },
+                    {
+                        "keyword": "long term",
+                        "score": 0.1554
+                    },
+                    {
+                        "keyword": "growth",
+                        "score": 0.1501
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1392
+                    },
+                    {
+                        "keyword": "long",
+                        "score": 0.1381
+                    },
+                    {
+                        "keyword": "create",
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "term",
+                        "score": 0.1337
+                    },
+                    {
+                        "keyword": "entity",
+                        "score": 0.1321
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:39.679750"
+            }
+        },
+        {
+            "chunk_id": "website_performance_chunk_0003",
+            "chunk_index": 3,
+            "text": "Strategy & Transformation, Samvardhana Motherson International Limited (SAMIL). \"The goal was clear: to create greater simplicity, synergy, and unity across Motherson operations.\" This restructuring was not just about changing our corporate structure; it was about positioning Motherson for long-term growth. The first major step in this journey was to demerge our Domestic Wiring Harness (DWH) business into a new entity, Motherson Sumi Wiring India Limited (MSWIL). This allowed us to focus on a segment and geography that showed strong growth potential. \"I remember the excitement when we announced that for every share of MSSL held by our shareholders, they would receive an additional share in MSWIL at a 1:1 ratio,\" says Kunal. Following the demerger, we merged Samvardhana Motherson International Limited (SAMIL) into MSSL, and renamed the entity SAMIL. This brought all the auto-component and allied businesses together under one legal entity, SAMIL. Today, Motherson operates with two distinct entities: Motherson Sumi Wiring India Ltd (MSWIL) and Samvardhana Motherson International Limited (SAMIL). As we embrace this new chapter under SAMIL and MSWIL, we are better prepared to seize the opportunities ahead. Performance Read about our Value Creation Philosophy Performance Our acquisitions. Becoming a preferred partner takes time and trust. Every day we work hard to earn that trust.",
+            "word_count": 208,
+            "character_count": 1397,
+            "metadata": {
+                "source_file": "performance.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/performance",
+                "title": "Be part of something bigger",
+                "keywords": [
+                    {
+                        "keyword": "trust",
+                        "score": 0.2261
+                    },
+                    {
+                        "keyword": "mswil",
+                        "score": 0.2063
+                    },
+                    {
+                        "keyword": "return",
+                        "score": 0.2045
+                    },
+                    {
+                        "keyword": "acquisition",
+                        "score": 0.1739
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1728
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.1673
+                    },
+                    {
+                        "keyword": "performance",
+                        "score": 0.1666
+                    },
+                    {
+                        "keyword": "president",
+                        "score": 0.1578
+                    },
+                    {
+                        "keyword": "long term",
+                        "score": 0.1554
+                    },
+                    {
+                        "keyword": "growth",
+                        "score": 0.1501
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1392
+                    },
+                    {
+                        "keyword": "long",
+                        "score": 0.1381
+                    },
+                    {
+                        "keyword": "create",
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "term",
+                        "score": 0.1337
+                    },
+                    {
+                        "keyword": "entity",
+                        "score": 0.1321
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:39.679750"
+            }
+        },
+        {
+            "chunk_id": "website_performance_chunk_0004",
+            "chunk_index": 4,
+            "text": "under SAMIL and MSWIL, we are better prepared to seize the opportunities ahead. Performance Read about our Value Creation Philosophy Performance Our acquisitions. Becoming a preferred partner takes time and trust. Every day we work hard to earn that trust. Our long-term customers look to us for solutions when other suppliers are in trouble. Since 2002, we have completed 47 acquisitions, all at the behest of our customers, diversifying our product portfolio and enhancing our capabilities. Our biggest acquisition to date… It was late 2008. The bankruptcy of Lehman Brothers had triggered a global financial crisis. And one of the world’s largest rearview mirror makers, Visiocorp, was facing the same dire fate. To move forward with the acquisition, we needed to secure the confidence and commitment of our global customers. Barrie Painter, Executive Vice President of Global Marketing, Communications & Sustainability, notes, “It wasn’t an easy pitch to make. Our takeover target was twice the size of our own company.” However, the unwavering support from our customers provided us with the assurance needed to focus on turning Visiocorp around. After months of intensive discussions and evaluations held in hotel meeting rooms, our team unanimously decided: “We can do this.” In early 2009, we signed the deal that nearly tripled the size of our company overnight.",
+            "word_count": 215,
+            "character_count": 1371,
+            "metadata": {
+                "source_file": "performance.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/performance",
+                "title": "Be part of something bigger",
+                "keywords": [
+                    {
+                        "keyword": "trust",
+                        "score": 0.2261
+                    },
+                    {
+                        "keyword": "mswil",
+                        "score": 0.2063
+                    },
+                    {
+                        "keyword": "return",
+                        "score": 0.2045
+                    },
+                    {
+                        "keyword": "acquisition",
+                        "score": 0.1739
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1728
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.1673
+                    },
+                    {
+                        "keyword": "performance",
+                        "score": 0.1666
+                    },
+                    {
+                        "keyword": "president",
+                        "score": 0.1578
+                    },
+                    {
+                        "keyword": "long term",
+                        "score": 0.1554
+                    },
+                    {
+                        "keyword": "growth",
+                        "score": 0.1501
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1392
+                    },
+                    {
+                        "keyword": "long",
+                        "score": 0.1381
+                    },
+                    {
+                        "keyword": "create",
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "term",
+                        "score": 0.1337
+                    },
+                    {
+                        "keyword": "entity",
+                        "score": 0.1321
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:39.679750"
+            }
+        },
+        {
+            "chunk_id": "website_performance_chunk_0005",
+            "chunk_index": 5,
+            "text": "on turning Visiocorp around. After months of intensive discussions and evaluations held in hotel meeting rooms, our team unanimously decided: “We can do this.” In early 2009, we signed the deal that nearly tripled the size of our company overnight. This move allowed us to leverage the trust our customers placed in us to not only survive but thrive during one of the most challenging periods in the automotive industry. Today, Samvardhana Motherson Reflectec (SMR)—part of our Vision Systems division—stands as one of the largest manufacturers of rearview mirrors for passenger vehicles globally. We have pioneered numerous technologies, including intelligent camera systems for automotive applications. Back to top",
+            "word_count": 108,
+            "character_count": 716,
+            "metadata": {
+                "source_file": "performance.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/performance",
+                "title": "Be part of something bigger",
+                "keywords": [
+                    {
+                        "keyword": "trust",
+                        "score": 0.2261
+                    },
+                    {
+                        "keyword": "mswil",
+                        "score": 0.2063
+                    },
+                    {
+                        "keyword": "return",
+                        "score": 0.2045
+                    },
+                    {
+                        "keyword": "acquisition",
+                        "score": 0.1739
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1728
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.1673
+                    },
+                    {
+                        "keyword": "performance",
+                        "score": 0.1666
+                    },
+                    {
+                        "keyword": "president",
+                        "score": 0.1578
+                    },
+                    {
+                        "keyword": "long term",
+                        "score": 0.1554
+                    },
+                    {
+                        "keyword": "growth",
+                        "score": 0.1501
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1392
+                    },
+                    {
+                        "keyword": "long",
+                        "score": 0.1381
+                    },
+                    {
+                        "keyword": "create",
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "term",
+                        "score": 0.1337
+                    },
+                    {
+                        "keyword": "entity",
+                        "score": 0.1321
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:39.679750"
+            }
+        }
+    ]
+}

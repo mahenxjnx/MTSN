@@ -1,7 +1,13 @@
-import nltk
-
-nltk.download('punkt')
-nltk.download('punkt_tab')
-nltk.download('stopwords')
-nltk.download('wordnet')
-nltk.download('averaged_perceptron_tagger_eng')
+requests
+beautifulsoup4
+python-dotenv
+pymupdf
+spacy
+scikit-learn
+sentence-transformers
+faiss-cpu
+numpy
+rank-bm25
+google-genai
+fastapi
+uvicorn

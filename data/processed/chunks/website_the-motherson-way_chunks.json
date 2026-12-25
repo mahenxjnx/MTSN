@@ -1,0 +1,471 @@
+{
+    "document_metadata": {
+        "source_file": "the-motherson-way.json",
+        "source_type": "website",
+        "title": "Proud to be part of your future",
+        "source_url": "https://www.motherson.com/the-motherson-way",
+        "chunk_count": 6,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:35.605998"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_the-motherson-way_chunk_0001",
+            "chunk_index": 1,
+            "text": "Building Trust, Delivering Value Building facilities in record time Growing Through Trust Recognised by Our Customers Make with Motherson Our Purpose Our Vision Value Creation Philosophy The Motherson Way The Motherson Way Building Trust, Delivering Value Building Trust, Delivering Value Motherson earns the trust of its stakeholders by delivering value. Whether serving our customers, supporting partners, empowering employees, or investing in communities, we are committed to making a positive impact wherever we operate. For us, building trust is a continuous journey. The Motherson Way Building facilities in record time Building facilities in record time At Motherson, we excel in establishing state-of-the-art facilities across the globe with unmatched speed and precision. Guided by our global expertise, cutting-edge infrastructure, and exceptional project management, we create world-class plants designed to meet and exceed our customers' unique requirements, wherever they are. Read more The Motherson Way Growing Through Trust Growing Through Trust At Motherson, our growth is built on enduring partnerships. When customers trust us, they invite us to do more, to take on new challenges, expand our capabilities, and deliver beyond expectations. Each opportunity strengthens our bond, broadens our expertise, and allows us to serve them in more ways. Customer trust opens new opportunities.",
+            "word_count": 201,
+            "character_count": 1403,
+            "metadata": {
+                "source_file": "the-motherson-way.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/the-motherson-way",
+                "title": "Proud to be part of your future",
+                "keywords": [
+                    {
+                        "keyword": "trust",
+                        "score": 0.3382
+                    },
+                    {
+                        "keyword": "motherson way",
+                        "score": 0.2424
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2257
+                    },
+                    {
+                        "keyword": "building",
+                        "score": 0.2198
+                    },
+                    {
+                        "keyword": "deliver",
+                        "score": 0.2139
+                    },
+                    {
+                        "keyword": "way",
+                        "score": 0.2066
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.1888
+                    },
+                    {
+                        "keyword": "recognise",
+                        "score": 0.1538
+                    },
+                    {
+                        "keyword": "yachiyo",
+                        "score": 0.1463
+                    },
+                    {
+                        "keyword": "honda",
+                        "score": 0.1444
+                    },
+                    {
+                        "keyword": "award",
+                        "score": 0.1416
+                    },
+                    {
+                        "keyword": "grow",
+                        "score": 0.1377
+                    },
+                    {
+                        "keyword": "deliver value",
+                        "score": 0.1372
+                    },
+                    {
+                        "keyword": "value",
+                        "score": 0.1342
+                    },
+                    {
+                        "keyword": "consumer electronic",
+                        "score": 0.1311
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:41.751478"
+            }
+        },
+        {
+            "chunk_id": "website_the-motherson-way_chunk_0002",
+            "chunk_index": 2,
+            "text": "they invite us to do more, to take on new challenges, expand our capabilities, and deliver beyond expectations. Each opportunity strengthens our bond, broadens our expertise, and allows us to serve them in more ways. Customer trust opens new opportunities. Read more The Motherson Way Recognised by Our Customers Recognised by Our Customers Our customers recognise Motherson for consistently excelling in Quality, Cost, Design, Delivery, Management, Safety, Environment, and Sustainability (QCDDMSES). These awards reflect the trust we’ve earned through performance, innovation, and our commitment to creating lasting value. Read more The Motherson Way Building facilities in record time Sometimes, opportunities come not from seeking them, but from being recognised for what you do best. Motherson’s foray into consumer electronics was born out of such an opportunity, when a leading customer, seeing our capabilities, agility, and track record of execution, approached us to support their vision in this fast-growing sector. For Motherson, this was uncharted territory. Moving from automotive to consumer electronics meant entering an entirely new industry, with its dynamics, speed, and expectations. But true to our spirit, we took the plunge. Recognising the opportunity, we forged a partnership with BIEL Crystal, a global technology leader, to strengthen our value proposition and ensure we could meet the exacting demands of this new industry.",
+            "word_count": 213,
+            "character_count": 1451,
+            "metadata": {
+                "source_file": "the-motherson-way.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/the-motherson-way",
+                "title": "Proud to be part of your future",
+                "keywords": [
+                    {
+                        "keyword": "trust",
+                        "score": 0.3382
+                    },
+                    {
+                        "keyword": "motherson way",
+                        "score": 0.2424
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2257
+                    },
+                    {
+                        "keyword": "building",
+                        "score": 0.2198
+                    },
+                    {
+                        "keyword": "deliver",
+                        "score": 0.2139
+                    },
+                    {
+                        "keyword": "way",
+                        "score": 0.2066
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.1888
+                    },
+                    {
+                        "keyword": "recognise",
+                        "score": 0.1538
+                    },
+                    {
+                        "keyword": "yachiyo",
+                        "score": 0.1463
+                    },
+                    {
+                        "keyword": "honda",
+                        "score": 0.1444
+                    },
+                    {
+                        "keyword": "award",
+                        "score": 0.1416
+                    },
+                    {
+                        "keyword": "grow",
+                        "score": 0.1377
+                    },
+                    {
+                        "keyword": "deliver value",
+                        "score": 0.1372
+                    },
+                    {
+                        "keyword": "value",
+                        "score": 0.1342
+                    },
+                    {
+                        "keyword": "consumer electronic",
+                        "score": 0.1311
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:41.751478"
+            }
+        },
+        {
+            "chunk_id": "website_the-motherson-way_chunk_0003",
+            "chunk_index": 3,
+            "text": "But true to our spirit, we took the plunge. Recognising the opportunity, we forged a partnership with BIEL Crystal, a global technology leader, to strengthen our value proposition and ensure we could meet the exacting demands of this new industry. The goal was to set up a state-of-the-art manufacturing plant in just six months. Our teams worked at a pace that matched the ambition, bringing together cross-functional experts, leveraging our global supplier network, and ensuring that every detail, from infrastructure to machinery to workforce training, was delivered with precision. In half a year, a fully functional facility was set up, operational, efficient, and ready to meet customer needs. We are also developing the largest facility within our ecosystem, spanning approximately 20 football fields, to further enhance our capabilities in the consumer electronics space. This entry into consumer electronics showcases our willingness to explore new domains and our capability to deliver speed, scale, and excellence —traits that define Motherson. The Motherson Way Growing Through Trust At Motherson, trust is more than the outcome of our work, it is the foundation for new possibilities. Time and again, our most significant milestones have begun when a customer asks us to do more, because they trust our capabilities and know we will deliver.",
+            "word_count": 209,
+            "character_count": 1354,
+            "metadata": {
+                "source_file": "the-motherson-way.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/the-motherson-way",
+                "title": "Proud to be part of your future",
+                "keywords": [
+                    {
+                        "keyword": "trust",
+                        "score": 0.3382
+                    },
+                    {
+                        "keyword": "motherson way",
+                        "score": 0.2424
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2257
+                    },
+                    {
+                        "keyword": "building",
+                        "score": 0.2198
+                    },
+                    {
+                        "keyword": "deliver",
+                        "score": 0.2139
+                    },
+                    {
+                        "keyword": "way",
+                        "score": 0.2066
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.1888
+                    },
+                    {
+                        "keyword": "recognise",
+                        "score": 0.1538
+                    },
+                    {
+                        "keyword": "yachiyo",
+                        "score": 0.1463
+                    },
+                    {
+                        "keyword": "honda",
+                        "score": 0.1444
+                    },
+                    {
+                        "keyword": "award",
+                        "score": 0.1416
+                    },
+                    {
+                        "keyword": "grow",
+                        "score": 0.1377
+                    },
+                    {
+                        "keyword": "deliver value",
+                        "score": 0.1372
+                    },
+                    {
+                        "keyword": "value",
+                        "score": 0.1342
+                    },
+                    {
+                        "keyword": "consumer electronic",
+                        "score": 0.1311
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:41.751478"
+            }
+        },
+        {
+            "chunk_id": "website_the-motherson-way_chunk_0004",
+            "chunk_index": 4,
+            "text": "than the outcome of our work, it is the foundation for new possibilities. Time and again, our most significant milestones have begun when a customer asks us to do more, because they trust our capabilities and know we will deliver. The acquisition of Yachiyo Industry Co., Ltd. is a powerful example of this journey. Yachiyo, renowned for its advanced fuel tanks, sunroofs, and other key automotive components, has long been a trusted supplier to Honda. When Honda, a valued, long-standing customer and shareholder in Yachiyo, sought to secure the continued success and growth of this business, they turned to Motherson. In March 2023, we completed the acquisition of an 81% share in the four-wheeler business of Yachiyo Industry, a Honda Motors subsidiary in Japan. This move not only adds specialised expertise in sunroofs, fuel tanks, and plastic products to our portfolio but also strengthens our foothold in Japan, opening doors to deeper collaboration with Japanese OEMs worldwide Honda’s decision was a testament to their confidence in our capabilities, global reach, and unwavering commitment to quality. By welcoming Yachiyo into the Motherson family, we have expanded our product offering, enhanced our manufacturing footprint, and created new synergies to benefit all our customers across the globe.",
+            "word_count": 204,
+            "character_count": 1309,
+            "metadata": {
+                "source_file": "the-motherson-way.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/the-motherson-way",
+                "title": "Proud to be part of your future",
+                "keywords": [
+                    {
+                        "keyword": "trust",
+                        "score": 0.3382
+                    },
+                    {
+                        "keyword": "motherson way",
+                        "score": 0.2424
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2257
+                    },
+                    {
+                        "keyword": "building",
+                        "score": 0.2198
+                    },
+                    {
+                        "keyword": "deliver",
+                        "score": 0.2139
+                    },
+                    {
+                        "keyword": "way",
+                        "score": 0.2066
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.1888
+                    },
+                    {
+                        "keyword": "recognise",
+                        "score": 0.1538
+                    },
+                    {
+                        "keyword": "yachiyo",
+                        "score": 0.1463
+                    },
+                    {
+                        "keyword": "honda",
+                        "score": 0.1444
+                    },
+                    {
+                        "keyword": "award",
+                        "score": 0.1416
+                    },
+                    {
+                        "keyword": "grow",
+                        "score": 0.1377
+                    },
+                    {
+                        "keyword": "deliver value",
+                        "score": 0.1372
+                    },
+                    {
+                        "keyword": "value",
+                        "score": 0.1342
+                    },
+                    {
+                        "keyword": "consumer electronic",
+                        "score": 0.1311
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:41.751478"
+            }
+        },
+        {
+            "chunk_id": "website_the-motherson-way_chunk_0005",
+            "chunk_index": 5,
+            "text": "confidence in our capabilities, global reach, and unwavering commitment to quality. By welcoming Yachiyo into the Motherson family, we have expanded our product offering, enhanced our manufacturing footprint, and created new synergies to benefit all our customers across the globe. This is what makes Motherson unique, when customers place their trust in us, they create opportunities for shared growth. We respond by delivering our best, delivering on their trust, and growing together. The Motherson Way Asked to do more At Motherson, every award we receive from our customers is more than a trophy; it is a recognition of our commitment to excellence. These honours reflect our ability to consistently deliver on the parameters that matter most: Quality, Cost, Delivery, Development, Management, Safety, Environment, and Sustainability (QCDDMSES). Our performance on these parameters is the result of relentless teamwork and a culture that strives for continuous improvement. Being recognised across these parameters is a reflection of the trust our customers place in us, a trust earned through consistent performance and the ability to adapt to their changing requirements. Every award is both a celebration of what we have achieved and a reminder of our responsibility to keep raising the bar.",
+            "word_count": 198,
+            "character_count": 1299,
+            "metadata": {
+                "source_file": "the-motherson-way.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/the-motherson-way",
+                "title": "Proud to be part of your future",
+                "keywords": [
+                    {
+                        "keyword": "trust",
+                        "score": 0.3382
+                    },
+                    {
+                        "keyword": "motherson way",
+                        "score": 0.2424
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2257
+                    },
+                    {
+                        "keyword": "building",
+                        "score": 0.2198
+                    },
+                    {
+                        "keyword": "deliver",
+                        "score": 0.2139
+                    },
+                    {
+                        "keyword": "way",
+                        "score": 0.2066
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.1888
+                    },
+                    {
+                        "keyword": "recognise",
+                        "score": 0.1538
+                    },
+                    {
+                        "keyword": "yachiyo",
+                        "score": 0.1463
+                    },
+                    {
+                        "keyword": "honda",
+                        "score": 0.1444
+                    },
+                    {
+                        "keyword": "award",
+                        "score": 0.1416
+                    },
+                    {
+                        "keyword": "grow",
+                        "score": 0.1377
+                    },
+                    {
+                        "keyword": "deliver value",
+                        "score": 0.1372
+                    },
+                    {
+                        "keyword": "value",
+                        "score": 0.1342
+                    },
+                    {
+                        "keyword": "consumer electronic",
+                        "score": 0.1311
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:41.751478"
+            }
+        },
+        {
+            "chunk_id": "website_the-motherson-way_chunk_0006",
+            "chunk_index": 6,
+            "text": "place in us, a trust earned through consistent performance and the ability to adapt to their changing requirements. Every award is both a celebration of what we have achieved and a reminder of our responsibility to keep raising the bar. At Motherson, we see these recognitions not as a finish line, but as milestones in our ongoing journey to deliver excellence, strengthen partnerships, and create lasting value. Every year, we share the awards received from our customers in our Annual Report. Explore this year’s full list of awards and recognitions here: Read our Annual Report. Back to top",
+            "word_count": 98,
+            "character_count": 594,
+            "metadata": {
+                "source_file": "the-motherson-way.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/the-motherson-way",
+                "title": "Proud to be part of your future",
+                "keywords": [
+                    {
+                        "keyword": "trust",
+                        "score": 0.3382
+                    },
+                    {
+                        "keyword": "motherson way",
+                        "score": 0.2424
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.2257
+                    },
+                    {
+                        "keyword": "building",
+                        "score": 0.2198
+                    },
+                    {
+                        "keyword": "deliver",
+                        "score": 0.2139
+                    },
+                    {
+                        "keyword": "way",
+                        "score": 0.2066
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.1888
+                    },
+                    {
+                        "keyword": "recognise",
+                        "score": 0.1538
+                    },
+                    {
+                        "keyword": "yachiyo",
+                        "score": 0.1463
+                    },
+                    {
+                        "keyword": "honda",
+                        "score": 0.1444
+                    },
+                    {
+                        "keyword": "award",
+                        "score": 0.1416
+                    },
+                    {
+                        "keyword": "grow",
+                        "score": 0.1377
+                    },
+                    {
+                        "keyword": "deliver value",
+                        "score": 0.1372
+                    },
+                    {
+                        "keyword": "value",
+                        "score": 0.1342
+                    },
+                    {
+                        "keyword": "consumer electronic",
+                        "score": 0.1311
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:41.751478"
+            }
+        }
+    ]
+}

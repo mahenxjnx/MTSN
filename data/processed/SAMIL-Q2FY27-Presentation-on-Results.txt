@@ -77,16 +77,17 @@ Digitally signed by ALOK GOEL
 Date: 2026.11.05 14:53:07 
 +05'30'
 
-
 --- Page 2 ---
-Q2 FY 2026-27 Results
+Q2 FY 2026
+-
+27 Results
 November 2026
 Samvardhana
 Motherson 
 International 
-Limited.
+Limited
+.
 (All figures are Rs. in Crores unless specifically mentioned)
-
 
 --- Page 3 ---
 Key Highlights 01/02.
@@ -149,7 +150,6 @@ costs and acquired
 assets integration 
 impacts
 
-
 --- Page 4 ---
 Key Highlights 02/02.
 Positioned for Sustained Growth.
@@ -188,13 +188,12 @@ All-time high
 Key Geographies Served
 *Note: Booked business total excludes Consumer Electronics
 
-
 --- Page 5 ---
 4
 Macroeconomic 
 and Automotive 
-Industry Outlook.
-
+Industry Outlook
+.
 
 --- Page 6 ---
 1,524 
@@ -290,7 +289,6 @@ RBI increased
 repo rate to 
 5.5% in Oct-26
 
-
 --- Page 7 ---
 22.1
 21.6
@@ -346,13 +344,11 @@ Q1FY25 Q2FY25 Q3FY25 Q4FY25 Q1FY26 Q2FY26 Q3FY26 Q4FY26 Q1FY27 Q2FY27
 -3.8%
 43.6%
 
-
 --- Page 8 ---
 7
 .
 Financial 
 performance.
-
 
 --- Page 9 ---
 Best-ever Half Yearly Revenues.
@@ -479,7 +475,6 @@ businesses
 H1 FY26
 H1 FY27
 
-
 --- Page 10 ---
 Highest-ever Quarterly Revenues.
 Consolidated Financial Performance Q2FY27 vs Q2FY26
@@ -560,7 +555,6 @@ EBITDA
 Normalized PAT (Concern Share)
 (all figures are Rs. in Crores)
 
-
 --- Page 11 ---
 Globally Local
 Diversification at Play
@@ -623,7 +617,6 @@ Rolling Stock
 2-Wheelers
 2%
 Others
-
 
 --- Page 12 ---
 Continued Investments across Businesses to Support Customers.
@@ -688,7 +681,6 @@ Rs. 6,000 Cr
 Q1FY25 Q2FY25 Q3FY25 Q4FY25 Q1FY26 Q2FY26 Q3FY26 Q4FY26 Q1FY27 Q2FY27
 Capex
 Capex / EBITDA Ratio
-
 
 --- Page 13 ---
 Business 
@@ -803,7 +795,6 @@ done in EMs
 Actual photograph of an upcoming Greenfield
 Photograph to be added
 
-
 --- Page 14 ---
 6,087
 9,137
@@ -869,16 +860,15 @@ Stable Leverage Underpinned by Disciplined Capital Allocation and
 Prudent Growth Investments.
 13
 
-
 --- Page 15 ---
 14
-Focus on long-
+Focus on long
+-
 term value 
 creation with 
 industry 
 agnostic 
 capabilities.
-
 
 --- Page 16 ---
 Component 
@@ -948,7 +938,6 @@ presence to power multi-industry expansion
 15
 A global Design, Engineering, Manufacturing, Assembly and Logistics (D.E.M.A.L.) 
 specialist…
-
 
 --- Page 17 ---
 …with a Well-Diversified Global Presence.
@@ -1069,7 +1058,6 @@ Five Regional Chairman’s Offices for Motherson
 47
 30
 
-
 --- Page 18 ---
 1Emerging markets                  defined as Brazil, China, India, Mexico Thailand, 
 South Korea, South Africa, Czech Republic, Hungary, UAE, Turkey, 
@@ -1185,12 +1173,10 @@ from
 emerging 
 markets
 
-
 --- Page 19 ---
 18
 Divisional 
 Performance.
-
 
 --- Page 20 ---
 Expanding the Product Portfolio to Unlock New Growth Opportunities.
@@ -1244,7 +1230,6 @@ Rotary Connectors
 • Circular connectors 
 for Aerospace and 
 Defence
-
 
 --- Page 21 ---
 2,468 
@@ -1449,7 +1434,6 @@ Business Division Wise Financial Performance1: H1FY27 vs H1FY26.
 (all figures are Rs. in Crores)
 Healthy Revenue and EBITDA Growth Across Business Divisions.
 
-
 --- Page 22 ---
 380
 543
@@ -1650,7 +1634,6 @@ Q2FY27
 60%
 Robust Revenue and EBITDA Growth Across Business Divisions.
 
-
 --- Page 23 ---
 8,550 
 11,280 
@@ -1714,7 +1697,6 @@ India
 China
 RoW
 
-
 --- Page 24 ---
 1,138 
 1,144 
@@ -1773,7 +1755,6 @@ North America
 India
 China
 RoW
-
 
 --- Page 25 ---
 469 
@@ -1835,7 +1816,6 @@ India
 China
 RoW
 
-
 --- Page 26 ---
 2,580 
 2,950
@@ -1894,7 +1874,6 @@ North America
 China
 RoW
 
-
 --- Page 27 ---
 • Delivered strong revenue 
 growth and improved 
@@ -1920,10 +1899,8 @@ production scheduled for
 Q4FY27
 D.E.M.A.L.: Design, Engineering, Manufacturing, Assembly & Logistics
 
-
 --- Page 28 ---
 Annexure
-
 
 --- Page 29 ---
 Summary of Divisional Financial Performance.
@@ -2070,7 +2047,6 @@ Notes:
 28
 (all figures are Rs. in Crores)
 
-
 --- Page 30 ---
 Consolidated Debt Status, Reference Rates, and Notes.
 A. Net Debt including Lease liabilities.
@@ -2213,7 +2189,6 @@ Argentine Peso / USD
 29
 (all figures are Rs. in Crores)
 
-
 --- Page 31 ---
 Note:
 1. Rs ~1,500 cr of CCD portion of fund raise, assumed as equity and is not included in the debt stack on the chart due to its nature of being compulsorily convertible instrument
@@ -2251,7 +2226,6 @@ beyond
 Short Term Debt 
 Including RCF Roll 
 Over facilities 
-
 
 --- Page 32 ---
 FY2026
@@ -2297,7 +2271,6 @@ Note:
 1. Some business divisions such as Integrated assembly perform assembly of highly customized components by procuring various parts from suppliers identified by the customers. It acts as an agent as per IndAS15 under these contracts and as 
 required under the standard, it recognizes revenue only for the net amount it retains for the assembly services
 
-
 --- Page 33 ---
 Safe Harbour Statement.
 32
@@ -2341,7 +2314,6 @@ programs. Revenues are a function of execution of order book and
 net increase/ decrease of ongoing programs
 4. Leverage ratio = (Effective Net Debt + Lease Liability) / LTM EBITDA
 Glossary.
-
 
 --- Page 34 ---
 © Motherson Group All rights reserved by Motherson and/or its affiliated companies. Any commercial use hereof, especially any transfer and/or copying hereof, is prohibited without the prior written consent of 

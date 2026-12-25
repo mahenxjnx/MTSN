@@ -1,0 +1,243 @@
+{
+    "document_metadata": {
+        "source_file": "company_business-divisions_integrated-assemblies.json",
+        "source_type": "website",
+        "title": "Integrated Assemblies - Motherson Group",
+        "source_url": "https://www.motherson.com/company/business-divisions/integrated-assemblies",
+        "chunk_count": 3,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:32.947402"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_company_business-divisions_integrated-assemblies_chunk_0001",
+            "chunk_index": 1,
+            "text": "Business Division Integrated Assemblies Advanced high-quality module assembly and transportation solutions Integrated Assemblies The division specialises in providing advanced, high-quality integrated module assembly and delivery solutions for the automotive industry. It is one of the global providers of assembly and logistics services for the automotive industry and is a leading cockpit module integrator globally with a strong alignment to the industry electrification transition, advanced technical knowledge, and strict quality standards. This strong market position is founded on deep technical expertise and strong long-term customer relationships with leading European and American OEMs. Apart from cockpit modules, the division is also a competent partner for further innovative interior solutions such as centre consoles, headliners, door panels, and exterior front-end modules, etc. Our core focus lies in safety-critical, complex, and highly diversified modules. To cater to our customers efficiently, we employ Just-in-Time (JIT) / Just-in-Sequence (JIS) assembly and logistics processes in close proximity to their facilities. We have a strong presence in Europe and are witnessing favourable developments in the Americas and China. Our strategic proximity to key hubs and modern facilities further enhances our position to fulfil their requirements and our full flexibility and adaptability also contribute to making us a reliable partner for OEMs worldwide. Our expertise extends to product and process engineering, empowering us to meet diverse customer needs.",
+            "word_count": 219,
+            "character_count": 1579,
+            "metadata": {
+                "source_file": "company_business-divisions_integrated-assemblies.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions/integrated-assemblies",
+                "title": "Integrated Assemblies - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "module",
+                        "score": 0.4868
+                    },
+                    {
+                        "keyword": "assembly",
+                        "score": 0.2447
+                    },
+                    {
+                        "keyword": "module assembly",
+                        "score": 0.2238
+                    },
+                    {
+                        "keyword": "ensure",
+                        "score": 0.1807
+                    },
+                    {
+                        "keyword": "service",
+                        "score": 0.173
+                    },
+                    {
+                        "keyword": "process",
+                        "score": 0.159
+                    },
+                    {
+                        "keyword": "logistic",
+                        "score": 0.1465
+                    },
+                    {
+                        "keyword": "efficient",
+                        "score": 0.1306
+                    },
+                    {
+                        "keyword": "strong",
+                        "score": 0.1249
+                    },
+                    {
+                        "keyword": "functionality",
+                        "score": 0.1178
+                    },
+                    {
+                        "keyword": "quality",
+                        "score": 0.1124
+                    },
+                    {
+                        "keyword": "value add",
+                        "score": 0.1119
+                    },
+                    {
+                        "keyword": "smooth",
+                        "score": 0.1119
+                    },
+                    {
+                        "keyword": "transportation",
+                        "score": 0.1027
+                    },
+                    {
+                        "keyword": "expertise",
+                        "score": 0.0972
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:32.155034"
+            }
+        },
+        {
+            "chunk_id": "website_company_business-divisions_integrated-assemblies_chunk_0002",
+            "chunk_index": 2,
+            "text": "further enhances our position to fulfil their requirements and our full flexibility and adaptability also contribute to making us a reliable partner for OEMs worldwide. Our expertise extends to product and process engineering, empowering us to meet diverse customer needs. Number of facilities 27 Number of countries 12 Full module service Full module service Full Module Service and System Integration: Provide a full module service, ensuring seamless system integration for optimal efficiency. The team specialises in designing assembly flow chart processes, creating a smooth and efficient production workflow. Innovative locating and fixing concepts to enhance product stability and reliability. Wire-harness routing and connection studies and validation, guarantee impeccable electrical functionality. Tolerance chain analysis for modules ensures precise fit and reduces potential manufacturing issues. Logistic Services: Our Just-In-Sequence (JIS) delivery system to Original Equipment Manufacturers (OEMs) ensures timely and synchronised supply. Provide efficient integrated logistics services, optimising material handling and transportation within the manufacturing environment. Expertise in packaging management ensures product safety and cost-effective shipping. Value-Added Module Assembly: Value-added module assembly services encompass meticulous electrical checks to guarantee flawless functionality. Assembly process design inside the plant, ensuring a smooth and efficient production environment. Quality assurance is at the heart of our assembly process, ensuring that each product meets the highest standards of excellence.",
+            "word_count": 212,
+            "character_count": 1642,
+            "metadata": {
+                "source_file": "company_business-divisions_integrated-assemblies.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions/integrated-assemblies",
+                "title": "Integrated Assemblies - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "module",
+                        "score": 0.4868
+                    },
+                    {
+                        "keyword": "assembly",
+                        "score": 0.2447
+                    },
+                    {
+                        "keyword": "module assembly",
+                        "score": 0.2238
+                    },
+                    {
+                        "keyword": "ensure",
+                        "score": 0.1807
+                    },
+                    {
+                        "keyword": "service",
+                        "score": 0.173
+                    },
+                    {
+                        "keyword": "process",
+                        "score": 0.159
+                    },
+                    {
+                        "keyword": "logistic",
+                        "score": 0.1465
+                    },
+                    {
+                        "keyword": "efficient",
+                        "score": 0.1306
+                    },
+                    {
+                        "keyword": "strong",
+                        "score": 0.1249
+                    },
+                    {
+                        "keyword": "functionality",
+                        "score": 0.1178
+                    },
+                    {
+                        "keyword": "quality",
+                        "score": 0.1124
+                    },
+                    {
+                        "keyword": "value add",
+                        "score": 0.1119
+                    },
+                    {
+                        "keyword": "smooth",
+                        "score": 0.1119
+                    },
+                    {
+                        "keyword": "transportation",
+                        "score": 0.1027
+                    },
+                    {
+                        "keyword": "expertise",
+                        "score": 0.0972
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:32.155034"
+            }
+        },
+        {
+            "chunk_id": "website_company_business-divisions_integrated-assemblies_chunk_0003",
+            "chunk_index": 3,
+            "text": "meticulous electrical checks to guarantee flawless functionality. Assembly process design inside the plant, ensuring a smooth and efficient production environment. Quality assurance is at the heart of our assembly process, ensuring that each product meets the highest standards of excellence. Companies Motherson SAS Looking for a specific Motherson address? Find it in our complete address directory Find it in our complete address directory",
+            "word_count": 63,
+            "character_count": 442,
+            "metadata": {
+                "source_file": "company_business-divisions_integrated-assemblies.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions/integrated-assemblies",
+                "title": "Integrated Assemblies - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "module",
+                        "score": 0.4868
+                    },
+                    {
+                        "keyword": "assembly",
+                        "score": 0.2447
+                    },
+                    {
+                        "keyword": "module assembly",
+                        "score": 0.2238
+                    },
+                    {
+                        "keyword": "ensure",
+                        "score": 0.1807
+                    },
+                    {
+                        "keyword": "service",
+                        "score": 0.173
+                    },
+                    {
+                        "keyword": "process",
+                        "score": 0.159
+                    },
+                    {
+                        "keyword": "logistic",
+                        "score": 0.1465
+                    },
+                    {
+                        "keyword": "efficient",
+                        "score": 0.1306
+                    },
+                    {
+                        "keyword": "strong",
+                        "score": 0.1249
+                    },
+                    {
+                        "keyword": "functionality",
+                        "score": 0.1178
+                    },
+                    {
+                        "keyword": "quality",
+                        "score": 0.1124
+                    },
+                    {
+                        "keyword": "value add",
+                        "score": 0.1119
+                    },
+                    {
+                        "keyword": "smooth",
+                        "score": 0.1119
+                    },
+                    {
+                        "keyword": "transportation",
+                        "score": 0.1027
+                    },
+                    {
+                        "keyword": "expertise",
+                        "score": 0.0972
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:32.155034"
+            }
+        }
+    ]
+}

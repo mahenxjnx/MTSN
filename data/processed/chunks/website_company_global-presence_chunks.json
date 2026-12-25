@@ -1,0 +1,91 @@
+{
+    "document_metadata": {
+        "source_file": "company_global-presence.json",
+        "source_type": "website",
+        "title": "Global Presence - Motherson Group",
+        "source_url": "https://www.motherson.com/company/global-presence",
+        "chunk_count": 1,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:33.651278"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_company_global-presence_chunk_0001",
+            "chunk_index": 1,
+            "text": "Global Presence Motherson supports customers through over 475 facilities in 47 countries across North America, South America, Europe, Africa, Middle East, Asia Pacific and Australia. Customers are served globally by over 205,000 professionals, who are all part of Motherson. Looking for a specific Motherson address? Find it in our address directory. Find it in our address directory. Globally present, regionally supported Motherson is expanding its ventures across the globe at a high pace. To support this growth and the well-being of all of our branches, teams and employees, the six regional headquarters, the ‘Regional Chairman’s Offices’ were established. The Regional Chairman’s Offices act autonomously for their respective regions and cover the following regional departments and responsibilities: mergers and acquisitions, legal and corporate affairs, TTF (treasury, tax, finance), internal audits, deep dive teams, performance enhancement teams, human capital, regional communication, administration. The regional headquarters are located in all the core automotive regions of the world: Americas China Europe and North Africa Japan South Asia, Middle East and Mauritius South East Asia, Australia, South Africa and South Korea",
+            "word_count": 176,
+            "character_count": 1239,
+            "metadata": {
+                "source_file": "company_global-presence.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/global-presence",
+                "title": "Global Presence - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "regional",
+                        "score": 0.397
+                    },
+                    {
+                        "keyword": "south",
+                        "score": 0.2949
+                    },
+                    {
+                        "keyword": "asia",
+                        "score": 0.2036
+                    },
+                    {
+                        "keyword": "africa",
+                        "score": 0.1892
+                    },
+                    {
+                        "keyword": "chairman offices",
+                        "score": 0.1842
+                    },
+                    {
+                        "keyword": "offices",
+                        "score": 0.169
+                    },
+                    {
+                        "keyword": "east",
+                        "score": 0.16
+                    },
+                    {
+                        "keyword": "team",
+                        "score": 0.1487
+                    },
+                    {
+                        "keyword": "regional chairman",
+                        "score": 0.1475
+                    },
+                    {
+                        "keyword": "middle east",
+                        "score": 0.1475
+                    },
+                    {
+                        "keyword": "address",
+                        "score": 0.1411
+                    },
+                    {
+                        "keyword": "middle",
+                        "score": 0.1394
+                    },
+                    {
+                        "keyword": "region",
+                        "score": 0.1323
+                    },
+                    {
+                        "keyword": "address directory",
+                        "score": 0.1261
+                    },
+                    {
+                        "keyword": "america",
+                        "score": 0.1261
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:35.447973"
+            }
+        }
+    ]
+}

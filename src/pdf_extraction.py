@@ -4,6 +4,28 @@ from pathlib import Path
 from src.config import PDF_DATA_DIR, PROCESSED_DATA_DIR
 
 
+def page_text(page):
+    """Page text, repairing fonts whose letters are shifted by 29."""
+    lines = [
+        line["spans"]
+        for block in page.get_text("dict")["blocks"]
+        for line in block.get("lines", [])
+    ]
+
+    # Only a broken font has the control character \x03 in place of a space
+    broken = {s["font"] for spans in lines for s in spans if "\x03" in s["text"]}
+
+    def repair(span):
+        if span["font"] not in broken:
+            return span["text"]
+        return "".join(
+            chr(ord(c) + 29) if 3 <= ord(c) <= 97 else c
+            for c in span["text"]
+        )
+
+    return "\n".join("".join(repair(s) for s in spans) for spans in lines)
+
+
 class PDFExtractor:
 
     def __init__(self):
@@ -22,7 +44,7 @@ class PDFExtractor:
             print(f"Total pages: {len(document)}")
 
             for page_number, page in enumerate(document, start=1):
-                text = page.get_text("text")
+                text = page_text(page)
 
                 if text.strip():
                     extracted_pages.append(

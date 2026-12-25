@@ -1,0 +1,481 @@
+{
+    "metadata": {
+        "source_file": "media.json",
+        "source_type": "website",
+        "source_url": "https://www.motherson.com/media",
+        "title": "Media - Motherson Group",
+        "processed_at": "2026-12-25T11:02:38.791756"
+    },
+    "processed_text": "Media Motherson combines the power of innovation and product quality to passionately create world class products that cater to customer needs across diverse industries, especially automotive. Founded in 1975, the Motherson Group has a diversified industry-leading portfolio of auto ancillary products and services, that make it a full system solutions provider for its customers across the globe. Below you will find relevant information about important happenings across Motherson Group. Group updates Motherson Group has presence across 47 countries. There is always something taking place in one of our over 475 facilities. You will find glimpses of some of these activities here. Media Queries For any queries on Motherson, please write to Rahul Deep, Head – MARCOM (India) and Global Lead, Press Relations and Communications Video Gallery Find and watch the latest videos of Motherson. You can watch our various brand and technology videos in this section.",
+    "sentences": [
+        "Media Motherson combines the power of innovation and product quality to passionately create world class products that cater to customer needs across diverse industries, especially automotive.",
+        "Founded in 1975, the Motherson Group has a diversified industry-leading portfolio of auto ancillary products and services, that make it a full system solutions provider for its customers across the globe.",
+        "Below you will find relevant information about important happenings across Motherson Group.",
+        "Group updates Motherson Group has presence across 47 countries.",
+        "There is always something taking place in one of our over 475 facilities.",
+        "You will find glimpses of some of these activities here.",
+        "Media Queries",
+        "For any queries on Motherson, please write to Rahul Deep, Head – MARCOM (India) and Global Lead, Press Relations and Communications Video Gallery Find and watch the latest videos of Motherson.",
+        "You can watch our various brand and technology videos in this section."
+    ],
+    "tokens": [
+        "Media",
+        "Motherson",
+        "combines",
+        "the",
+        "power",
+        "of",
+        "innovation",
+        "and",
+        "product",
+        "quality",
+        "to",
+        "passionately",
+        "create",
+        "world",
+        "class",
+        "products",
+        "that",
+        "cater",
+        "to",
+        "customer",
+        "needs",
+        "across",
+        "diverse",
+        "industries",
+        "especially",
+        "automotive",
+        "Founded",
+        "in",
+        "1975",
+        "the",
+        "Motherson",
+        "Group",
+        "has",
+        "a",
+        "diversified",
+        "industry",
+        "leading",
+        "portfolio",
+        "of",
+        "auto",
+        "ancillary",
+        "products",
+        "and",
+        "services",
+        "that",
+        "make",
+        "it",
+        "a",
+        "full",
+        "system",
+        "solutions",
+        "provider",
+        "for",
+        "its",
+        "customers",
+        "across",
+        "the",
+        "globe",
+        "Below",
+        "you",
+        "will",
+        "find",
+        "relevant",
+        "information",
+        "about",
+        "important",
+        "happenings",
+        "across",
+        "Motherson",
+        "Group",
+        "Group",
+        "updates",
+        "Motherson",
+        "Group",
+        "has",
+        "presence",
+        "across",
+        "47",
+        "countries",
+        "There",
+        "is",
+        "always",
+        "something",
+        "taking",
+        "place",
+        "in",
+        "one",
+        "of",
+        "our",
+        "over",
+        "475",
+        "facilities",
+        "You",
+        "will",
+        "find",
+        "glimpses",
+        "of",
+        "some",
+        "of",
+        "these",
+        "activities",
+        "here",
+        "Media",
+        "Queries",
+        "For",
+        "any",
+        "queries",
+        "on",
+        "Motherson",
+        "please",
+        "write",
+        "to",
+        "Rahul",
+        "Deep",
+        "Head",
+        "MARCOM",
+        "India",
+        "and",
+        "Global",
+        "Lead",
+        "Press",
+        "Relations",
+        "and",
+        "Communications",
+        "Video",
+        "Gallery",
+        "Find",
+        "and",
+        "watch",
+        "the",
+        "latest",
+        "videos",
+        "of",
+        "Motherson",
+        "You",
+        "can",
+        "watch",
+        "our",
+        "various",
+        "brand",
+        "and",
+        "technology",
+        "videos",
+        "in",
+        "this",
+        "section"
+    ],
+    "filtered_tokens": [
+        "media",
+        "motherson",
+        "combine",
+        "power",
+        "innovation",
+        "product",
+        "quality",
+        "passionately",
+        "create",
+        "world",
+        "class",
+        "product",
+        "cater",
+        "customer",
+        "need",
+        "diverse",
+        "industry",
+        "especially",
+        "automotive",
+        "found",
+        "motherson",
+        "group",
+        "diversified",
+        "industry",
+        "lead",
+        "portfolio",
+        "auto",
+        "ancillary",
+        "product",
+        "service",
+        "system",
+        "solution",
+        "provider",
+        "customer",
+        "globe",
+        "find",
+        "relevant",
+        "information",
+        "important",
+        "happening",
+        "motherson",
+        "group",
+        "group",
+        "update",
+        "motherson",
+        "group",
+        "presence",
+        "country",
+        "take",
+        "place",
+        "facility",
+        "find",
+        "glimpse",
+        "activity",
+        "medium",
+        "queries",
+        "query",
+        "motherson",
+        "write",
+        "rahul",
+        "deep",
+        "head",
+        "marcom",
+        "india",
+        "global",
+        "lead",
+        "press",
+        "relations",
+        "communications",
+        "video",
+        "gallery",
+        "find",
+        "watch",
+        "late",
+        "video",
+        "motherson",
+        "watch",
+        "brand",
+        "technology",
+        "video",
+        "section"
+    ],
+    "named_entities": [
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "1975",
+            "label": "DATE",
+            "description": "Absolute or relative dates or periods"
+        },
+        {
+            "text": "the Motherson Group",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "Motherson Group",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "Motherson Group",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "47",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "one",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "475",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "Media Queries",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "Rahul Deep",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "India",
+            "label": "GPE",
+            "description": "Countries, cities, states"
+        },
+        {
+            "text": "Global Lead",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "Press Relations and Communications Video Gallery Find",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        }
+    ],
+    "word_frequency": [
+        {
+            "word": "motherson",
+            "frequency": 6
+        },
+        {
+            "word": "group",
+            "frequency": 4
+        },
+        {
+            "word": "product",
+            "frequency": 3
+        },
+        {
+            "word": "find",
+            "frequency": 3
+        },
+        {
+            "word": "video",
+            "frequency": 3
+        },
+        {
+            "word": "customer",
+            "frequency": 2
+        },
+        {
+            "word": "industry",
+            "frequency": 2
+        },
+        {
+            "word": "lead",
+            "frequency": 2
+        },
+        {
+            "word": "watch",
+            "frequency": 2
+        },
+        {
+            "word": "media",
+            "frequency": 1
+        },
+        {
+            "word": "combine",
+            "frequency": 1
+        },
+        {
+            "word": "power",
+            "frequency": 1
+        },
+        {
+            "word": "innovation",
+            "frequency": 1
+        },
+        {
+            "word": "quality",
+            "frequency": 1
+        },
+        {
+            "word": "passionately",
+            "frequency": 1
+        },
+        {
+            "word": "create",
+            "frequency": 1
+        },
+        {
+            "word": "world",
+            "frequency": 1
+        },
+        {
+            "word": "class",
+            "frequency": 1
+        },
+        {
+            "word": "cater",
+            "frequency": 1
+        },
+        {
+            "word": "need",
+            "frequency": 1
+        }
+    ],
+    "statistics": {
+        "character_count": 1976,
+        "word_count": 146,
+        "filtered_word_count": 81,
+        "sentence_count": 9,
+        "unique_words": 63,
+        "average_sentence_length": 16.22
+    },
+    "keywords": [
+        {
+            "keyword": "video",
+            "score": 0.389
+        },
+        {
+            "keyword": "motherson",
+            "score": 0.2537
+        },
+        {
+            "keyword": "group",
+            "score": 0.2246
+        },
+        {
+            "keyword": "motherson group",
+            "score": 0.2166
+        },
+        {
+            "keyword": "find",
+            "score": 0.2026
+        },
+        {
+            "keyword": "product",
+            "score": 0.1735
+        },
+        {
+            "keyword": "relevant information",
+            "score": 0.1578
+        },
+        {
+            "keyword": "provider customer",
+            "score": 0.1487
+        },
+        {
+            "keyword": "group update",
+            "score": 0.1487
+        },
+        {
+            "keyword": "lead",
+            "score": 0.142
+        },
+        {
+            "keyword": "relations",
+            "score": 0.1413
+        },
+        {
+            "keyword": "customer globe",
+            "score": 0.1351
+        },
+        {
+            "keyword": "found",
+            "score": 0.1351
+        },
+        {
+            "keyword": "query",
+            "score": 0.1297
+        },
+        {
+            "keyword": "communications",
+            "score": 0.1297
+        }
+    ]
+}

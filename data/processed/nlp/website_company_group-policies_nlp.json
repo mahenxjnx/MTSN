@@ -1,0 +1,770 @@
+{
+    "metadata": {
+        "source_file": "company_group-policies.json",
+        "source_type": "website",
+        "source_url": "https://www.motherson.com/company/group-policies",
+        "title": "Group Policies - Motherson Group",
+        "processed_at": "2026-12-25T11:02:35.930284"
+    },
+    "processed_text": "Group Policies Motherson is committed to adhering to the highest standards of ethical, moral and legal conduct of business operations. To maintain these standards, Motherson has formulated global policies which are applicable on a uniform basis to all legal entities of Motherson Group and needs to be adopted by the respective Board of Directors. Export Control and Economic Sanctions Policy (PDF | 877 kB) Anti Money Laundering - Combatting Financing of Terrorism Framework Policy (PDF | 995 kB) Artificial Intelligence Usage in Workplace Policy (PDF | 896 kB) Wellness and Wellbeing Statement (PDF | 840 kB) Anti-Bribery, Gifts, Meals & Entertainment Policy (PDF | 968 kB) Group Environment Policy (PDF | 871 kB) Code of conduct for Directors (PDF | 934 kB) Code of conduct for Employees (PDF | 1.2 mB) Competition Law and Antitrust Practices Policy (PDF | 901 kB) Corporate Social Responsibility Policy (PDF | 927 kB) Data Protection Policy (PDF | 897 kB) Global Citizenship Policy (PDF | 1.1 mB) Human Rights Policy (PDF | 914 kB) Inclusion and Diversity Policy (PDF | 867 kB) Occupational Health and Safety Principles Statement (PDF | 809 kB) Prevention of Harassment Policy (PDF | 911 kB) Supplier Code of Conduct (PDF | 1 mB) Tax Policy (PDF | 831 kB) Whistle-blower Policy (PDF | 1.1 mB)",
+    "sentences": [
+        "Group Policies Motherson is committed to adhering to the highest standards of ethical, moral and legal conduct of business operations.",
+        "To maintain these standards, Motherson has formulated global policies which are applicable on a uniform basis to all legal entities of Motherson Group and needs to be adopted by the respective Board of Directors.",
+        "Export Control and Economic Sanctions Policy (PDF | 877 kB) Anti Money Laundering - Combatting Financing of Terrorism Framework Policy (PDF | 995 kB) Artificial Intelligence Usage in Workplace Policy (PDF | 896 kB)",
+        "Wellness and Wellbeing Statement (PDF | 840 kB) Anti-Bribery, Gifts, Meals & Entertainment Policy (PDF | 968 kB) Group Environment Policy (PDF | 871 kB) Code of conduct for Directors (PDF | 934 kB) Code of conduct for Employees (PDF | 1.2 mB) Competition Law and Antitrust Practices Policy (PDF | 901 kB)",
+        "Corporate Social Responsibility Policy (PDF | 927 kB)",
+        "Data Protection Policy (PDF | 897 kB) Global Citizenship Policy (PDF | 1.1 mB) Human Rights Policy (PDF | 914 kB) Inclusion and Diversity Policy (PDF | 867 kB) Occupational Health and Safety Principles Statement (PDF | 809 kB) Prevention of Harassment Policy (PDF | 911 kB)",
+        "Supplier Code of Conduct (PDF | 1 mB) Tax Policy (PDF | 831 kB) Whistle-blower Policy (PDF | 1.1 mB)"
+    ],
+    "tokens": [
+        "Group",
+        "Policies",
+        "Motherson",
+        "is",
+        "committed",
+        "to",
+        "adhering",
+        "to",
+        "the",
+        "highest",
+        "standards",
+        "of",
+        "ethical",
+        "moral",
+        "and",
+        "legal",
+        "conduct",
+        "of",
+        "business",
+        "operations",
+        "To",
+        "maintain",
+        "these",
+        "standards",
+        "Motherson",
+        "has",
+        "formulated",
+        "global",
+        "policies",
+        "which",
+        "are",
+        "applicable",
+        "on",
+        "a",
+        "uniform",
+        "basis",
+        "to",
+        "all",
+        "legal",
+        "entities",
+        "of",
+        "Motherson",
+        "Group",
+        "and",
+        "needs",
+        "to",
+        "be",
+        "adopted",
+        "by",
+        "the",
+        "respective",
+        "Board",
+        "of",
+        "Directors",
+        "Export",
+        "Control",
+        "and",
+        "Economic",
+        "Sanctions",
+        "Policy",
+        "PDF",
+        "|",
+        "877",
+        "kB",
+        "Anti",
+        "Money",
+        "Laundering",
+        "Combatting",
+        "Financing",
+        "of",
+        "Terrorism",
+        "Framework",
+        "Policy",
+        "PDF",
+        "|",
+        "995",
+        "kB",
+        "Artificial",
+        "Intelligence",
+        "Usage",
+        "in",
+        "Workplace",
+        "Policy",
+        "PDF",
+        "|",
+        "896",
+        "kB",
+        "Wellness",
+        "and",
+        "Wellbeing",
+        "Statement",
+        "PDF",
+        "|",
+        "840",
+        "kB",
+        "Anti",
+        "Bribery",
+        "Gifts",
+        "Meals",
+        "Entertainment",
+        "Policy",
+        "PDF",
+        "|",
+        "968",
+        "kB",
+        "Group",
+        "Environment",
+        "Policy",
+        "PDF",
+        "|",
+        "871",
+        "kB",
+        "Code",
+        "of",
+        "conduct",
+        "for",
+        "Directors",
+        "PDF",
+        "|",
+        "934",
+        "kB",
+        "Code",
+        "of",
+        "conduct",
+        "for",
+        "Employees",
+        "PDF",
+        "|",
+        "1.2",
+        "mB",
+        "Competition",
+        "Law",
+        "and",
+        "Antitrust",
+        "Practices",
+        "Policy",
+        "PDF",
+        "|",
+        "901",
+        "kB",
+        "Corporate",
+        "Social",
+        "Responsibility",
+        "Policy",
+        "PDF",
+        "|",
+        "927",
+        "kB",
+        "Data",
+        "Protection",
+        "Policy",
+        "PDF",
+        "|",
+        "897",
+        "kB",
+        "Global",
+        "Citizenship",
+        "Policy",
+        "PDF",
+        "|",
+        "1.1",
+        "mB",
+        "Human",
+        "Rights",
+        "Policy",
+        "PDF",
+        "|",
+        "914",
+        "kB",
+        "Inclusion",
+        "and",
+        "Diversity",
+        "Policy",
+        "PDF",
+        "|",
+        "867",
+        "kB",
+        "Occupational",
+        "Health",
+        "and",
+        "Safety",
+        "Principles",
+        "Statement",
+        "PDF",
+        "|",
+        "809",
+        "kB",
+        "Prevention",
+        "of",
+        "Harassment",
+        "Policy",
+        "PDF",
+        "|",
+        "911",
+        "kB",
+        "Supplier",
+        "Code",
+        "of",
+        "Conduct",
+        "PDF",
+        "|",
+        "1",
+        "mB",
+        "Tax",
+        "Policy",
+        "PDF",
+        "|",
+        "831",
+        "kB",
+        "Whistle",
+        "blower",
+        "Policy",
+        "PDF",
+        "|",
+        "1.1",
+        "mB"
+    ],
+    "filtered_tokens": [
+        "group",
+        "policies",
+        "motherson",
+        "commit",
+        "adhere",
+        "high",
+        "standard",
+        "ethical",
+        "moral",
+        "legal",
+        "conduct",
+        "business",
+        "operation",
+        "maintain",
+        "standard",
+        "motherson",
+        "formulate",
+        "global",
+        "policy",
+        "applicable",
+        "uniform",
+        "basis",
+        "legal",
+        "entity",
+        "motherson",
+        "group",
+        "need",
+        "adopt",
+        "respective",
+        "board",
+        "directors",
+        "export",
+        "control",
+        "economic",
+        "sanctions",
+        "policy",
+        "pdf",
+        "kb",
+        "anti",
+        "money",
+        "laundering",
+        "combat",
+        "financing",
+        "terrorism",
+        "framework",
+        "policy",
+        "pdf",
+        "kb",
+        "artificial",
+        "intelligence",
+        "usage",
+        "workplace",
+        "policy",
+        "pdf",
+        "kb",
+        "wellness",
+        "wellbeing",
+        "statement",
+        "pdf",
+        "kb",
+        "anti",
+        "bribery",
+        "gifts",
+        "meals",
+        "entertainment",
+        "policy",
+        "pdf",
+        "kb",
+        "group",
+        "environment",
+        "policy",
+        "pdf",
+        "kb",
+        "code",
+        "conduct",
+        "director",
+        "pdf",
+        "kb",
+        "code",
+        "conduct",
+        "employee",
+        "pdf",
+        "mb",
+        "competition",
+        "law",
+        "antitrust",
+        "practices",
+        "policy",
+        "pdf",
+        "kb",
+        "corporate",
+        "social",
+        "responsibility",
+        "policy",
+        "pdf",
+        "kb",
+        "data",
+        "protection",
+        "policy",
+        "pdf",
+        "kb",
+        "global",
+        "citizenship",
+        "policy",
+        "pdf",
+        "mb",
+        "human",
+        "rights",
+        "policy",
+        "pdf",
+        "kb",
+        "inclusion",
+        "diversity",
+        "policy",
+        "pdf",
+        "kb",
+        "occupational",
+        "health",
+        "safety",
+        "principles",
+        "statement",
+        "pdf",
+        "kb",
+        "prevention",
+        "harassment",
+        "policy",
+        "pdf",
+        "kb",
+        "supplier",
+        "code",
+        "conduct",
+        "pdf",
+        "mb",
+        "tax",
+        "policy",
+        "pdf",
+        "kb",
+        "whistle",
+        "blower",
+        "policy",
+        "pdf",
+        "mb"
+    ],
+    "named_entities": [
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "Motherson Group",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "Board of Directors",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "Control and Economic Sanctions Policy",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "877",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "995",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "896",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "840",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "Anti-Bribery",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "Meals & Entertainment Policy",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "968",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "871",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "Directors",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "934",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "901",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "Corporate Social Responsibility Policy",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "927",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "897",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "Global Citizenship Policy",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "914",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "Inclusion and Diversity Policy",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "867",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "Occupational Health and Safety Principles Statement",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "809",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "911",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        },
+        {
+            "text": "831",
+            "label": "CARDINAL",
+            "description": "Numerals that do not fall under another type"
+        },
+        {
+            "text": "Whistle",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "PDF",
+            "label": "ORG",
+            "description": "Companies, agencies, institutions, etc."
+        }
+    ],
+    "word_frequency": [
+        {
+            "word": "pdf",
+            "frequency": 19
+        },
+        {
+            "word": "policy",
+            "frequency": 15
+        },
+        {
+            "word": "kb",
+            "frequency": 15
+        },
+        {
+            "word": "conduct",
+            "frequency": 4
+        },
+        {
+            "word": "mb",
+            "frequency": 4
+        },
+        {
+            "word": "group",
+            "frequency": 3
+        },
+        {
+            "word": "motherson",
+            "frequency": 3
+        },
+        {
+            "word": "code",
+            "frequency": 3
+        },
+        {
+            "word": "standard",
+            "frequency": 2
+        },
+        {
+            "word": "legal",
+            "frequency": 2
+        },
+        {
+            "word": "global",
+            "frequency": 2
+        },
+        {
+            "word": "anti",
+            "frequency": 2
+        },
+        {
+            "word": "statement",
+            "frequency": 2
+        },
+        {
+            "word": "policies",
+            "frequency": 1
+        },
+        {
+            "word": "commit",
+            "frequency": 1
+        },
+        {
+            "word": "adhere",
+            "frequency": 1
+        },
+        {
+            "word": "high",
+            "frequency": 1
+        },
+        {
+            "word": "ethical",
+            "frequency": 1
+        },
+        {
+            "word": "moral",
+            "frequency": 1
+        },
+        {
+            "word": "business",
+            "frequency": 1
+        }
+    ],
+    "statistics": {
+        "character_count": 2295,
+        "word_count": 216,
+        "filtered_word_count": 142,
+        "sentence_count": 7,
+        "unique_words": 79,
+        "average_sentence_length": 30.86
+    },
+    "keywords": [
+        {
+            "keyword": "policy pdf",
+            "score": 0.5358
+        },
+        {
+            "keyword": "pdf",
+            "score": 0.4567
+        },
+        {
+            "keyword": "pdf kb",
+            "score": 0.4004
+        },
+        {
+            "keyword": "kb",
+            "score": 0.4004
+        },
+        {
+            "keyword": "policy",
+            "score": 0.2577
+        },
+        {
+            "keyword": "pdf mb",
+            "score": 0.0993
+        },
+        {
+            "keyword": "mb",
+            "score": 0.0993
+        },
+        {
+            "keyword": "code conduct",
+            "score": 0.0873
+        },
+        {
+            "keyword": "conduct",
+            "score": 0.073
+        },
+        {
+            "keyword": "code",
+            "score": 0.0571
+        },
+        {
+            "keyword": "anti",
+            "score": 0.044
+        },
+        {
+            "keyword": "legal",
+            "score": 0.0381
+        },
+        {
+            "keyword": "statement",
+            "score": 0.0365
+        },
+        {
+            "keyword": "laundering",
+            "score": 0.0349
+        },
+        {
+            "keyword": "practices policy",
+            "score": 0.0349
+        }
+    ]
+}

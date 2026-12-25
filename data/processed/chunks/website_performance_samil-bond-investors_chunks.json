@@ -1,0 +1,91 @@
+{
+    "document_metadata": {
+        "source_file": "performance_samil-bond-investors.json",
+        "source_type": "website",
+        "title": "SAMIL Bond Investors - Motherson Group",
+        "source_url": "https://www.motherson.com/performance/samil-bond-investors",
+        "chunk_count": 1,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:34.872955"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_performance_samil-bond-investors_chunk_0001",
+            "chunk_index": 1,
+            "text": "SAMIL Bond Investors Samvardhana Motherson International Ltd. (SAMIL) was established in 1986 and has been listed at the Indian stock exchange since 1993. The company is a specialised full-system solutions provider and caters to a diverse range of customers in the automotive and other industries across Asia, Europe, North America, South America, Australia and Africa. Investors and stakeholders looking for more information will find it here. Bond Issuances Click here to view SAMIL Bond Issuances Credit Ratings Click here to view SAMIL credit ratings along with SMRP BV Financial Results Click here to view SAMIL Financial Results Investor Presentations Click here to view SAMIL Investor Presentations Company performance SAMIL is committed to frequently updating its investors and shareholders about its performance and performance-related matters. These are some of the documents you can find through this website. Analyst Registration Annual Reports Credit Ratings Contact Us E-mail:",
+            "word_count": 145,
+            "character_count": 990,
+            "metadata": {
+                "source_file": "performance_samil-bond-investors.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/performance/samil-bond-investors",
+                "title": "SAMIL Bond Investors - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "click view",
+                        "score": 0.4008
+                    },
+                    {
+                        "keyword": "view samil",
+                        "score": 0.4008
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.3389
+                    },
+                    {
+                        "keyword": "click",
+                        "score": 0.2954
+                    },
+                    {
+                        "keyword": "bond",
+                        "score": 0.2301
+                    },
+                    {
+                        "keyword": "view",
+                        "score": 0.2289
+                    },
+                    {
+                        "keyword": "investor",
+                        "score": 0.2238
+                    },
+                    {
+                        "keyword": "credit",
+                        "score": 0.2071
+                    },
+                    {
+                        "keyword": "issuance",
+                        "score": 0.1866
+                    },
+                    {
+                        "keyword": "financial result",
+                        "score": 0.1265
+                    },
+                    {
+                        "keyword": "america",
+                        "score": 0.1145
+                    },
+                    {
+                        "keyword": "performance",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "financial",
+                        "score": 0.0968
+                    },
+                    {
+                        "keyword": "result",
+                        "score": 0.09
+                    },
+                    {
+                        "keyword": "samil financial",
+                        "score": 0.088
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:39.749646"
+            }
+        }
+    ]
+}

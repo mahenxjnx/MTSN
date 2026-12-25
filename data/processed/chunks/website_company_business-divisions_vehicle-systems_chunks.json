@@ -1,0 +1,167 @@
+{
+    "document_metadata": {
+        "source_file": "company_business-divisions_vehicle-systems.json",
+        "source_type": "website",
+        "title": "Vehicle Systems - Motherson Group",
+        "source_url": "https://www.motherson.com/company/business-divisions/vehicle-systems",
+        "chunk_count": 2,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:33.299055"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_company_business-divisions_vehicle-systems_chunk_0001",
+            "chunk_index": 1,
+            "text": "Business Division Vehicle Systems Delivering advanced vehicle systems that drive efficiency, safety and sustainable mobility. Vehicle Systems Motherson Vehicle Systems delivers a comprehensive portfolio of precision-engineered metal components and assemblies that enhance vehicle performance, safety, energy efficiency and emissions control. Operating across nine countries, including Brazil, China, India, Indonesia, Japan, Mexico, the Philippines, Thailand, and the United States, the division combines advanced manufacturing technologies and strong customer partnerships to support the evolving mobility ecosystem. With specialised expertise in exhaust systems, brake discs, drive systems and high-precision parts for EV motor components, the division supports global OEMs with innovative solutions across automotive markets, helping drive performance, efficiency and sustainability. Number of facilities 16 Number of countries 9 Exhaust systems Brake discs Drive systems EV motor components Exhaust systems Exhaust systems Motherson develops and manufactures advanced exhaust solutions that support engine performance, emissions reduction, and noise control. Expertise: CAE-driven product development for enhanced performance, durability and efficiency. Comprehensive exhaust systems solutions for emission control and performance optimisation. Highly automated, efficient manufacturing capabilities to deliver systems that are competitive and reliable while meeting the highest quality standards. Brake discs The division develops and manufactures brake disc solutions including: Floating brake discs Bench-rated brake discs Solid brake discs Offset brake discs Expertise: Precision engineering and innovative designs to improve braking performance, safety and durability.",
+            "word_count": 220,
+            "character_count": 1777,
+            "metadata": {
+                "source_file": "company_business-divisions_vehicle-systems.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions/vehicle-systems",
+                "title": "Vehicle Systems - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "disc",
+                        "score": 0.3564
+                    },
+                    {
+                        "keyword": "brake disc",
+                        "score": 0.3564
+                    },
+                    {
+                        "keyword": "brake",
+                        "score": 0.3069
+                    },
+                    {
+                        "keyword": "vehicle",
+                        "score": 0.2324
+                    },
+                    {
+                        "keyword": "motor component",
+                        "score": 0.2228
+                    },
+                    {
+                        "keyword": "exhaust",
+                        "score": 0.2131
+                    },
+                    {
+                        "keyword": "exhaust system",
+                        "score": 0.2074
+                    },
+                    {
+                        "keyword": "motor",
+                        "score": 0.197
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1724
+                    },
+                    {
+                        "keyword": "performance",
+                        "score": 0.1667
+                    },
+                    {
+                        "keyword": "drive system",
+                        "score": 0.1659
+                    },
+                    {
+                        "keyword": "efficiency",
+                        "score": 0.1492
+                    },
+                    {
+                        "keyword": "drive",
+                        "score": 0.1329
+                    },
+                    {
+                        "keyword": "component",
+                        "score": 0.1139
+                    },
+                    {
+                        "keyword": "expertise",
+                        "score": 0.1076
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:34.383735"
+            }
+        },
+        {
+            "chunk_id": "website_company_business-divisions_vehicle-systems_chunk_0002",
+            "chunk_index": 2,
+            "text": "the highest quality standards. Brake discs The division develops and manufactures brake disc solutions including: Floating brake discs Bench-rated brake discs Solid brake discs Offset brake discs Expertise: Precision engineering and innovative designs to improve braking performance, safety and durability. Drive systems Advanced drive systems designed to support efficient power transmission and improved vehicle performance, including: Torque converters for passenger vehicles Single-mass flywheels for automobiles Fluid couplings for commercial vehicles Expertise: Efficient power transmission solutions designed to enhance vehicle performance. EV motor components Motherson develops and manufactures precision-engineered motor components for hybrid electric vehicle applications, including: Stator assembly Rotor assembly Expertise: Advanced stator core technology designed to minimise material losses and improve motor efficiency. Non-riveted assembly structure that reduces iron losses and enhances magnetic performance. Solutions that contribute to lower battery consumption, reduced cooling requirements and improved driving range. High-performance motor components supporting increased power density and energy efficiency in hybrid electric vehicles. Companies Motherson Yutaka Looking for a specific Motherson address? Find it in our complete address directory Find it in our complete address directory",
+            "word_count": 176,
+            "character_count": 1412,
+            "metadata": {
+                "source_file": "company_business-divisions_vehicle-systems.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions/vehicle-systems",
+                "title": "Vehicle Systems - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "disc",
+                        "score": 0.3564
+                    },
+                    {
+                        "keyword": "brake disc",
+                        "score": 0.3564
+                    },
+                    {
+                        "keyword": "brake",
+                        "score": 0.3069
+                    },
+                    {
+                        "keyword": "vehicle",
+                        "score": 0.2324
+                    },
+                    {
+                        "keyword": "motor component",
+                        "score": 0.2228
+                    },
+                    {
+                        "keyword": "exhaust",
+                        "score": 0.2131
+                    },
+                    {
+                        "keyword": "exhaust system",
+                        "score": 0.2074
+                    },
+                    {
+                        "keyword": "motor",
+                        "score": 0.197
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1724
+                    },
+                    {
+                        "keyword": "performance",
+                        "score": 0.1667
+                    },
+                    {
+                        "keyword": "drive system",
+                        "score": 0.1659
+                    },
+                    {
+                        "keyword": "efficiency",
+                        "score": 0.1492
+                    },
+                    {
+                        "keyword": "drive",
+                        "score": 0.1329
+                    },
+                    {
+                        "keyword": "component",
+                        "score": 0.1139
+                    },
+                    {
+                        "keyword": "expertise",
+                        "score": 0.1076
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:34.383735"
+            }
+        }
+    ]
+}

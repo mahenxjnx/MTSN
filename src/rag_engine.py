@@ -1,10 +1,11 @@
+import json
 import os
 from pathlib import Path
 
 from dotenv import load_dotenv
 from google import genai
 
-from retrieval_engine import RetrievalEngine
+from src.retrieval_engine import RetrievalEngine
 
 
 # --------------------------------
@@ -36,7 +37,7 @@ MODEL_NAME = "gemini-3.5-flash-lite"
 # 3. INITIALIZE RETRIEVAL ENGINE
 # --------------------------------
 
-retriever = RetrievalEngine(top_k=5)
+retriever = RetrievalEngine(top_k=15)
 
 # --------------------------------
 # 4.CONVERSATION MEMORY
@@ -49,6 +50,46 @@ conversation_history = []
 # 5. RAG ENGINE
 # --------------------------------
 
+# Legal and cookie pages carry no company information
+JUNK_PAGES = ("cookie", "privacy", "terms", "disclaimer")
+
+
+def add_full_pages(results, top=5, limit=8):
+    """Drop junk pages and add the rest of each highly ranked web page."""
+    def name(item):
+        return item.get("metadata", {}).get("source_file", "").lower()
+
+    results = [r for r in results
+               if not any(word in name(r) for word in JUNK_PAGES)]
+    seen = {r.get("chunk_id") for r in results}
+    pages = {name(r) for r in results[:top] if name(r).endswith(".json")}
+    for page in pages:
+        siblings = [c for c in retriever.chunks if name(c) == page]
+        results += [c for c in siblings[:limit]
+                    if c.get("chunk_id") not in seen]
+    return results
+
+
+# Gemini must fill every field, so it cannot stop after one sentence
+def obj(**fields):
+    return {"type": "OBJECT", "properties": fields, "required": list(fields)}
+
+
+def array(items):
+    return {"type": "ARRAY", "items": items}
+
+
+TEXT = {"type": "STRING"}
+CHART = obj(type=TEXT, title=TEXT, labels=array(TEXT),
+            series=array(obj(name=TEXT, values=array({"type": "NUMBER"}))))
+SCHEMA = obj(
+    summary=TEXT,
+    items=array(obj(name=TEXT, detail=TEXT, source=TEXT)),
+    chart={**CHART, "nullable": True},
+    pages=array(obj(source=TEXT, page={"type": "INTEGER"}))
+)
+
+
 def generate_answer(question):
 
     print("\nRetrieving relevant information...")
@@ -57,16 +98,14 @@ def generate_answer(question):
     results = retriever.hybrid_search(question)
 
     # Filter out weakly relevant results
-    results = [
-    result for result in results
-    if result.get("similarity_score", 0) >= 0.65
-    ]
+    results = add_full_pages(results)
 
+    # No score cut-off: the model says when the sources lack the answer
     if not results:
       return (
          "I could not find sufficiently relevant information "
          "in the available Motherson documents."
-      ), []
+      ), [], None, []
 # ------------------------------------
 # 6. PREPARE CONTEXT WITH SOURCE IDs
 # ------------------------------------
@@ -88,7 +127,9 @@ def generate_answer(question):
             "title": source_title,
             "file": source_file,
             "chunk_id": result["chunk_id"],
-            "similarity_score": result["similarity_score"]
+            "similarity_score": result.get("similarity_score", 0),
+            "metadata": metadata,
+            "text": result["text"]
         })
 
         context += f"""
@@ -136,6 +177,28 @@ STRICT INSTRUCTIONS:
 7. Do not create or modify source IDs.
 8. Only cite sources that support the information.
 
+ANSWER STYLE:
+- Start with a direct answer in 1 to 2 sentences.
+- Then give one "- " line for EVERY item in that answer, with what it
+  is or does. Never name a few examples and stop. If the context gives
+  a total count, list all you can find and say if any are missing.
+- The question may have spelling mistakes; answer what was meant.
+- If the question is only a word or a topic, explain what the context
+  says about it, naming the specific products, places and facts.
+- For a figure, compare it with the previous quarter and the same
+  quarter last year when the context has them, and give the change.
+- Add stated guidance or outlook if relevant. Never forecast yourself.
+  If a period is not in the context, say it is not available.
+
+Return "summary" (the direct answer) and "items". "items" holds one
+entry per thing the answer covers (each division, product, reason,
+figure or place), with its name, a one-sentence detail from the
+context and its source ID. Fill "items" whenever there is more than
+one thing to explain.
+Add a chart only for two or more comparable numbers in one unit.
+In "pages", list up to 2 PDF pages that best show the answer, using
+the "--- Page N ---" markers. Use [] if unsure.
+
 PREVIOUS CONVERSATION:
 {history_context}
 
@@ -156,11 +219,29 @@ ANSWER:
 
     response = client.models.generate_content(
         model=MODEL_NAME,
-        contents=prompt
+        contents=prompt,
+        config={"response_mime_type": "application/json",
+                "response_schema": SCHEMA}
     )
 
     # Store conversation in memory
-    answer = response.text
+    try:
+        data = json.loads(response.text)
+        lines = [
+            f"- {x['name']}: {x['detail']} [{x['source'].strip('[]')}]"
+            for x in data["items"]
+        ]
+        answer = "\n".join([data["summary"], *lines])
+    except (ValueError, KeyError, TypeError):
+        data, answer = {}, response.text
+
+    # Keep only page requests that point to a retrieved PDF
+    files = {s["source_id"]: s["file"] for s in sources}
+    pages = []
+    for item in (data.get("pages") or [])[:2]:
+        name = files.get(str(item.get("source")), "")
+        if name.endswith(".txt") and isinstance(item.get("page"), int):
+            pages.append({"file": name, "page": item["page"]})
 
     conversation_history.append({
         "question": question,
@@ -171,7 +252,7 @@ ANSWER:
     if len(conversation_history) > 5:
         conversation_history.pop(0)
 
-    return answer, sources
+    return answer, sources, data.get("chart"), pages
 
 
 # --------------------------------
@@ -201,7 +282,7 @@ def run():
 
         try:
 
-            answer, sources = generate_answer(question)
+            answer, sources, _, _ = generate_answer(question)
 
             print("\n" + "=" * 65)
             print("MOTHERSON IQ ANSWER")

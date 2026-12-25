@@ -55,6 +55,10 @@ class NLPProcessor:
         if not isinstance(text, str):
             return ""
 
+        # Remove the site menu and the cookie banner
+        text = re.sub(r"(?s)^.{0,200}?AI Search menu", " ", text)
+        text = re.sub(r"(?s)(✕ × )?We use functional, analytical.*$", " ", text)
+
         # Remove URLs
         text = re.sub(
             r"https?://\S+|www\.\S+",

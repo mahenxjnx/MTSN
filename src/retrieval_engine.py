@@ -1,9 +1,18 @@
 import json
+import re
+from difflib import get_close_matches
 from pathlib import Path
 
 import faiss
 from sentence_transformers import SentenceTransformer
 from rank_bm25 import BM25Okapi
+
+
+# Words that carry no search meaning
+FILLER = set("""a an and are as at be been by can could did do does for
+from give had has have how i in is it its me my of on or our please show
+tell than that the their them there these they this to us was we were what
+when where which who why will with would you your about motherson""".split())
 
 
 class RetrievalEngine:
@@ -70,7 +79,7 @@ class RetrievalEngine:
         self.chunks = metadata.get("chunks", [])
         # Prepare documents for BM25 keyword search
         self.tokenized_corpus = [
-            chunk.get("text", "").lower().split()
+            re.findall(r"\w+", chunk.get("text", "").lower())
             for chunk in self.chunks
         ]
 
@@ -157,7 +166,7 @@ class RetrievalEngine:
             top_k = self.top_k
 
         # Tokenize the user query
-        tokenized_query = query.lower().split()
+        tokenized_query = re.findall(r"\w+", query.lower())
 
         # Calculate BM25 scores
         scores = self.bm25.get_scores(tokenized_query)
@@ -185,12 +194,32 @@ class RetrievalEngine:
     # 7. HYBRID SEARCH (FAISS + BM25)
     # --------------------------------
 
+    def keywords(self, query):
+        """Drop filler words and fix small spelling mistakes."""
+        if not hasattr(self, "vocabulary"):
+            self.vocabulary = {
+                word for chunk in self.chunks
+                for word in re.findall(r"[a-z]+", chunk.get("text", "").lower())
+            }
+
+        words = [w for w in re.findall(r"\w+", query.lower()) if w not in FILLER]
+
+        for i, word in enumerate(words):
+            if len(word) > 4 and word.isalpha() and word not in self.vocabulary:
+                close = get_close_matches(word, self.vocabulary, n=1, cutoff=0.8)
+                words[i] = close[0] if close else word
+
+        return " ".join(words) or query
+
     def hybrid_search(self, query, top_k=None):
 
         if top_k is None:
             top_k = self.top_k
 
         print("\nPerforming Hybrid Search...")
+
+        query = self.keywords(query)
+        print("Search words:", query)
 
         # Get results from both search methods
         semantic_results = self.search(query, top_k=top_k * 2)

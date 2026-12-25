@@ -1,0 +1,243 @@
+{
+    "document_metadata": {
+        "source_file": "company_business-divisions_elastomers.json",
+        "source_type": "website",
+        "title": "Elastomers - Motherson Group",
+        "source_url": "https://www.motherson.com/company/business-divisions/elastomers",
+        "chunk_count": 3,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-25T11:03:32.874801"
+    },
+    "chunks": [
+        {
+            "chunk_id": "website_company_business-divisions_elastomers_chunk_0001",
+            "chunk_index": 1,
+            "text": "Business Division Elastomers Offers multiple elastomer-based solutions and products to a spectrum of industries Elastomers Motherson provides a wide range of solutions in elastomer processing ranging from rubber compounding to injection moulded rubber parts, rubber to metal bonded parts/ assembly parts, and extruded rubber components for a spectrum of industries including automotive, medical, home appliances and general industrial applications. The group manufactures extruded rubber components and has in-house rubber mixing facilities. It has a non-tyre-related rubber mixing plant in Australia having extensive technical capabilities in the formulation and development of rubber compounds with over 1900 formulae to cover a wide range of applications. The in-house rubber mixing facilities in India and Australia guarantee extensive technical capabilities in the formulation and development of rubber compounds. High-performance rubber solutions Built on a foundation of strong commitment and world-class capabilities, Motherson is one of the leading rubber manufacturers and is the only manufacturer of the Silentbloc TM anti-vibration range in India and Australia. The division envisages great opportunities for its elastomers business to cater to different market segments and has come up with over 19,000 formulae for a wide range of applications, including 15 different polymers. In addition, it has garnered strong abilities in developing rubber compounds and also has a non-tyre-related rubber mixing plant to service the customers’ need for technological advancements.",
+            "word_count": 220,
+            "character_count": 1583,
+            "metadata": {
+                "source_file": "company_business-divisions_elastomers.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions/elastomers",
+                "title": "Elastomers - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "rubber",
+                        "score": 0.7368
+                    },
+                    {
+                        "keyword": "compound",
+                        "score": 0.2228
+                    },
+                    {
+                        "keyword": "extrusion",
+                        "score": 0.1782
+                    },
+                    {
+                        "keyword": "capabilities",
+                        "score": 0.1564
+                    },
+                    {
+                        "keyword": "profile",
+                        "score": 0.1421
+                    },
+                    {
+                        "keyword": "range",
+                        "score": 0.1399
+                    },
+                    {
+                        "keyword": "application",
+                        "score": 0.119
+                    },
+                    {
+                        "keyword": "elastomers",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "mix",
+                        "score": 0.1023
+                    },
+                    {
+                        "keyword": "elastomer",
+                        "score": 0.0985
+                    },
+                    {
+                        "keyword": "capability",
+                        "score": 0.0983
+                    },
+                    {
+                        "keyword": "products",
+                        "score": 0.0932
+                    },
+                    {
+                        "keyword": "mould",
+                        "score": 0.0921
+                    },
+                    {
+                        "keyword": "wide range",
+                        "score": 0.0844
+                    },
+                    {
+                        "keyword": "moulding machine",
+                        "score": 0.083
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:32.033653"
+            }
+        },
+        {
+            "chunk_id": "website_company_business-divisions_elastomers_chunk_0002",
+            "chunk_index": 2,
+            "text": "over 19,000 formulae for a wide range of applications, including 15 different polymers. In addition, it has garnered strong abilities in developing rubber compounds and also has a non-tyre-related rubber mixing plant to service the customers’ need for technological advancements. The extrusion portfolio of the company consists of rubber profile and hoses extrusion with online and o line curing systems. Motherson has the capability to do multiple layer hoses and profiles for various automotive and industrial applications. Number of facilities 9 Number of countries 2 Products and Capabilities Products and Capabilities Products and Capabilities Products Range: Door Grommets Pads & Bushes Gaskets & O-Rings NVH Components Vibration Mounts Suspension Bushes Rubber To Metal Bonded Parts Large Engine Gaskets Rubber To Plastic Bonded Parts Reinforced Hoses Drain Tubes Fuel Hoses Engine Cooling Hoses Extruded rubber profiles Weather strips Glass run Boot and hood seals Calendared Sheets Capabilities: Complete solution provider from components designing to serial deliveries including validation. The capability of producing black/ coloured compounds for specific requirements. Manufactures rubber compound, moulded rubber parts, extruded profile and hoses, calendaring sheets, rubber to plastic, rubber to metal, TPE / TPR / TPV components. Currently has more than 1900 material formulations which include 15 different polymers to support moulded & extruded rubber products for automotive, construction and industrial applications.",
+            "word_count": 216,
+            "character_count": 1536,
+            "metadata": {
+                "source_file": "company_business-divisions_elastomers.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions/elastomers",
+                "title": "Elastomers - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "rubber",
+                        "score": 0.7368
+                    },
+                    {
+                        "keyword": "compound",
+                        "score": 0.2228
+                    },
+                    {
+                        "keyword": "extrusion",
+                        "score": 0.1782
+                    },
+                    {
+                        "keyword": "capabilities",
+                        "score": 0.1564
+                    },
+                    {
+                        "keyword": "profile",
+                        "score": 0.1421
+                    },
+                    {
+                        "keyword": "range",
+                        "score": 0.1399
+                    },
+                    {
+                        "keyword": "application",
+                        "score": 0.119
+                    },
+                    {
+                        "keyword": "elastomers",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "mix",
+                        "score": 0.1023
+                    },
+                    {
+                        "keyword": "elastomer",
+                        "score": 0.0985
+                    },
+                    {
+                        "keyword": "capability",
+                        "score": 0.0983
+                    },
+                    {
+                        "keyword": "products",
+                        "score": 0.0932
+                    },
+                    {
+                        "keyword": "mould",
+                        "score": 0.0921
+                    },
+                    {
+                        "keyword": "wide range",
+                        "score": 0.0844
+                    },
+                    {
+                        "keyword": "moulding machine",
+                        "score": 0.083
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:32.033653"
+            }
+        },
+        {
+            "chunk_id": "website_company_business-divisions_elastomers_chunk_0003",
+            "chunk_index": 3,
+            "text": "hoses, calendaring sheets, rubber to plastic, rubber to metal, TPE / TPR / TPV components. Currently has more than 1900 material formulations which include 15 different polymers to support moulded & extruded rubber products for automotive, construction and industrial applications. Multiple manufacturing processes all under one roof including automatic mixing, close loop rubber injection moulding machines, fully electric plastic moulding machines, microwave extrusion lines, hoses extrusion lines with autoclave, cryogenic deflashing, ultrasonic cleaning system, clean room, assembly equipment etc. Companies Motherson Automotive Elastomers Technology (MAE) Motherson Elastomers Pty Ltd. (MEPL) Motherson Rubbertec Pty Ltd. Looking for a specific Motherson address? Find it in our complete address directory Find it in our complete address directory",
+            "word_count": 114,
+            "character_count": 852,
+            "metadata": {
+                "source_file": "company_business-divisions_elastomers.json",
+                "source_type": "website",
+                "source_url": "https://www.motherson.com/company/business-divisions/elastomers",
+                "title": "Elastomers - Motherson Group",
+                "keywords": [
+                    {
+                        "keyword": "rubber",
+                        "score": 0.7368
+                    },
+                    {
+                        "keyword": "compound",
+                        "score": 0.2228
+                    },
+                    {
+                        "keyword": "extrusion",
+                        "score": 0.1782
+                    },
+                    {
+                        "keyword": "capabilities",
+                        "score": 0.1564
+                    },
+                    {
+                        "keyword": "profile",
+                        "score": 0.1421
+                    },
+                    {
+                        "keyword": "range",
+                        "score": 0.1399
+                    },
+                    {
+                        "keyword": "application",
+                        "score": 0.119
+                    },
+                    {
+                        "keyword": "elastomers",
+                        "score": 0.1125
+                    },
+                    {
+                        "keyword": "mix",
+                        "score": 0.1023
+                    },
+                    {
+                        "keyword": "elastomer",
+                        "score": 0.0985
+                    },
+                    {
+                        "keyword": "capability",
+                        "score": 0.0983
+                    },
+                    {
+                        "keyword": "products",
+                        "score": 0.0932
+                    },
+                    {
+                        "keyword": "mould",
+                        "score": 0.0921
+                    },
+                    {
+                        "keyword": "wide range",
+                        "score": 0.0844
+                    },
+                    {
+                        "keyword": "moulding machine",
+                        "score": 0.083
+                    }
+                ],
+                "processed_at": "2026-12-25T11:02:32.033653"
+            }
+        }
+    ]
+}

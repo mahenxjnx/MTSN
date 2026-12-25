@@ -1,0 +1,264 @@
+{
+    "metadata": {
+        "source_file": "the-motherson-way_our-vision.json",
+        "source_type": "website",
+        "source_url": "https://www.motherson.com/the-motherson-way/our-vision",
+        "title": "Our Vision - Motherson Group",
+        "processed_at": "2026-12-25T11:02:42.174303"
+    },
+    "processed_text": "Our Vision “To be a globally preferred sustainable solutions provider.” Motherson’s vision was established in 1995, and updated in 2021, with the word 'sustainable' purposefully added, reflecting our commitment to long-term responsibility as we continue to deliver world-class sustainable solutions that empower our partners to succeed.",
+    "sentences": [
+        "Our Vision “To be a globally preferred sustainable solutions provider.”",
+        "Motherson’s vision was established in 1995, and updated in 2021, with the word 'sustainable' purposefully added, reflecting our commitment to long-term responsibility as we continue to deliver world-class sustainable solutions that empower our partners to succeed."
+    ],
+    "tokens": [
+        "Our",
+        "Vision",
+        "To",
+        "be",
+        "a",
+        "globally",
+        "preferred",
+        "sustainable",
+        "solutions",
+        "provider",
+        "Motherson",
+        "’s",
+        "vision",
+        "was",
+        "established",
+        "in",
+        "1995",
+        "and",
+        "updated",
+        "in",
+        "2021",
+        "with",
+        "the",
+        "word",
+        "sustainable",
+        "purposefully",
+        "added",
+        "reflecting",
+        "our",
+        "commitment",
+        "to",
+        "long",
+        "term",
+        "responsibility",
+        "as",
+        "we",
+        "continue",
+        "to",
+        "deliver",
+        "world",
+        "class",
+        "sustainable",
+        "solutions",
+        "that",
+        "empower",
+        "our",
+        "partners",
+        "to",
+        "succeed"
+    ],
+    "filtered_tokens": [
+        "vision",
+        "globally",
+        "prefer",
+        "sustainable",
+        "solution",
+        "provider",
+        "motherson",
+        "vision",
+        "establish",
+        "update",
+        "word",
+        "sustainable",
+        "purposefully",
+        "add",
+        "reflect",
+        "commitment",
+        "long",
+        "term",
+        "responsibility",
+        "continue",
+        "deliver",
+        "world",
+        "class",
+        "sustainable",
+        "solution",
+        "empower",
+        "partner",
+        "succeed"
+    ],
+    "named_entities": [
+        {
+            "text": "Motherson",
+            "label": "PERSON",
+            "description": "People, including fictional"
+        },
+        {
+            "text": "1995",
+            "label": "DATE",
+            "description": "Absolute or relative dates or periods"
+        },
+        {
+            "text": "2021",
+            "label": "DATE",
+            "description": "Absolute or relative dates or periods"
+        }
+    ],
+    "word_frequency": [
+        {
+            "word": "sustainable",
+            "frequency": 3
+        },
+        {
+            "word": "vision",
+            "frequency": 2
+        },
+        {
+            "word": "solution",
+            "frequency": 2
+        },
+        {
+            "word": "globally",
+            "frequency": 1
+        },
+        {
+            "word": "prefer",
+            "frequency": 1
+        },
+        {
+            "word": "provider",
+            "frequency": 1
+        },
+        {
+            "word": "motherson",
+            "frequency": 1
+        },
+        {
+            "word": "establish",
+            "frequency": 1
+        },
+        {
+            "word": "update",
+            "frequency": 1
+        },
+        {
+            "word": "word",
+            "frequency": 1
+        },
+        {
+            "word": "purposefully",
+            "frequency": 1
+        },
+        {
+            "word": "add",
+            "frequency": 1
+        },
+        {
+            "word": "reflect",
+            "frequency": 1
+        },
+        {
+            "word": "commitment",
+            "frequency": 1
+        },
+        {
+            "word": "long",
+            "frequency": 1
+        },
+        {
+            "word": "term",
+            "frequency": 1
+        },
+        {
+            "word": "responsibility",
+            "frequency": 1
+        },
+        {
+            "word": "continue",
+            "frequency": 1
+        },
+        {
+            "word": "deliver",
+            "frequency": 1
+        },
+        {
+            "word": "world",
+            "frequency": 1
+        }
+    ],
+    "statistics": {
+        "character_count": 1331,
+        "word_count": 49,
+        "filtered_word_count": 28,
+        "sentence_count": 2,
+        "unique_words": 24,
+        "average_sentence_length": 24.5
+    },
+    "keywords": [
+        {
+            "keyword": "sustainable solution",
+            "score": 0.3581
+        },
+        {
+            "keyword": "sustainable",
+            "score": 0.3281
+        },
+        {
+            "keyword": "vision",
+            "score": 0.2609
+        },
+        {
+            "keyword": "motherson vision",
+            "score": 0.2554
+        },
+        {
+            "keyword": "world class",
+            "score": 0.211
+        },
+        {
+            "keyword": "solution",
+            "score": 0.2
+        },
+        {
+            "keyword": "class",
+            "score": 0.1987
+        },
+        {
+            "keyword": "empower",
+            "score": 0.1933
+        },
+        {
+            "keyword": "prefer sustainable",
+            "score": 0.1882
+        },
+        {
+            "keyword": "vision globally",
+            "score": 0.1882
+        },
+        {
+            "keyword": "prefer",
+            "score": 0.1835
+        },
+        {
+            "keyword": "globally prefer",
+            "score": 0.1835
+        },
+        {
+            "keyword": "update",
+            "score": 0.1672
+        },
+        {
+            "keyword": "add",
+            "score": 0.1636
+        },
+        {
+            "keyword": "solution provider",
+            "score": 0.1602
+        }
+    ]
+}
