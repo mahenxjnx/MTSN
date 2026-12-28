@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:34.623127"
+        "chunked_at": "2026-12-28T13:22:59.379714"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.2533
+                        "score": 0.2514
                     },
                     {
                         "keyword": "excellence",
-                        "score": 0.1937
-                    },
-                    {
-                        "keyword": "innovation",
-                        "score": 0.1821
+                        "score": 0.2045
                     },
                     {
                         "keyword": "award",
-                        "score": 0.1749
+                        "score": 0.1823
                     },
                     {
-                        "keyword": "forward",
-                        "score": 0.1696
+                        "keyword": "innovation",
+                        "score": 0.1796
                     },
                     {
                         "keyword": "honour",
-                        "score": 0.1591
+                        "score": 0.1643
+                    },
+                    {
+                        "keyword": "forward",
+                        "score": 0.1635
                     },
                     {
                         "keyword": "partnership",
-                        "score": 0.1457
+                        "score": 0.1412
                     },
                     {
                         "keyword": "motherson participate",
-                        "score": 0.135
-                    },
-                    {
-                        "keyword": "volkswagen",
-                        "score": 0.135
+                        "score": 0.1392
                     },
                     {
                         "keyword": "autoelectric",
-                        "score": 0.1291
+                        "score": 0.1343
                     },
                     {
                         "keyword": "tata",
-                        "score": 0.1273
-                    },
-                    {
-                        "keyword": "strengthen",
-                        "score": 0.1243
+                        "score": 0.1315
                     },
                     {
                         "keyword": "motherson family",
-                        "score": 0.121
+                        "score": 0.1252
                     },
                     {
                         "keyword": "yutaka",
-                        "score": 0.1177
+                        "score": 0.123
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1166
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "strengthen",
+                        "score": 0.1227
+                    },
+                    {
+                        "keyword": "welcome",
+                        "score": 0.1198
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.116191"
+                "processed_at": "2026-12-28T13:21:55.662718"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.2533
+                        "score": 0.2514
                     },
                     {
                         "keyword": "excellence",
-                        "score": 0.1937
-                    },
-                    {
-                        "keyword": "innovation",
-                        "score": 0.1821
+                        "score": 0.2045
                     },
                     {
                         "keyword": "award",
-                        "score": 0.1749
+                        "score": 0.1823
                     },
                     {
-                        "keyword": "forward",
-                        "score": 0.1696
+                        "keyword": "innovation",
+                        "score": 0.1796
                     },
                     {
                         "keyword": "honour",
-                        "score": 0.1591
+                        "score": 0.1643
+                    },
+                    {
+                        "keyword": "forward",
+                        "score": 0.1635
                     },
                     {
                         "keyword": "partnership",
-                        "score": 0.1457
+                        "score": 0.1412
                     },
                     {
                         "keyword": "motherson participate",
-                        "score": 0.135
-                    },
-                    {
-                        "keyword": "volkswagen",
-                        "score": 0.135
+                        "score": 0.1392
                     },
                     {
                         "keyword": "autoelectric",
-                        "score": 0.1291
+                        "score": 0.1343
                     },
                     {
                         "keyword": "tata",
-                        "score": 0.1273
-                    },
-                    {
-                        "keyword": "strengthen",
-                        "score": 0.1243
+                        "score": 0.1315
                     },
                     {
                         "keyword": "motherson family",
-                        "score": 0.121
+                        "score": 0.1252
                     },
                     {
                         "keyword": "yutaka",
-                        "score": 0.1177
+                        "score": 0.123
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1166
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "strengthen",
+                        "score": 0.1227
+                    },
+                    {
+                        "keyword": "welcome",
+                        "score": 0.1198
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.116191"
+                "processed_at": "2026-12-28T13:21:55.662718"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.2533
+                        "score": 0.2514
                     },
                     {
                         "keyword": "excellence",
-                        "score": 0.1937
-                    },
-                    {
-                        "keyword": "innovation",
-                        "score": 0.1821
+                        "score": 0.2045
                     },
                     {
                         "keyword": "award",
-                        "score": 0.1749
+                        "score": 0.1823
                     },
                     {
-                        "keyword": "forward",
-                        "score": 0.1696
+                        "keyword": "innovation",
+                        "score": 0.1796
                     },
                     {
                         "keyword": "honour",
-                        "score": 0.1591
+                        "score": 0.1643
+                    },
+                    {
+                        "keyword": "forward",
+                        "score": 0.1635
                     },
                     {
                         "keyword": "partnership",
-                        "score": 0.1457
+                        "score": 0.1412
                     },
                     {
                         "keyword": "motherson participate",
-                        "score": 0.135
-                    },
-                    {
-                        "keyword": "volkswagen",
-                        "score": 0.135
+                        "score": 0.1392
                     },
                     {
                         "keyword": "autoelectric",
-                        "score": 0.1291
+                        "score": 0.1343
                     },
                     {
                         "keyword": "tata",
-                        "score": 0.1273
-                    },
-                    {
-                        "keyword": "strengthen",
-                        "score": 0.1243
+                        "score": 0.1315
                     },
                     {
                         "keyword": "motherson family",
-                        "score": 0.121
+                        "score": 0.1252
                     },
                     {
                         "keyword": "yutaka",
-                        "score": 0.1177
+                        "score": 0.123
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1166
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "strengthen",
+                        "score": 0.1227
+                    },
+                    {
+                        "keyword": "welcome",
+                        "score": 0.1198
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.116191"
+                "processed_at": "2026-12-28T13:21:55.662718"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.2533
+                        "score": 0.2514
                     },
                     {
                         "keyword": "excellence",
-                        "score": 0.1937
-                    },
-                    {
-                        "keyword": "innovation",
-                        "score": 0.1821
+                        "score": 0.2045
                     },
                     {
                         "keyword": "award",
-                        "score": 0.1749
+                        "score": 0.1823
                     },
                     {
-                        "keyword": "forward",
-                        "score": 0.1696
+                        "keyword": "innovation",
+                        "score": 0.1796
                     },
                     {
                         "keyword": "honour",
-                        "score": 0.1591
+                        "score": 0.1643
+                    },
+                    {
+                        "keyword": "forward",
+                        "score": 0.1635
                     },
                     {
                         "keyword": "partnership",
-                        "score": 0.1457
+                        "score": 0.1412
                     },
                     {
                         "keyword": "motherson participate",
-                        "score": 0.135
-                    },
-                    {
-                        "keyword": "volkswagen",
-                        "score": 0.135
+                        "score": 0.1392
                     },
                     {
                         "keyword": "autoelectric",
-                        "score": 0.1291
+                        "score": 0.1343
                     },
                     {
                         "keyword": "tata",
-                        "score": 0.1273
-                    },
-                    {
-                        "keyword": "strengthen",
-                        "score": 0.1243
+                        "score": 0.1315
                     },
                     {
                         "keyword": "motherson family",
-                        "score": 0.121
+                        "score": 0.1252
                     },
                     {
                         "keyword": "yutaka",
-                        "score": 0.1177
+                        "score": 0.123
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1166
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "strengthen",
+                        "score": 0.1227
+                    },
+                    {
+                        "keyword": "welcome",
+                        "score": 0.1198
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.116191"
+                "processed_at": "2026-12-28T13:21:55.662718"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.2533
+                        "score": 0.2514
                     },
                     {
                         "keyword": "excellence",
-                        "score": 0.1937
-                    },
-                    {
-                        "keyword": "innovation",
-                        "score": 0.1821
+                        "score": 0.2045
                     },
                     {
                         "keyword": "award",
-                        "score": 0.1749
+                        "score": 0.1823
                     },
                     {
-                        "keyword": "forward",
-                        "score": 0.1696
+                        "keyword": "innovation",
+                        "score": 0.1796
                     },
                     {
                         "keyword": "honour",
-                        "score": 0.1591
+                        "score": 0.1643
+                    },
+                    {
+                        "keyword": "forward",
+                        "score": 0.1635
                     },
                     {
                         "keyword": "partnership",
-                        "score": 0.1457
+                        "score": 0.1412
                     },
                     {
                         "keyword": "motherson participate",
-                        "score": 0.135
-                    },
-                    {
-                        "keyword": "volkswagen",
-                        "score": 0.135
+                        "score": 0.1392
                     },
                     {
                         "keyword": "autoelectric",
-                        "score": 0.1291
+                        "score": 0.1343
                     },
                     {
                         "keyword": "tata",
-                        "score": 0.1273
-                    },
-                    {
-                        "keyword": "strengthen",
-                        "score": 0.1243
+                        "score": 0.1315
                     },
                     {
                         "keyword": "motherson family",
-                        "score": 0.121
+                        "score": 0.1252
                     },
                     {
                         "keyword": "yutaka",
-                        "score": 0.1177
+                        "score": 0.123
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1166
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "strengthen",
+                        "score": 0.1227
+                    },
+                    {
+                        "keyword": "welcome",
+                        "score": 0.1198
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.116191"
+                "processed_at": "2026-12-28T13:21:55.662718"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.2533
+                        "score": 0.2514
                     },
                     {
                         "keyword": "excellence",
-                        "score": 0.1937
-                    },
-                    {
-                        "keyword": "innovation",
-                        "score": 0.1821
+                        "score": 0.2045
                     },
                     {
                         "keyword": "award",
-                        "score": 0.1749
+                        "score": 0.1823
                     },
                     {
-                        "keyword": "forward",
-                        "score": 0.1696
+                        "keyword": "innovation",
+                        "score": 0.1796
                     },
                     {
                         "keyword": "honour",
-                        "score": 0.1591
+                        "score": 0.1643
+                    },
+                    {
+                        "keyword": "forward",
+                        "score": 0.1635
                     },
                     {
                         "keyword": "partnership",
-                        "score": 0.1457
+                        "score": 0.1412
                     },
                     {
                         "keyword": "motherson participate",
-                        "score": 0.135
-                    },
-                    {
-                        "keyword": "volkswagen",
-                        "score": 0.135
+                        "score": 0.1392
                     },
                     {
                         "keyword": "autoelectric",
-                        "score": 0.1291
+                        "score": 0.1343
                     },
                     {
                         "keyword": "tata",
-                        "score": 0.1273
-                    },
-                    {
-                        "keyword": "strengthen",
-                        "score": 0.1243
+                        "score": 0.1315
                     },
                     {
                         "keyword": "motherson family",
-                        "score": 0.121
+                        "score": 0.1252
                     },
                     {
                         "keyword": "yutaka",
-                        "score": 0.1177
+                        "score": 0.123
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1166
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "strengthen",
+                        "score": 0.1227
+                    },
+                    {
+                        "keyword": "welcome",
+                        "score": 0.1198
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.116191"
+                "processed_at": "2026-12-28T13:21:55.662718"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.2533
+                        "score": 0.2514
                     },
                     {
                         "keyword": "excellence",
-                        "score": 0.1937
-                    },
-                    {
-                        "keyword": "innovation",
-                        "score": 0.1821
+                        "score": 0.2045
                     },
                     {
                         "keyword": "award",
-                        "score": 0.1749
+                        "score": 0.1823
                     },
                     {
-                        "keyword": "forward",
-                        "score": 0.1696
+                        "keyword": "innovation",
+                        "score": 0.1796
                     },
                     {
                         "keyword": "honour",
-                        "score": 0.1591
+                        "score": 0.1643
+                    },
+                    {
+                        "keyword": "forward",
+                        "score": 0.1635
                     },
                     {
                         "keyword": "partnership",
-                        "score": 0.1457
+                        "score": 0.1412
                     },
                     {
                         "keyword": "motherson participate",
-                        "score": 0.135
-                    },
-                    {
-                        "keyword": "volkswagen",
-                        "score": 0.135
+                        "score": 0.1392
                     },
                     {
                         "keyword": "autoelectric",
-                        "score": 0.1291
+                        "score": 0.1343
                     },
                     {
                         "keyword": "tata",
-                        "score": 0.1273
-                    },
-                    {
-                        "keyword": "strengthen",
-                        "score": 0.1243
+                        "score": 0.1315
                     },
                     {
                         "keyword": "motherson family",
-                        "score": 0.121
+                        "score": 0.1252
                     },
                     {
                         "keyword": "yutaka",
-                        "score": 0.1177
+                        "score": 0.123
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1166
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "strengthen",
+                        "score": 0.1227
+                    },
+                    {
+                        "keyword": "welcome",
+                        "score": 0.1198
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.116191"
+                "processed_at": "2026-12-28T13:21:55.662718"
             }
         }
     ]

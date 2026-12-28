@@ -1,0 +1,1307 @@
+{
+    "document_metadata": {
+        "source_file": "Data-Protection-Policy.txt",
+        "source_type": "pdf",
+        "title": "Data-Protection-Policy",
+        "source_url": "",
+        "chunk_count": 17,
+        "chunking_method": "sentence_aware",
+        "max_words": 220,
+        "overlap_words": 40,
+        "chunked_at": "2026-12-28T13:22:55.836330"
+    },
+    "chunks": [
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0001",
+            "chunk_index": 1,
+            "text": "--- Page 1 --- DATA PROTECTION POLICY Policy outlining practices to deal with, process and implementing measures for the protection personal data and sensitive data Scope: Processing of personal data Adopted by the Board of Directors of Samvardhana Motherson International Limited Version: 2 Release Date: June 24, 2026 Number: FY26-GP-07 Registered Office: Unit 705, C Wing, ONE BKC, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051, India Registration Number: L35106MH1986PLC284510 Email: Website: --- Page 2 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number: FY26-GP-07 2 Table of Contents 1. OBJECTIVES OF THE POLICY ................................................................................................... 3 2. APPLICABILITY OF THE POLICY ............................................................................................... 3 3. DEFINITIONS ............................................................................................................................ 4 4. APPLICATION OF THE LAW OF INDIVIDUAL NATION ............................................................. 5 5. DATA GENERATION AND COLLECTION .................................................................................. 5 6. DATA PROCESSING AND SHARING ........................................................................................ 6 7. TRANSMISSION OF PERSONAL DATA ..................................................................................... 7 8. RESPONSIBILITIES AND SANCTIONS ..................................................................................... 7 9. DATA PROCESSING SECURITY ................................................................................................ 8 10. DELETION AND ANONYMIZATION OF PERSONAL DATA ................................................... 9 11. CORPORATE DATA PROTECTION ........................................................................................ 9 12. COMMUNICATION ............................................................................................................. 10 13. AMENDMENTS ................................................................................................................... 10 --- Page 3 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number: FY26-GP-07 3 1. OBJECTIVES OF THE POLICY 1.1. Motherson recognises the importance of ensuring transparent and lawful handling of Personal Data, including data entrusted to us by third parties.",
+            "word_count": 220,
+            "character_count": 2522,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0002",
+            "chunk_index": 2,
+            "text": "--- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number: FY26-GP-07 3 1. OBJECTIVES OF THE POLICY 1.1. Motherson recognises the importance of ensuring transparent and lawful handling of Personal Data, including data entrusted to us by third parties. In alignment with our core values and regulatory obligations, this Data Protection Policy (“Policy”) has been established to create a consistent and globally recognised standard for the secure and responsible processing of Personal Data across our organisation. Compliance with this Policy will minimise the risk to the Personal Data that is being compiled, used, or processed or held within Motherson and aligns with applicable data protection laws. 1.2. The objective of this Policy is to safeguard Personal Data, maintain trust, and ensure compliance with relevant data protection laws and regulations. It provides clear guidelines for the collection, processing, storage, and sharing of Personal Data collected from employees, suppliers, customers and other stakeholders and ensures that the same is handled securely, thereby fostering an environment of accountability and security in our data-related activities. 1.3.",
+            "word_count": 173,
+            "character_count": 1187,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0003",
+            "chunk_index": 3,
+            "text": "guidelines for the collection, processing, storage, and sharing of Personal Data collected from employees, suppliers, customers and other stakeholders and ensures that the same is handled securely, thereby fostering an environment of accountability and security in our data-related activities. 1.3. This Policy is based on the following fundamental principles: (a) Personal Data must be sourced, collected, processed, generated and utilised in an ethical and lawful manner, in full compliance with relevant legal frameworks; (b) Personal Data can be processed following the consent of the Data Subject in accordance with the provisions of the Applicable Laws; and (c) Motherson ensures that Personal Data will be fully protected and secured at all times by ensuring that appropriate technical and organisational measures are in place to safeguard against unauthorised access, loss or misuse or processing of the Personal Data in accordance with the provisions of the applicable laws. 2. APPLICABILITY OF THE POLICY This Policy is applicable to Motherson and all individuals or entities acting on their behalf, including employees, agents, or partners. This Policy describes the practices for collecting, using, maintaining, protecting and Processing Personal Data by Motherson and shall apply to all Personal Data which may be collected by Motherson during the performance of its business activities. --- Page 4 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number:",
+            "word_count": 220,
+            "character_count": 1483,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0004",
+            "chunk_index": 4,
+            "text": "and Processing Personal Data by Motherson and shall apply to all Personal Data which may be collected by Motherson during the performance of its business activities. --- Page 4 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number: FY26-GP-07 4 3. DEFINITIONS 3.1. In addition to other capitalised terms used hereunder, the following capitalised terms shall have the meanings set forth below: (a) ‘Applicable Law’ means any statute, law, regulation, ordinance, rule, judgment, rule of law, order, decree, ruling, by-law, approval of any competent authority, directive, guideline, policy, clearance, requirement or other governmental restriction or any similar form of decision of or determination by, or any interpretation or administration having the force of law of any of the foregoing by any competent authority having jurisdiction over the matter in question, whether in effect as of the date of this Policy or at any time thereafter. (b) ‘Data Subject’ refers to an identiﬁable natural person to whom the Personal Data relates and where such individual is a person with disability, including their lawful guardian. (c) ‘Data Controller’ refers to an individual or organisation deciding what data is to be collected and how it is to be collected and the purpose for which it is to be used.",
+            "word_count": 208,
+            "character_count": 1311,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0005",
+            "chunk_index": 5,
+            "text": "person with disability, including their lawful guardian. (c) ‘Data Controller’ refers to an individual or organisation deciding what data is to be collected and how it is to be collected and the purpose for which it is to be used. In case any personal data of employees or customers/vendors is collected by Motherson, the data controller in such an event, would be Motherson. (d) ‘Data Processor’ shall mean a legal or natural person, agency, public authority, third party vendors, who process(es) Personal Data on behalf of the Data Controller. (e) ‘Chief Officer’ has the meaning as set out in paragraph 11.2 of this Policy. (f) ‘Concerned Employee’ has the meaning as ascribed to it under paragraph 10.1(b). (g) ‘Personal Data’ means any information that relates to an identiﬁed or identiﬁable individual and includes Sensitive Data. (h) ‘Processing’ means and includes obtaining, recording or holding the data or carrying out any operation or set of operations on the data. It includes organising, adapting and amending the data, retrieval, consultation and use of the data, disclosing and erasure or destruction of the data. (i) ‘Motherson’ shall mean and include all companies, associate companies, subsidiaries, joint ventures and affiliated companies of Motherson. --- Page 5 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number:",
+            "word_count": 213,
+            "character_count": 1355,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0006",
+            "chunk_index": 6,
+            "text": "disclosing and erasure or destruction of the data. (i) ‘Motherson’ shall mean and include all companies, associate companies, subsidiaries, joint ventures and affiliated companies of Motherson. --- Page 5 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number: FY26-GP-07 5 (j) ‘Sensitive Data’ means and includes the following: (i) Health Information/Medical records; (ii) Data related to racial or ethnic origin; (iii) Biometric Data; (iv) Any data or information expected to be treated as sensitive Personal Data as per Applicable Law. 4. APPLICATION OF THE LAW OF INDIVIDUAL NATION 4.1. This Policy comprises the internationally accepted principles of data protection, without replacing or overriding existing local laws. In the event of any conﬂict with applicable local law, such law shall control the extent of such conﬂict. 4.2. This Policy also applies in countries in which there is no corresponding national legislation in place. 5. DATA GENERATION AND COLLECTION 5.1. Any Personal Data will be generated or collected only for a speciﬁc purpose and shall not be collected more than is adequate, relevant and not excessive with respect to the purposes for which it is generated and collected. 5.2. All Personal Data shall be protected at all times against unauthorised or unlawful processing, intentional misuse, accidental loss, destruction or damage through appropriate technical and organisational measures. 5.3.",
+            "word_count": 217,
+            "character_count": 1441,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0007",
+            "chunk_index": 7,
+            "text": "respect to the purposes for which it is generated and collected. 5.2. All Personal Data shall be protected at all times against unauthorised or unlawful processing, intentional misuse, accidental loss, destruction or damage through appropriate technical and organisational measures. 5.3. Before collection of Personal data, the Data Subjects shall be informed of how individual data is being handled. As a matter of principle, Personal Data must be collected directly from the Data Subject concerned. In processing Personal Data, the individual rights of the Data Subjects must be protected. --- Page 6 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number: FY26-GP-07 6 6. DATA PROCESSING AND SHARING 6.1. Personal Data may be Processed solely for the purpose for which it was obtained or generated. In case Personal Data is to be used for any purpose other than that for which it was obtained or generated, prior consent from the Data Subject must be obtained before processing the Personal Data for such other purpose. 6.2. Personal Data may be processed if requested, required, or permitted under Applicable Law (for any purpose) without obtaining the prior written consent of the Data Subject. However, the type and extent of data processing must be necessary for the legally authorised data processing activity and must comply with the relevant statutory provisions. 6.3.",
+            "word_count": 219,
+            "character_count": 1394,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0008",
+            "chunk_index": 8,
+            "text": "(for any purpose) without obtaining the prior written consent of the Data Subject. However, the type and extent of data processing must be necessary for the legally authorised data processing activity and must comply with the relevant statutory provisions. 6.3. If a contractor processes Personal Data as a service provider (Data Processor) on behalf of and according to the instructions of the Data Controller, an agreement for such processing must be executed between the Data Processor and the Data Controller for complying with the statutory requirement while processing such Personal Data. 6.4. While issuing directions for processing Personal Data, the Data Controller must ensure that the Data Processor must be chosen based on its ability to cover the required technical and organisational protective measures. Before the processing of Personal Data begins, the Data Controller must conﬁrm by suitable assessment that the Data Controller will fulﬁll all the required obligations. 6.5. For any Personal Data (whether or not Sensitive Data) received under any agreement that includes conﬁdentiality obligations, the terms of that agreement will apply in addition to the provisions of this Policy. The data recipient must ensure that such Personal Data is used for the purposes for which it is obtained and for no other purpose.",
+            "word_count": 206,
+            "character_count": 1333,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0009",
+            "chunk_index": 9,
+            "text": "obligations, the terms of that agreement will apply in addition to the provisions of this Policy. The data recipient must ensure that such Personal Data is used for the purposes for which it is obtained and for no other purpose. In the event such Personal Data is shared by a recipient with any third party, such person shall ensure that any such third party to whom the Personal Data has been disclosed is bound by this Policy and terms of the applicable agreement. 6.6. Employees and representatives of Motherson are prohibited from using Personal Data for private or commercial purposes, disclosing such Personal Data to unauthorised persons and making such Personal Data available in any other way to any third party. Supervisors are responsible for informing their employees and representatives at the start of the employment relationship about their obligation to maintain Personal Data conﬁdentiality. --- Page 7 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number: FY26-GP-07 7 7. TRANSMISSION OF PERSONAL DATA 7.1. For some business processes, it may be necessary to transfer Personal Data to third parties.",
+            "word_count": 182,
+            "character_count": 1135,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0010",
+            "chunk_index": 10,
+            "text": "Personal Data conﬁdentiality. --- Page 7 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number: FY26-GP-07 7 7. TRANSMISSION OF PERSONAL DATA 7.1. For some business processes, it may be necessary to transfer Personal Data to third parties. If this transfer is not required by Applicable Law, it must be evaluated in each instance to ensure that the transfer does not conﬂict with the legitimate interests of the Data Subject and must be undertaken only after obtaining the express clear affirmative consent of the Data Subject. When transferring Personal Data to a party external to Motherson, the conditions set out in this Policy must be strictly met. 7.2.",
+            "word_count": 110,
+            "character_count": 675,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0011",
+            "chunk_index": 11,
+            "text": "Data Subject and must be undertaken only after obtaining the express clear affirmative consent of the Data Subject. When transferring Personal Data to a party external to Motherson, the conditions set out in this Policy must be strictly met. 7.2. Subject to applicable laws, Motherson may disclose the personal data it collects or is provided to it (i) to its subsidiaries and affiliates; or (ii) to a buyer or other successor in the event of a merger, restructuring, reorganisation, dissolution or other sale or transfer of some or all of Motherson’s assets, whether as a going concern or as part of bankruptcy, liquidation or similar proceeding, in which personal information held by Motherson about the Data Subject are among the assets transferred; and (iii) where Motherson believes that such sharing is reasonably necessary in order to investigate, prevent, or take action regarding possible illegal activities or to comply with legal process. 8. RESPONSIBILITIES AND SANCTIONS 8.1. Employees of Motherson who bear responsibility for the processing of Personal Data are obliged to ensure full compliance with applicable legal data protection requirements and the speciﬁc provisions outlined in this Policy. 8.2.",
+            "word_count": 189,
+            "character_count": 1217,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0012",
+            "chunk_index": 12,
+            "text": "legal process. 8. RESPONSIBILITIES AND SANCTIONS 8.1. Employees of Motherson who bear responsibility for the processing of Personal Data are obliged to ensure full compliance with applicable legal data protection requirements and the speciﬁc provisions outlined in this Policy. 8.2. Management staff are responsible for implementing and maintaining the necessary organisational, human resources and technical measures to ensure that data processing undertaken within their departments is carried out in accordance with Applicable Law and this Policy. This includes overseeing that all staff are appropriately trained, and that processes are in place to safeguard data integrity and conﬁdentiality. 8.3. Motherson and their employees and representatives may only Process Personal Data in accordance with this Policy. Employees who fail to comply with this Policy may be subject to disciplinary action, up to and including dismissal, in accordance with the relevant policies of Motherson. Employees are expected to report any violations of this Policy promptly. Reports should be made to --- Page 8 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number: FY26-GP-07 8 their immediate supervisor, with copies of the violation report sent to the Chief Operating Officer of the respective Motherson Company and the respective Head of the Regional Chairman’s Office. 8.4. Any unauthorised collection, Processing, or use of Personal Data by employees is strictly prohibited.",
+            "word_count": 217,
+            "character_count": 1483,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0013",
+            "chunk_index": 13,
+            "text": "copies of the violation report sent to the Chief Operating Officer of the respective Motherson Company and the respective Head of the Regional Chairman’s Office. 8.4. Any unauthorised collection, Processing, or use of Personal Data by employees is strictly prohibited. This includes using Personal Data for personal beneﬁt, disclosing it to unauthorised persons, or making it available by any other means. 8.5. Subject to the provisions of the Applicable Laws, the Data Controller shall consider and, where appropriate, implement any request received from the Data Subject regarding the rectiﬁcation, completion, updating, or erasure of the Personal Data which has been provided by such Data Subject. The Data Controller shall further submit, upon receipt of a request from the Data Subject, a summary of the Personal Data, which is being processed by the Data Controller, the identities of the parties with whom Personal Data have been shared as well the status of the rectiﬁcation, completion, updating and erasure of the Personal Data. 8.6. Any request for rectiﬁcation, completion, updating, or erasure of Personal Data may be subject to limitations in accordance with Applicable Laws, internal policies or legitimate operational purposes of the Data Controller.",
+            "word_count": 193,
+            "character_count": 1266,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0014",
+            "chunk_index": 14,
+            "text": "completion, updating and erasure of the Personal Data. 8.6. Any request for rectiﬁcation, completion, updating, or erasure of Personal Data may be subject to limitations in accordance with Applicable Laws, internal policies or legitimate operational purposes of the Data Controller. If the information or material that the Data Subject requests to erase or update relates to existing or anticipated legal proceedings between them and Motherson, or providing access to them would prejudice negotiations between Motherson or an investigation of potential misconduct, Motherson reserves the right to deny such request. 9. DATA PROCESSING SECURITY 9.1. Appropriate technical and organisational measures must be implemented to ensure the security and protection of Personal Data. These measures must safeguard Personal Data, whether processed electronically or in paper form, from unauthorised access, unlawful processing, or disclosure, as well as accidental loss, alteration, or destruction. Such measures should include, but are not limited to, access controls, encryption, secure storage, regular audits, and secure disposal procedures. These technical and organisational safeguards are part of a broader, integrated information security management plan and must --- Page 9 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number: FY26-GP-07 9 be regularly reviewed and updated in response to technological developments, evolving security threats, and any organisational changes. 10. DELETION AND ANONYMIZATION OF PERSONAL DATA 10.1.",
+            "word_count": 217,
+            "character_count": 1547,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0015",
+            "chunk_index": 15,
+            "text": "Page 9 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number: FY26-GP-07 9 be regularly reviewed and updated in response to technological developments, evolving security threats, and any organisational changes. 10. DELETION AND ANONYMIZATION OF PERSONAL DATA 10.1. In the event any Personal Data is required to be deleted or destructed due to a contractual obligation, such Personal Data should be immediately deleted. Personal Data may only be stored so long as it is necessary for the purpose for which such data is being processed. Personal Data must be deleted or anonymised as soon as the purpose of its processing has been fulﬁlled or otherwise lapses, unless retention obligation continues to apply in accordance with the provisions of the Applicable Laws. 10.2. Those responsible for individual procedures must ensure the implementation of deletion and anonymisation for their procedures. 10.3. Where the Data subject withdraws his consent to the processing of Personal Data, the Data Controller shall, within a reasonable time, cease and cause its Data Processors to cease processing the Personal Data unless such processing without consent is required or authorised under the provisions of the Applicable Laws. 10.4. Requirements that Motherson impose on the Data Processors for the performance of deletion (software, tools, documentation requirements) must be observed. 10.5.",
+            "word_count": 212,
+            "character_count": 1403,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0016",
+            "chunk_index": 16,
+            "text": "Personal Data unless such processing without consent is required or authorised under the provisions of the Applicable Laws. 10.4. Requirements that Motherson impose on the Data Processors for the performance of deletion (software, tools, documentation requirements) must be observed. 10.5. The employee of Motherson leading the project in connection with any contract (the “Concerned Employee”) shall be responsible for overseeing and executing the deletion or destruction of the Personal Data. 11. CORPORATE DATA PROTECTION 11.1. Motherson may from time to time designate an internal team or engage an external professional body to supervise and ensure compliance with data protection requirements as set forth under Applicable Laws and/or this Policy. 11.2. Where required by the Applicable Laws, Motherson may appoint a Chief Information Officer or Chief Data Protection Officer (“Chief Officer”) who would be responsible for ensuring adherence to data protection laws and this Policy. The Chief Officer will lead the formation dedicated to monitoring and enforcing compliance with data --- Page 10 --- DATA PROTECTION POLICY Release Date: June 24, 2026 Document Number: FY26-GP-07 10 protection standards across the organisation, may regularly review and update data protection practices, ensuring that Motherson remains compliant with evolving legal requirements and best practices. 11.3. The Chief Information Officer shall be further responsible for redressing any grievances submitted to it by the Data Subject.",
+            "word_count": 220,
+            "character_count": 1519,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        },
+        {
+            "chunk_id": "pdf_Data-Protection-Policy_chunk_0017",
+            "chunk_index": 17,
+            "text": "may regularly review and update data protection practices, ensuring that Motherson remains compliant with evolving legal requirements and best practices. 11.3. The Chief Information Officer shall be further responsible for redressing any grievances submitted to it by the Data Subject. Such complaints/ grievances shall be resolved by the Data Fiduciary within a period of time as stipulated under the applicable laws. 12. COMMUNICATION This Policy as amended from time to time shall be communicated to all Motherson companies. 13. AMENDMENTS Any change in the Policy will be made in accordance with the applicable Policy Management Procedure of Motherson and shall be subject to adoption by the Board of the relevant Motherson company. For any clarification/doubt concerning this Policy, please contact the Policy Committee by sending an email to Any such email should contain “Motherson Group Data Protection Policy” in the subject line.",
+            "word_count": 142,
+            "character_count": 939,
+            "metadata": {
+                "source_file": "Data-Protection-Policy.txt",
+                "source_type": "pdf",
+                "source_url": "",
+                "title": "Data-Protection-Policy",
+                "keywords": [
+                    {
+                        "keyword": "data",
+                        "score": 0.6002
+                    },
+                    {
+                        "keyword": "personal data",
+                        "score": 0.4996
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.2891
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "datum",
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "protection",
+                        "score": 0.121
+                    },
+                    {
+                        "keyword": "data controller",
+                        "score": 0.1204
+                    },
+                    {
+                        "keyword": "data subject",
+                        "score": 0.1186
+                    },
+                    {
+                        "keyword": "data protection",
+                        "score": 0.1156
+                    },
+                    {
+                        "keyword": "processing",
+                        "score": 0.1039
+                    },
+                    {
+                        "keyword": "protection policy",
+                        "score": 0.1016
+                    },
+                    {
+                        "keyword": "controller",
+                        "score": 0.097
+                    },
+                    {
+                        "keyword": "page data",
+                        "score": 0.0927
+                    },
+                    {
+                        "keyword": "applicable",
+                        "score": 0.092
+                    },
+                    {
+                        "keyword": "law",
+                        "score": 0.086
+                    }
+                ],
+                "processed_at": "2026-12-28T13:22:10.050484"
+            }
+        }
+    ]
+}

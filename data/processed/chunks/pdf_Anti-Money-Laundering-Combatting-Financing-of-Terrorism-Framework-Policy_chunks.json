@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:30.588078"
+        "chunked_at": "2026-12-28T13:22:55.439112"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -557,66 +557,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -633,66 +633,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -709,66 +709,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -785,66 +785,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -861,66 +861,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -937,66 +937,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1013,66 +1013,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1089,66 +1089,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1165,66 +1165,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1241,66 +1241,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1317,66 +1317,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1393,66 +1393,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1469,66 +1469,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1545,66 +1545,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1621,66 +1621,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1697,66 +1697,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1773,66 +1773,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1849,66 +1849,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -1925,66 +1925,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -2001,66 +2001,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -2077,66 +2077,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         },
         {
@@ -2153,66 +2153,66 @@
                 "keywords": [
                     {
                         "keyword": "risk",
-                        "score": 0.4391
+                        "score": 0.422
                     },
                     {
                         "keyword": "money",
-                        "score": 0.2327
-                    },
-                    {
-                        "keyword": "money laundering",
-                        "score": 0.2221
+                        "score": 0.2349
                     },
                     {
                         "keyword": "laundering",
-                        "score": 0.2221
+                        "score": 0.221
                     },
                     {
-                        "keyword": "party",
-                        "score": 0.1946
+                        "keyword": "money laundering",
+                        "score": 0.221
                     },
                     {
                         "keyword": "aml",
-                        "score": 0.1828
+                        "score": 0.1944
+                    },
+                    {
+                        "keyword": "party",
+                        "score": 0.1851
                     },
                     {
                         "keyword": "management committee",
-                        "score": 0.1666
-                    },
-                    {
-                        "keyword": "high risk",
-                        "score": 0.1657
+                        "score": 0.1776
                     },
                     {
                         "keyword": "kyc",
-                        "score": 0.1645
+                        "score": 0.1749
                     },
                     {
-                        "keyword": "risk management",
-                        "score": 0.156
+                        "keyword": "high risk",
+                        "score": 0.1689
                     },
                     {
                         "keyword": "divisional risk",
-                        "score": 0.1462
+                        "score": 0.1555
+                    },
+                    {
+                        "keyword": "risk management",
+                        "score": 0.1522
                     },
                     {
                         "keyword": "anti money",
-                        "score": 0.1444
+                        "score": 0.1437
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.1368
-                    },
-                    {
-                        "keyword": "committee",
-                        "score": 0.115
+                        "score": 0.1272
                     },
                     {
                         "keyword": "combat",
-                        "score": 0.1138
+                        "score": 0.1216
+                    },
+                    {
+                        "keyword": "terrorism",
+                        "score": 0.1184
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:45.157117"
+                "processed_at": "2026-12-28T13:22:01.460056"
             }
         }
     ]

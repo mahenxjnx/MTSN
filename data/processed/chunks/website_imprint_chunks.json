@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:34.573741"
+        "chunked_at": "2026-12-28T13:22:59.299531"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "site",
-                        "score": 0.6439
+                        "score": 0.6515
                     },
                     {
                         "keyword": "mtsl",
-                        "score": 0.2758
+                        "score": 0.2837
                     },
                     {
                         "keyword": "material",
-                        "score": 0.1864
+                        "score": 0.1867
                     },
                     {
                         "keyword": "information",
-                        "score": 0.1732
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1672
+                        "score": 0.1669
                     },
                     {
                         "keyword": "acknowledge",
-                        "score": 0.1625
+                        "score": 0.1624
                     },
                     {
-                        "keyword": "access",
-                        "score": 0.1392
+                        "keyword": "website",
+                        "score": 0.1528
                     },
                     {
                         "keyword": "enter",
-                        "score": 0.1355
+                        "score": 0.1316
+                    },
+                    {
+                        "keyword": "access",
+                        "score": 0.1288
                     },
                     {
                         "keyword": "condition",
-                        "score": 0.1259
+                        "score": 0.1166
                     },
                     {
                         "keyword": "agree",
-                        "score": 0.1219
+                        "score": 0.1146
                     },
                     {
                         "keyword": "software",
-                        "score": 0.1044
+                        "score": 0.1059
                     },
                     {
                         "keyword": "transmit",
-                        "score": 0.1026
+                        "score": 0.1052
                     },
                     {
                         "keyword": "post",
-                        "score": 0.1017
+                        "score": 0.1033
+                    },
+                    {
+                        "keyword": "conditions",
+                        "score": 0.0993
                     },
                     {
                         "keyword": "web",
-                        "score": 0.0968
-                    },
-                    {
-                        "keyword": "person",
-                        "score": 0.0967
+                        "score": 0.0905
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.735936"
+                "processed_at": "2026-12-28T13:21:55.306370"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "site",
-                        "score": 0.6439
+                        "score": 0.6515
                     },
                     {
                         "keyword": "mtsl",
-                        "score": 0.2758
+                        "score": 0.2837
                     },
                     {
                         "keyword": "material",
-                        "score": 0.1864
+                        "score": 0.1867
                     },
                     {
                         "keyword": "information",
-                        "score": 0.1732
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1672
+                        "score": 0.1669
                     },
                     {
                         "keyword": "acknowledge",
-                        "score": 0.1625
+                        "score": 0.1624
                     },
                     {
-                        "keyword": "access",
-                        "score": 0.1392
+                        "keyword": "website",
+                        "score": 0.1528
                     },
                     {
                         "keyword": "enter",
-                        "score": 0.1355
+                        "score": 0.1316
+                    },
+                    {
+                        "keyword": "access",
+                        "score": 0.1288
                     },
                     {
                         "keyword": "condition",
-                        "score": 0.1259
+                        "score": 0.1166
                     },
                     {
                         "keyword": "agree",
-                        "score": 0.1219
+                        "score": 0.1146
                     },
                     {
                         "keyword": "software",
-                        "score": 0.1044
+                        "score": 0.1059
                     },
                     {
                         "keyword": "transmit",
-                        "score": 0.1026
+                        "score": 0.1052
                     },
                     {
                         "keyword": "post",
-                        "score": 0.1017
+                        "score": 0.1033
+                    },
+                    {
+                        "keyword": "conditions",
+                        "score": 0.0993
                     },
                     {
                         "keyword": "web",
-                        "score": 0.0968
-                    },
-                    {
-                        "keyword": "person",
-                        "score": 0.0967
+                        "score": 0.0905
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.735936"
+                "processed_at": "2026-12-28T13:21:55.306370"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "site",
-                        "score": 0.6439
+                        "score": 0.6515
                     },
                     {
                         "keyword": "mtsl",
-                        "score": 0.2758
+                        "score": 0.2837
                     },
                     {
                         "keyword": "material",
-                        "score": 0.1864
+                        "score": 0.1867
                     },
                     {
                         "keyword": "information",
-                        "score": 0.1732
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1672
+                        "score": 0.1669
                     },
                     {
                         "keyword": "acknowledge",
-                        "score": 0.1625
+                        "score": 0.1624
                     },
                     {
-                        "keyword": "access",
-                        "score": 0.1392
+                        "keyword": "website",
+                        "score": 0.1528
                     },
                     {
                         "keyword": "enter",
-                        "score": 0.1355
+                        "score": 0.1316
+                    },
+                    {
+                        "keyword": "access",
+                        "score": 0.1288
                     },
                     {
                         "keyword": "condition",
-                        "score": 0.1259
+                        "score": 0.1166
                     },
                     {
                         "keyword": "agree",
-                        "score": 0.1219
+                        "score": 0.1146
                     },
                     {
                         "keyword": "software",
-                        "score": 0.1044
+                        "score": 0.1059
                     },
                     {
                         "keyword": "transmit",
-                        "score": 0.1026
+                        "score": 0.1052
                     },
                     {
                         "keyword": "post",
-                        "score": 0.1017
+                        "score": 0.1033
+                    },
+                    {
+                        "keyword": "conditions",
+                        "score": 0.0993
                     },
                     {
                         "keyword": "web",
-                        "score": 0.0968
-                    },
-                    {
-                        "keyword": "person",
-                        "score": 0.0967
+                        "score": 0.0905
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.735936"
+                "processed_at": "2026-12-28T13:21:55.306370"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "site",
-                        "score": 0.6439
+                        "score": 0.6515
                     },
                     {
                         "keyword": "mtsl",
-                        "score": 0.2758
+                        "score": 0.2837
                     },
                     {
                         "keyword": "material",
-                        "score": 0.1864
+                        "score": 0.1867
                     },
                     {
                         "keyword": "information",
-                        "score": 0.1732
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1672
+                        "score": 0.1669
                     },
                     {
                         "keyword": "acknowledge",
-                        "score": 0.1625
+                        "score": 0.1624
                     },
                     {
-                        "keyword": "access",
-                        "score": 0.1392
+                        "keyword": "website",
+                        "score": 0.1528
                     },
                     {
                         "keyword": "enter",
-                        "score": 0.1355
+                        "score": 0.1316
+                    },
+                    {
+                        "keyword": "access",
+                        "score": 0.1288
                     },
                     {
                         "keyword": "condition",
-                        "score": 0.1259
+                        "score": 0.1166
                     },
                     {
                         "keyword": "agree",
-                        "score": 0.1219
+                        "score": 0.1146
                     },
                     {
                         "keyword": "software",
-                        "score": 0.1044
+                        "score": 0.1059
                     },
                     {
                         "keyword": "transmit",
-                        "score": 0.1026
+                        "score": 0.1052
                     },
                     {
                         "keyword": "post",
-                        "score": 0.1017
+                        "score": 0.1033
+                    },
+                    {
+                        "keyword": "conditions",
+                        "score": 0.0993
                     },
                     {
                         "keyword": "web",
-                        "score": 0.0968
-                    },
-                    {
-                        "keyword": "person",
-                        "score": 0.0967
+                        "score": 0.0905
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.735936"
+                "processed_at": "2026-12-28T13:21:55.306370"
             }
         }
     ]

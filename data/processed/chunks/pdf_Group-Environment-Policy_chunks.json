@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:31.379469"
+        "chunked_at": "2026-12-28T13:22:56.180858"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "climate",
-                        "score": 0.3185
+                        "score": 0.323
                     },
                     {
                         "keyword": "climate change",
-                        "score": 0.2845
+                        "score": 0.2787
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.2528
+                        "score": 0.236
                     },
                     {
                         "keyword": "environment climate",
-                        "score": 0.1891
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1876
+                        "score": 0.2024
                     },
                     {
                         "keyword": "change",
-                        "score": 0.1863
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "environmental",
+                        "score": 0.1817
                     },
                     {
                         "keyword": "deﬁne",
-                        "score": 0.1761
+                        "score": 0.1626
                     },
                     {
                         "keyword": "change policy",
-                        "score": 0.1509
+                        "score": 0.1455
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1348
-                    },
-                    {
-                        "keyword": "environment",
-                        "score": 0.1257
-                    },
-                    {
-                        "keyword": "date june",
-                        "score": 0.124
+                        "score": 0.1392
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.124
+                        "score": 0.125
+                    },
+                    {
+                        "keyword": "environment",
+                        "score": 0.1242
                     },
                     {
                         "keyword": "water",
-                        "score": 0.1194
+                        "score": 0.1209
                     },
                     {
-                        "keyword": "document number",
-                        "score": 0.1154
+                        "keyword": "date june",
+                        "score": 0.1114
                     },
                     {
-                        "keyword": "release date",
-                        "score": 0.1154
+                        "keyword": "minimize",
+                        "score": 0.1079
+                    },
+                    {
+                        "keyword": "motherson group",
+                        "score": 0.1037
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:03.297762"
+                "processed_at": "2026-12-28T13:22:22.661150"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "climate",
-                        "score": 0.3185
+                        "score": 0.323
                     },
                     {
                         "keyword": "climate change",
-                        "score": 0.2845
+                        "score": 0.2787
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.2528
+                        "score": 0.236
                     },
                     {
                         "keyword": "environment climate",
-                        "score": 0.1891
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1876
+                        "score": 0.2024
                     },
                     {
                         "keyword": "change",
-                        "score": 0.1863
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "environmental",
+                        "score": 0.1817
                     },
                     {
                         "keyword": "deﬁne",
-                        "score": 0.1761
+                        "score": 0.1626
                     },
                     {
                         "keyword": "change policy",
-                        "score": 0.1509
+                        "score": 0.1455
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1348
-                    },
-                    {
-                        "keyword": "environment",
-                        "score": 0.1257
-                    },
-                    {
-                        "keyword": "date june",
-                        "score": 0.124
+                        "score": 0.1392
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.124
+                        "score": 0.125
+                    },
+                    {
+                        "keyword": "environment",
+                        "score": 0.1242
                     },
                     {
                         "keyword": "water",
-                        "score": 0.1194
+                        "score": 0.1209
                     },
                     {
-                        "keyword": "document number",
-                        "score": 0.1154
+                        "keyword": "date june",
+                        "score": 0.1114
                     },
                     {
-                        "keyword": "release date",
-                        "score": 0.1154
+                        "keyword": "minimize",
+                        "score": 0.1079
+                    },
+                    {
+                        "keyword": "motherson group",
+                        "score": 0.1037
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:03.297762"
+                "processed_at": "2026-12-28T13:22:22.661150"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "climate",
-                        "score": 0.3185
+                        "score": 0.323
                     },
                     {
                         "keyword": "climate change",
-                        "score": 0.2845
+                        "score": 0.2787
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.2528
+                        "score": 0.236
                     },
                     {
                         "keyword": "environment climate",
-                        "score": 0.1891
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1876
+                        "score": 0.2024
                     },
                     {
                         "keyword": "change",
-                        "score": 0.1863
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "environmental",
+                        "score": 0.1817
                     },
                     {
                         "keyword": "deﬁne",
-                        "score": 0.1761
+                        "score": 0.1626
                     },
                     {
                         "keyword": "change policy",
-                        "score": 0.1509
+                        "score": 0.1455
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1348
-                    },
-                    {
-                        "keyword": "environment",
-                        "score": 0.1257
-                    },
-                    {
-                        "keyword": "date june",
-                        "score": 0.124
+                        "score": 0.1392
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.124
+                        "score": 0.125
+                    },
+                    {
+                        "keyword": "environment",
+                        "score": 0.1242
                     },
                     {
                         "keyword": "water",
-                        "score": 0.1194
+                        "score": 0.1209
                     },
                     {
-                        "keyword": "document number",
-                        "score": 0.1154
+                        "keyword": "date june",
+                        "score": 0.1114
                     },
                     {
-                        "keyword": "release date",
-                        "score": 0.1154
+                        "keyword": "minimize",
+                        "score": 0.1079
+                    },
+                    {
+                        "keyword": "motherson group",
+                        "score": 0.1037
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:03.297762"
+                "processed_at": "2026-12-28T13:22:22.661150"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "climate",
-                        "score": 0.3185
+                        "score": 0.323
                     },
                     {
                         "keyword": "climate change",
-                        "score": 0.2845
+                        "score": 0.2787
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.2528
+                        "score": 0.236
                     },
                     {
                         "keyword": "environment climate",
-                        "score": 0.1891
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1876
+                        "score": 0.2024
                     },
                     {
                         "keyword": "change",
-                        "score": 0.1863
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "environmental",
+                        "score": 0.1817
                     },
                     {
                         "keyword": "deﬁne",
-                        "score": 0.1761
+                        "score": 0.1626
                     },
                     {
                         "keyword": "change policy",
-                        "score": 0.1509
+                        "score": 0.1455
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1348
-                    },
-                    {
-                        "keyword": "environment",
-                        "score": 0.1257
-                    },
-                    {
-                        "keyword": "date june",
-                        "score": 0.124
+                        "score": 0.1392
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.124
+                        "score": 0.125
+                    },
+                    {
+                        "keyword": "environment",
+                        "score": 0.1242
                     },
                     {
                         "keyword": "water",
-                        "score": 0.1194
+                        "score": 0.1209
                     },
                     {
-                        "keyword": "document number",
-                        "score": 0.1154
+                        "keyword": "date june",
+                        "score": 0.1114
                     },
                     {
-                        "keyword": "release date",
-                        "score": 0.1154
+                        "keyword": "minimize",
+                        "score": 0.1079
+                    },
+                    {
+                        "keyword": "motherson group",
+                        "score": 0.1037
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:03.297762"
+                "processed_at": "2026-12-28T13:22:22.661150"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "climate",
-                        "score": 0.3185
+                        "score": 0.323
                     },
                     {
                         "keyword": "climate change",
-                        "score": 0.2845
+                        "score": 0.2787
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.2528
+                        "score": 0.236
                     },
                     {
                         "keyword": "environment climate",
-                        "score": 0.1891
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1876
+                        "score": 0.2024
                     },
                     {
                         "keyword": "change",
-                        "score": 0.1863
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "environmental",
+                        "score": 0.1817
                     },
                     {
                         "keyword": "deﬁne",
-                        "score": 0.1761
+                        "score": 0.1626
                     },
                     {
                         "keyword": "change policy",
-                        "score": 0.1509
+                        "score": 0.1455
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1348
-                    },
-                    {
-                        "keyword": "environment",
-                        "score": 0.1257
-                    },
-                    {
-                        "keyword": "date june",
-                        "score": 0.124
+                        "score": 0.1392
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.124
+                        "score": 0.125
+                    },
+                    {
+                        "keyword": "environment",
+                        "score": 0.1242
                     },
                     {
                         "keyword": "water",
-                        "score": 0.1194
+                        "score": 0.1209
                     },
                     {
-                        "keyword": "document number",
-                        "score": 0.1154
+                        "keyword": "date june",
+                        "score": 0.1114
                     },
                     {
-                        "keyword": "release date",
-                        "score": 0.1154
+                        "keyword": "minimize",
+                        "score": 0.1079
+                    },
+                    {
+                        "keyword": "motherson group",
+                        "score": 0.1037
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:03.297762"
+                "processed_at": "2026-12-28T13:22:22.661150"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "climate",
-                        "score": 0.3185
+                        "score": 0.323
                     },
                     {
                         "keyword": "climate change",
-                        "score": 0.2845
+                        "score": 0.2787
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.2528
+                        "score": 0.236
                     },
                     {
                         "keyword": "environment climate",
-                        "score": 0.1891
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1876
+                        "score": 0.2024
                     },
                     {
                         "keyword": "change",
-                        "score": 0.1863
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "environmental",
+                        "score": 0.1817
                     },
                     {
                         "keyword": "deﬁne",
-                        "score": 0.1761
+                        "score": 0.1626
                     },
                     {
                         "keyword": "change policy",
-                        "score": 0.1509
+                        "score": 0.1455
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1348
-                    },
-                    {
-                        "keyword": "environment",
-                        "score": 0.1257
-                    },
-                    {
-                        "keyword": "date june",
-                        "score": 0.124
+                        "score": 0.1392
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.124
+                        "score": 0.125
+                    },
+                    {
+                        "keyword": "environment",
+                        "score": 0.1242
                     },
                     {
                         "keyword": "water",
-                        "score": 0.1194
+                        "score": 0.1209
                     },
                     {
-                        "keyword": "document number",
-                        "score": 0.1154
+                        "keyword": "date june",
+                        "score": 0.1114
                     },
                     {
-                        "keyword": "release date",
-                        "score": 0.1154
+                        "keyword": "minimize",
+                        "score": 0.1079
+                    },
+                    {
+                        "keyword": "motherson group",
+                        "score": 0.1037
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:03.297762"
+                "processed_at": "2026-12-28T13:22:22.661150"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "climate",
-                        "score": 0.3185
+                        "score": 0.323
                     },
                     {
                         "keyword": "climate change",
-                        "score": 0.2845
+                        "score": 0.2787
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.2528
+                        "score": 0.236
                     },
                     {
                         "keyword": "environment climate",
-                        "score": 0.1891
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1876
+                        "score": 0.2024
                     },
                     {
                         "keyword": "change",
-                        "score": 0.1863
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "environmental",
+                        "score": 0.1817
                     },
                     {
                         "keyword": "deﬁne",
-                        "score": 0.1761
+                        "score": 0.1626
                     },
                     {
                         "keyword": "change policy",
-                        "score": 0.1509
+                        "score": 0.1455
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1348
-                    },
-                    {
-                        "keyword": "environment",
-                        "score": 0.1257
-                    },
-                    {
-                        "keyword": "date june",
-                        "score": 0.124
+                        "score": 0.1392
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.124
+                        "score": 0.125
+                    },
+                    {
+                        "keyword": "environment",
+                        "score": 0.1242
                     },
                     {
                         "keyword": "water",
-                        "score": 0.1194
+                        "score": 0.1209
                     },
                     {
-                        "keyword": "document number",
-                        "score": 0.1154
+                        "keyword": "date june",
+                        "score": 0.1114
                     },
                     {
-                        "keyword": "release date",
-                        "score": 0.1154
+                        "keyword": "minimize",
+                        "score": 0.1079
+                    },
+                    {
+                        "keyword": "motherson group",
+                        "score": 0.1037
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:03.297762"
+                "processed_at": "2026-12-28T13:22:22.661150"
             }
         },
         {
@@ -557,66 +557,66 @@
                 "keywords": [
                     {
                         "keyword": "climate",
-                        "score": 0.3185
+                        "score": 0.323
                     },
                     {
                         "keyword": "climate change",
-                        "score": 0.2845
+                        "score": 0.2787
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.2528
+                        "score": 0.236
                     },
                     {
                         "keyword": "environment climate",
-                        "score": 0.1891
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1876
+                        "score": 0.2024
                     },
                     {
                         "keyword": "change",
-                        "score": 0.1863
+                        "score": 0.1884
+                    },
+                    {
+                        "keyword": "environmental",
+                        "score": 0.1817
                     },
                     {
                         "keyword": "deﬁne",
-                        "score": 0.1761
+                        "score": 0.1626
                     },
                     {
                         "keyword": "change policy",
-                        "score": 0.1509
+                        "score": 0.1455
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1348
-                    },
-                    {
-                        "keyword": "environment",
-                        "score": 0.1257
-                    },
-                    {
-                        "keyword": "date june",
-                        "score": 0.124
+                        "score": 0.1392
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.124
+                        "score": 0.125
+                    },
+                    {
+                        "keyword": "environment",
+                        "score": 0.1242
                     },
                     {
                         "keyword": "water",
-                        "score": 0.1194
+                        "score": 0.1209
                     },
                     {
-                        "keyword": "document number",
-                        "score": 0.1154
+                        "keyword": "date june",
+                        "score": 0.1114
                     },
                     {
-                        "keyword": "release date",
-                        "score": 0.1154
+                        "keyword": "minimize",
+                        "score": 0.1079
+                    },
+                    {
+                        "keyword": "motherson group",
+                        "score": 0.1037
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:03.297762"
+                "processed_at": "2026-12-28T13:22:22.661150"
             }
         }
     ]

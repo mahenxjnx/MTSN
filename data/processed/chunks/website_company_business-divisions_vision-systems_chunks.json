@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.412195"
+        "chunked_at": "2026-12-28T13:22:58.508513"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "mirror",
-                        "score": 0.4049
+                        "score": 0.4096
                     },
                     {
                         "keyword": "camera",
-                        "score": 0.3506
+                        "score": 0.3627
                     },
                     {
                         "keyword": "rearview",
-                        "score": 0.2191
+                        "score": 0.2253
                     },
                     {
                         "keyword": "lamp",
-                        "score": 0.214
+                        "score": 0.2192
                     },
                     {
                         "keyword": "exterior",
-                        "score": 0.1975
+                        "score": 0.2048
                     },
                     {
                         "keyword": "exterior mirror",
-                        "score": 0.197
+                        "score": 0.2013
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1848
-                    },
-                    {
-                        "keyword": "interior mirror",
-                        "score": 0.1642
+                        "score": 0.1838
                     },
                     {
                         "keyword": "moulding",
-                        "score": 0.1536
+                        "score": 0.1593
                     },
                     {
                         "keyword": "glass",
-                        "score": 0.1441
+                        "score": 0.1479
                     },
                     {
                         "keyword": "interior",
-                        "score": 0.1413
+                        "score": 0.1471
                     },
                     {
                         "keyword": "high",
-                        "score": 0.1386
+                        "score": 0.136
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1283
-                    },
-                    {
-                        "keyword": "monitoring",
-                        "score": 0.1097
+                        "score": 0.1343
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1072
+                        "score": 0.109
+                    },
+                    {
+                        "keyword": "monitoring",
+                        "score": 0.1051
+                    },
+                    {
+                        "keyword": "electronic",
+                        "score": 0.1004
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.624099"
+                "processed_at": "2026-12-28T13:21:50.956575"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "mirror",
-                        "score": 0.4049
+                        "score": 0.4096
                     },
                     {
                         "keyword": "camera",
-                        "score": 0.3506
+                        "score": 0.3627
                     },
                     {
                         "keyword": "rearview",
-                        "score": 0.2191
+                        "score": 0.2253
                     },
                     {
                         "keyword": "lamp",
-                        "score": 0.214
+                        "score": 0.2192
                     },
                     {
                         "keyword": "exterior",
-                        "score": 0.1975
+                        "score": 0.2048
                     },
                     {
                         "keyword": "exterior mirror",
-                        "score": 0.197
+                        "score": 0.2013
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1848
-                    },
-                    {
-                        "keyword": "interior mirror",
-                        "score": 0.1642
+                        "score": 0.1838
                     },
                     {
                         "keyword": "moulding",
-                        "score": 0.1536
+                        "score": 0.1593
                     },
                     {
                         "keyword": "glass",
-                        "score": 0.1441
+                        "score": 0.1479
                     },
                     {
                         "keyword": "interior",
-                        "score": 0.1413
+                        "score": 0.1471
                     },
                     {
                         "keyword": "high",
-                        "score": 0.1386
+                        "score": 0.136
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1283
-                    },
-                    {
-                        "keyword": "monitoring",
-                        "score": 0.1097
+                        "score": 0.1343
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1072
+                        "score": 0.109
+                    },
+                    {
+                        "keyword": "monitoring",
+                        "score": 0.1051
+                    },
+                    {
+                        "keyword": "electronic",
+                        "score": 0.1004
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.624099"
+                "processed_at": "2026-12-28T13:21:50.956575"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "mirror",
-                        "score": 0.4049
+                        "score": 0.4096
                     },
                     {
                         "keyword": "camera",
-                        "score": 0.3506
+                        "score": 0.3627
                     },
                     {
                         "keyword": "rearview",
-                        "score": 0.2191
+                        "score": 0.2253
                     },
                     {
                         "keyword": "lamp",
-                        "score": 0.214
+                        "score": 0.2192
                     },
                     {
                         "keyword": "exterior",
-                        "score": 0.1975
+                        "score": 0.2048
                     },
                     {
                         "keyword": "exterior mirror",
-                        "score": 0.197
+                        "score": 0.2013
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1848
-                    },
-                    {
-                        "keyword": "interior mirror",
-                        "score": 0.1642
+                        "score": 0.1838
                     },
                     {
                         "keyword": "moulding",
-                        "score": 0.1536
+                        "score": 0.1593
                     },
                     {
                         "keyword": "glass",
-                        "score": 0.1441
+                        "score": 0.1479
                     },
                     {
                         "keyword": "interior",
-                        "score": 0.1413
+                        "score": 0.1471
                     },
                     {
                         "keyword": "high",
-                        "score": 0.1386
+                        "score": 0.136
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1283
-                    },
-                    {
-                        "keyword": "monitoring",
-                        "score": 0.1097
+                        "score": 0.1343
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1072
+                        "score": 0.109
+                    },
+                    {
+                        "keyword": "monitoring",
+                        "score": 0.1051
+                    },
+                    {
+                        "keyword": "electronic",
+                        "score": 0.1004
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.624099"
+                "processed_at": "2026-12-28T13:21:50.956575"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "mirror",
-                        "score": 0.4049
+                        "score": 0.4096
                     },
                     {
                         "keyword": "camera",
-                        "score": 0.3506
+                        "score": 0.3627
                     },
                     {
                         "keyword": "rearview",
-                        "score": 0.2191
+                        "score": 0.2253
                     },
                     {
                         "keyword": "lamp",
-                        "score": 0.214
+                        "score": 0.2192
                     },
                     {
                         "keyword": "exterior",
-                        "score": 0.1975
+                        "score": 0.2048
                     },
                     {
                         "keyword": "exterior mirror",
-                        "score": 0.197
+                        "score": 0.2013
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1848
-                    },
-                    {
-                        "keyword": "interior mirror",
-                        "score": 0.1642
+                        "score": 0.1838
                     },
                     {
                         "keyword": "moulding",
-                        "score": 0.1536
+                        "score": 0.1593
                     },
                     {
                         "keyword": "glass",
-                        "score": 0.1441
+                        "score": 0.1479
                     },
                     {
                         "keyword": "interior",
-                        "score": 0.1413
+                        "score": 0.1471
                     },
                     {
                         "keyword": "high",
-                        "score": 0.1386
+                        "score": 0.136
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1283
-                    },
-                    {
-                        "keyword": "monitoring",
-                        "score": 0.1097
+                        "score": 0.1343
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1072
+                        "score": 0.109
+                    },
+                    {
+                        "keyword": "monitoring",
+                        "score": 0.1051
+                    },
+                    {
+                        "keyword": "electronic",
+                        "score": 0.1004
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.624099"
+                "processed_at": "2026-12-28T13:21:50.956575"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "mirror",
-                        "score": 0.4049
+                        "score": 0.4096
                     },
                     {
                         "keyword": "camera",
-                        "score": 0.3506
+                        "score": 0.3627
                     },
                     {
                         "keyword": "rearview",
-                        "score": 0.2191
+                        "score": 0.2253
                     },
                     {
                         "keyword": "lamp",
-                        "score": 0.214
+                        "score": 0.2192
                     },
                     {
                         "keyword": "exterior",
-                        "score": 0.1975
+                        "score": 0.2048
                     },
                     {
                         "keyword": "exterior mirror",
-                        "score": 0.197
+                        "score": 0.2013
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1848
-                    },
-                    {
-                        "keyword": "interior mirror",
-                        "score": 0.1642
+                        "score": 0.1838
                     },
                     {
                         "keyword": "moulding",
-                        "score": 0.1536
+                        "score": 0.1593
                     },
                     {
                         "keyword": "glass",
-                        "score": 0.1441
+                        "score": 0.1479
                     },
                     {
                         "keyword": "interior",
-                        "score": 0.1413
+                        "score": 0.1471
                     },
                     {
                         "keyword": "high",
-                        "score": 0.1386
+                        "score": 0.136
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1283
-                    },
-                    {
-                        "keyword": "monitoring",
-                        "score": 0.1097
+                        "score": 0.1343
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1072
+                        "score": 0.109
+                    },
+                    {
+                        "keyword": "monitoring",
+                        "score": 0.1051
+                    },
+                    {
+                        "keyword": "electronic",
+                        "score": 0.1004
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.624099"
+                "processed_at": "2026-12-28T13:21:50.956575"
             }
         }
     ]

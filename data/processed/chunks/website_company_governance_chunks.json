@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.673757"
+        "chunked_at": "2026-12-28T13:22:58.651958"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "esg",
-                        "score": 0.3505
+                        "score": 0.3664
                     },
                     {
                         "keyword": "governance",
-                        "score": 0.3318
+                        "score": 0.3335
                     },
                     {
                         "keyword": "environmental",
-                        "score": 0.3135
+                        "score": 0.2967
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.2347
+                        "score": 0.2394
                     },
                     {
                         "keyword": "transparency",
-                        "score": 0.1171
+                        "score": 0.1148
                     },
                     {
                         "keyword": "materiality",
-                        "score": 0.1168
-                    },
-                    {
-                        "keyword": "privacy",
-                        "score": 0.1164
-                    },
-                    {
-                        "keyword": "climate",
-                        "score": 0.1076
-                    },
-                    {
-                        "keyword": "management",
-                        "score": 0.1065
+                        "score": 0.114
                     },
                     {
                         "keyword": "environmental social",
-                        "score": 0.1026
+                        "score": 0.1077
                     },
                     {
-                        "keyword": "compliance",
-                        "score": 0.1007
+                        "keyword": "climate",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "privacy",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "management",
+                        "score": 0.1021
                     },
                     {
                         "keyword": "accountability",
-                        "score": 0.0976
-                    },
-                    {
-                        "keyword": "action",
-                        "score": 0.0957
+                        "score": 0.0981
                     },
                     {
                         "keyword": "value",
-                        "score": 0.0954
+                        "score": 0.0979
                     },
                     {
-                        "keyword": "assessment",
-                        "score": 0.0948
+                        "keyword": "chain",
+                        "score": 0.0966
+                    },
+                    {
+                        "keyword": "compliance",
+                        "score": 0.0933
+                    },
+                    {
+                        "keyword": "water",
+                        "score": 0.0912
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.756611"
+                "processed_at": "2026-12-28T13:21:52.344726"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "esg",
-                        "score": 0.3505
+                        "score": 0.3664
                     },
                     {
                         "keyword": "governance",
-                        "score": 0.3318
+                        "score": 0.3335
                     },
                     {
                         "keyword": "environmental",
-                        "score": 0.3135
+                        "score": 0.2967
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.2347
+                        "score": 0.2394
                     },
                     {
                         "keyword": "transparency",
-                        "score": 0.1171
+                        "score": 0.1148
                     },
                     {
                         "keyword": "materiality",
-                        "score": 0.1168
-                    },
-                    {
-                        "keyword": "privacy",
-                        "score": 0.1164
-                    },
-                    {
-                        "keyword": "climate",
-                        "score": 0.1076
-                    },
-                    {
-                        "keyword": "management",
-                        "score": 0.1065
+                        "score": 0.114
                     },
                     {
                         "keyword": "environmental social",
-                        "score": 0.1026
+                        "score": 0.1077
                     },
                     {
-                        "keyword": "compliance",
-                        "score": 0.1007
+                        "keyword": "climate",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "privacy",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "management",
+                        "score": 0.1021
                     },
                     {
                         "keyword": "accountability",
-                        "score": 0.0976
-                    },
-                    {
-                        "keyword": "action",
-                        "score": 0.0957
+                        "score": 0.0981
                     },
                     {
                         "keyword": "value",
-                        "score": 0.0954
+                        "score": 0.0979
                     },
                     {
-                        "keyword": "assessment",
-                        "score": 0.0948
+                        "keyword": "chain",
+                        "score": 0.0966
+                    },
+                    {
+                        "keyword": "compliance",
+                        "score": 0.0933
+                    },
+                    {
+                        "keyword": "water",
+                        "score": 0.0912
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.756611"
+                "processed_at": "2026-12-28T13:21:52.344726"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "esg",
-                        "score": 0.3505
+                        "score": 0.3664
                     },
                     {
                         "keyword": "governance",
-                        "score": 0.3318
+                        "score": 0.3335
                     },
                     {
                         "keyword": "environmental",
-                        "score": 0.3135
+                        "score": 0.2967
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.2347
+                        "score": 0.2394
                     },
                     {
                         "keyword": "transparency",
-                        "score": 0.1171
+                        "score": 0.1148
                     },
                     {
                         "keyword": "materiality",
-                        "score": 0.1168
-                    },
-                    {
-                        "keyword": "privacy",
-                        "score": 0.1164
-                    },
-                    {
-                        "keyword": "climate",
-                        "score": 0.1076
-                    },
-                    {
-                        "keyword": "management",
-                        "score": 0.1065
+                        "score": 0.114
                     },
                     {
                         "keyword": "environmental social",
-                        "score": 0.1026
+                        "score": 0.1077
                     },
                     {
-                        "keyword": "compliance",
-                        "score": 0.1007
+                        "keyword": "climate",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "privacy",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "management",
+                        "score": 0.1021
                     },
                     {
                         "keyword": "accountability",
-                        "score": 0.0976
-                    },
-                    {
-                        "keyword": "action",
-                        "score": 0.0957
+                        "score": 0.0981
                     },
                     {
                         "keyword": "value",
-                        "score": 0.0954
+                        "score": 0.0979
                     },
                     {
-                        "keyword": "assessment",
-                        "score": 0.0948
+                        "keyword": "chain",
+                        "score": 0.0966
+                    },
+                    {
+                        "keyword": "compliance",
+                        "score": 0.0933
+                    },
+                    {
+                        "keyword": "water",
+                        "score": 0.0912
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.756611"
+                "processed_at": "2026-12-28T13:21:52.344726"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "esg",
-                        "score": 0.3505
+                        "score": 0.3664
                     },
                     {
                         "keyword": "governance",
-                        "score": 0.3318
+                        "score": 0.3335
                     },
                     {
                         "keyword": "environmental",
-                        "score": 0.3135
+                        "score": 0.2967
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.2347
+                        "score": 0.2394
                     },
                     {
                         "keyword": "transparency",
-                        "score": 0.1171
+                        "score": 0.1148
                     },
                     {
                         "keyword": "materiality",
-                        "score": 0.1168
-                    },
-                    {
-                        "keyword": "privacy",
-                        "score": 0.1164
-                    },
-                    {
-                        "keyword": "climate",
-                        "score": 0.1076
-                    },
-                    {
-                        "keyword": "management",
-                        "score": 0.1065
+                        "score": 0.114
                     },
                     {
                         "keyword": "environmental social",
-                        "score": 0.1026
+                        "score": 0.1077
                     },
                     {
-                        "keyword": "compliance",
-                        "score": 0.1007
+                        "keyword": "climate",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "privacy",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "management",
+                        "score": 0.1021
                     },
                     {
                         "keyword": "accountability",
-                        "score": 0.0976
-                    },
-                    {
-                        "keyword": "action",
-                        "score": 0.0957
+                        "score": 0.0981
                     },
                     {
                         "keyword": "value",
-                        "score": 0.0954
+                        "score": 0.0979
                     },
                     {
-                        "keyword": "assessment",
-                        "score": 0.0948
+                        "keyword": "chain",
+                        "score": 0.0966
+                    },
+                    {
+                        "keyword": "compliance",
+                        "score": 0.0933
+                    },
+                    {
+                        "keyword": "water",
+                        "score": 0.0912
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.756611"
+                "processed_at": "2026-12-28T13:21:52.344726"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "esg",
-                        "score": 0.3505
+                        "score": 0.3664
                     },
                     {
                         "keyword": "governance",
-                        "score": 0.3318
+                        "score": 0.3335
                     },
                     {
                         "keyword": "environmental",
-                        "score": 0.3135
+                        "score": 0.2967
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.2347
+                        "score": 0.2394
                     },
                     {
                         "keyword": "transparency",
-                        "score": 0.1171
+                        "score": 0.1148
                     },
                     {
                         "keyword": "materiality",
-                        "score": 0.1168
-                    },
-                    {
-                        "keyword": "privacy",
-                        "score": 0.1164
-                    },
-                    {
-                        "keyword": "climate",
-                        "score": 0.1076
-                    },
-                    {
-                        "keyword": "management",
-                        "score": 0.1065
+                        "score": 0.114
                     },
                     {
                         "keyword": "environmental social",
-                        "score": 0.1026
+                        "score": 0.1077
                     },
                     {
-                        "keyword": "compliance",
-                        "score": 0.1007
+                        "keyword": "climate",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "privacy",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "management",
+                        "score": 0.1021
                     },
                     {
                         "keyword": "accountability",
-                        "score": 0.0976
-                    },
-                    {
-                        "keyword": "action",
-                        "score": 0.0957
+                        "score": 0.0981
                     },
                     {
                         "keyword": "value",
-                        "score": 0.0954
+                        "score": 0.0979
                     },
                     {
-                        "keyword": "assessment",
-                        "score": 0.0948
+                        "keyword": "chain",
+                        "score": 0.0966
+                    },
+                    {
+                        "keyword": "compliance",
+                        "score": 0.0933
+                    },
+                    {
+                        "keyword": "water",
+                        "score": 0.0912
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.756611"
+                "processed_at": "2026-12-28T13:21:52.344726"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "esg",
-                        "score": 0.3505
+                        "score": 0.3664
                     },
                     {
                         "keyword": "governance",
-                        "score": 0.3318
+                        "score": 0.3335
                     },
                     {
                         "keyword": "environmental",
-                        "score": 0.3135
+                        "score": 0.2967
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.2347
+                        "score": 0.2394
                     },
                     {
                         "keyword": "transparency",
-                        "score": 0.1171
+                        "score": 0.1148
                     },
                     {
                         "keyword": "materiality",
-                        "score": 0.1168
-                    },
-                    {
-                        "keyword": "privacy",
-                        "score": 0.1164
-                    },
-                    {
-                        "keyword": "climate",
-                        "score": 0.1076
-                    },
-                    {
-                        "keyword": "management",
-                        "score": 0.1065
+                        "score": 0.114
                     },
                     {
                         "keyword": "environmental social",
-                        "score": 0.1026
+                        "score": 0.1077
                     },
                     {
-                        "keyword": "compliance",
-                        "score": 0.1007
+                        "keyword": "climate",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "privacy",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "management",
+                        "score": 0.1021
                     },
                     {
                         "keyword": "accountability",
-                        "score": 0.0976
-                    },
-                    {
-                        "keyword": "action",
-                        "score": 0.0957
+                        "score": 0.0981
                     },
                     {
                         "keyword": "value",
-                        "score": 0.0954
+                        "score": 0.0979
                     },
                     {
-                        "keyword": "assessment",
-                        "score": 0.0948
+                        "keyword": "chain",
+                        "score": 0.0966
+                    },
+                    {
+                        "keyword": "compliance",
+                        "score": 0.0933
+                    },
+                    {
+                        "keyword": "water",
+                        "score": 0.0912
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.756611"
+                "processed_at": "2026-12-28T13:21:52.344726"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "esg",
-                        "score": 0.3505
+                        "score": 0.3664
                     },
                     {
                         "keyword": "governance",
-                        "score": 0.3318
+                        "score": 0.3335
                     },
                     {
                         "keyword": "environmental",
-                        "score": 0.3135
+                        "score": 0.2967
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.2347
+                        "score": 0.2394
                     },
                     {
                         "keyword": "transparency",
-                        "score": 0.1171
+                        "score": 0.1148
                     },
                     {
                         "keyword": "materiality",
-                        "score": 0.1168
-                    },
-                    {
-                        "keyword": "privacy",
-                        "score": 0.1164
-                    },
-                    {
-                        "keyword": "climate",
-                        "score": 0.1076
-                    },
-                    {
-                        "keyword": "management",
-                        "score": 0.1065
+                        "score": 0.114
                     },
                     {
                         "keyword": "environmental social",
-                        "score": 0.1026
+                        "score": 0.1077
                     },
                     {
-                        "keyword": "compliance",
-                        "score": 0.1007
+                        "keyword": "climate",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "privacy",
+                        "score": 0.1066
+                    },
+                    {
+                        "keyword": "management",
+                        "score": 0.1021
                     },
                     {
                         "keyword": "accountability",
-                        "score": 0.0976
-                    },
-                    {
-                        "keyword": "action",
-                        "score": 0.0957
+                        "score": 0.0981
                     },
                     {
                         "keyword": "value",
-                        "score": 0.0954
+                        "score": 0.0979
                     },
                     {
-                        "keyword": "assessment",
-                        "score": 0.0948
+                        "keyword": "chain",
+                        "score": 0.0966
+                    },
+                    {
+                        "keyword": "compliance",
+                        "score": 0.0933
+                    },
+                    {
+                        "keyword": "water",
+                        "score": 0.0912
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.756611"
+                "processed_at": "2026-12-28T13:21:52.344726"
             }
         }
     ]

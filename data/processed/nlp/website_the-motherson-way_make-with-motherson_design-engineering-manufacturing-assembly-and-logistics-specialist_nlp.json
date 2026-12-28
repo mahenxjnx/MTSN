@@ -4,7 +4,7 @@
         "source_type": "website",
         "source_url": "https://www.motherson.com/the-motherson-way/make-with-motherson/design-engineering-manufacturing-assembly-and-logistics-specialist",
         "title": "Design, engineering, manufacturing, assembly and logistics specialist - Motherson Group",
-        "processed_at": "2026-12-25T11:02:41.972788"
+        "processed_at": "2026-12-28T13:21:58.186692"
     },
     "processed_text": "Design, engineering, manufacturing, assembly and logistics specialist Motherson stands as a global leader in delivering integrated solutions across the entire value chain, from design and engineering to manufacturing, assembly and logistics. Trusted by the world’s leading brands, Motherson combines innovation, precision, and scalability to create solutions that meet the evolving needs of customers across industries worldwide. Design and Engineering. With engineering and technical centres spread worldwide, our digital engineering expertise spans CAD/CAE analysis, digital twin simulations, rapid prototyping, and rigorous validation. This strong innovation ecosystem, enables us to design smarter, faster, and better solutions, co developing them with our customers to keep them ahead of the curve. Manufacturing at Scale. Our 475 state-of-the-art facilities across 47 countries bring scale and precision together. Equipped with high-precision tooling, advanced automation, modular systems assembly, and cutting-edge material handling, these facilities are designed to deliver complex, high-volume programs with speed, efficiency, and reliability. Integrated Solutions. End-to-End Value. From component design and rapid prototyping to advanced manufacturing, assembly, and integration, Motherson offers expertise across the entire lifecycle. We manage the project journey end-to-end, ensuring seamless logistics, supply chain integration, sales and marketing support, and sustainable solutions, all tailored to meet the evolving needs of global customers. Guided by QCDDMSES. Our operations are anchored by the principles of QCDDMSES- Quality, Cost, Design, Delivery, Management, Safety, Environment, and Sustainability—ensuring that every product and process reflects operational excellence, governance integrity, and a commitment to long-term value creation. Adapting. Scaling. Innovating. At Motherson, our greatest strength lies in our highly skilled and trained workforce. With extensive expertise and a commitment to excellence, our teams drive innovation, ensure operational efficiency, and deliver exceptional value to our customers worldwide. Through strategic investments in automation, innovation, and sustainability, and by sharing best practices across our global footprint, Motherson continues to evolve rapidly, co-developing solutions that create value across industries- including new and emerging sectors beyond automative. Our customers choose Motherson because they know we are more than a supplier; we are a trusted partner committed to building the future together. As specialists in design, engineering, manufacturing, assembly and logistics, we help customers reimagine what’s possible today and for the future.",
     "sentences": [
@@ -812,63 +812,63 @@
     "keywords": [
         {
             "keyword": "design",
-            "score": 0.2594
+            "score": 0.2613
         },
         {
             "keyword": "engineering",
-            "score": 0.2079
+            "score": 0.2179
         },
         {
             "keyword": "design engineering",
-            "score": 0.2
+            "score": 0.2052
         },
         {
             "keyword": "manufacturing assembly",
-            "score": 0.1949
+            "score": 0.2003
         },
         {
             "keyword": "logistic",
-            "score": 0.1776
+            "score": 0.1833
         },
         {
             "keyword": "assembly",
-            "score": 0.1648
-        },
-        {
-            "keyword": "innovation",
-            "score": 0.1634
+            "score": 0.1733
         },
         {
             "keyword": "assembly logistic",
-            "score": 0.1583
+            "score": 0.1621
         },
         {
-            "keyword": "end",
-            "score": 0.1514
-        },
-        {
-            "keyword": "value",
-            "score": 0.1475
+            "keyword": "innovation",
+            "score": 0.1578
         },
         {
             "keyword": "engineering manufacturing",
-            "score": 0.1462
+            "score": 0.1502
         },
         {
-            "keyword": "customer",
-            "score": 0.14
+            "keyword": "end",
+            "score": 0.15
+        },
+        {
+            "keyword": "value",
+            "score": 0.146
         },
         {
             "keyword": "evolve",
-            "score": 0.1362
+            "score": 0.1375
+        },
+        {
+            "keyword": "customer",
+            "score": 0.1371
         },
         {
             "keyword": "solution",
-            "score": 0.1328
+            "score": 0.133
         },
         {
-            "keyword": "worldwide",
-            "score": 0.1276
+            "keyword": "precision",
+            "score": 0.1271
         }
     ]
 }

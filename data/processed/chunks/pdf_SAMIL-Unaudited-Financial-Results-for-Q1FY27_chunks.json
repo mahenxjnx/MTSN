@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:32.281378"
+        "chunked_at": "2026-12-28T13:22:57.506476"
     },
     "chunks": [
         {
@@ -24,67 +24,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -100,67 +100,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -176,67 +176,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -252,67 +252,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -328,67 +328,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -404,67 +404,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -480,67 +480,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -556,67 +556,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -632,67 +632,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -708,67 +708,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -784,67 +784,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -860,67 +860,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -936,67 +936,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1012,67 +1012,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1088,67 +1088,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1164,67 +1164,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1240,67 +1240,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1316,67 +1316,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1392,67 +1392,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1468,67 +1468,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1544,67 +1544,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1620,67 +1620,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1696,67 +1696,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1772,67 +1772,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1848,67 +1848,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -1924,67 +1924,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2000,67 +2000,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2076,67 +2076,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2152,67 +2152,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2228,67 +2228,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2304,67 +2304,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2380,67 +2380,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2456,67 +2456,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2532,67 +2532,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2608,67 +2608,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2684,67 +2684,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2760,67 +2760,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2836,67 +2836,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2912,67 +2912,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -2988,67 +2988,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -3064,67 +3064,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -3140,67 +3140,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -3216,67 +3216,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -3292,67 +3292,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -3368,67 +3368,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -3444,67 +3444,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -3520,67 +3520,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -3596,67 +3596,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -3672,67 +3672,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         },
         {
@@ -3748,67 +3748,67 @@
                 "title": "SAMIL-Unaudited-Financial-Results-for-Q1FY27",
                 "keywords": [
                     {
-                        "keyword": "limited",
-                        "score": 0.2126
+                        "keyword": "motherson",
+                        "score": 0.201
                     },
                     {
-                        "keyword": "motherson",
-                        "score": 0.2037
+                        "keyword": "limited",
+                        "score": 0.1986
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1687
+                        "score": 0.177
                     },
                     {
                         "keyword": "de",
-                        "score": 0.1592
+                        "score": 0.165
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1513
-                    },
-                    {
-                        "keyword": "total",
-                        "score": 0.1458
+                        "score": 0.1516
                     },
                     {
                         "keyword": "liability",
-                        "score": 0.1441
+                        "score": 0.1496
                     },
                     {
-                        "keyword": "profit",
-                        "score": 0.1327
+                        "keyword": "total",
+                        "score": 0.148
                     },
                     {
                         "keyword": "unaudited",
-                        "score": 0.1273
+                        "score": 0.132
                     },
                     {
                         "keyword": "smr",
-                        "score": 0.1269
+                        "score": 0.1318
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1231
+                        "score": 0.1282
+                    },
+                    {
+                        "keyword": "profit",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.1096
-                    },
-                    {
-                        "keyword": "review",
-                        "score": 0.1077
-                    },
-                    {
-                        "keyword": "current",
-                        "score": 0.1061
+                        "score": 0.11
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1061
+                        "score": 0.11
+                    },
+                    {
+                        "keyword": "income",
+                        "score": 0.1097
+                    },
+                    {
+                        "keyword": "current",
+                        "score": 0.1068
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:20.971386"
+                "processed_at": "2026-12-28T13:22:41.966548"
             }
         }
     ]

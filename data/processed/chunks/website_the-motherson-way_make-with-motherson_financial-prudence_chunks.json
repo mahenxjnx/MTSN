@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:35.495103"
+        "chunked_at": "2026-12-28T13:23:00.170112"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "financial",
-                        "score": 0.4398
+                        "score": 0.4408
                     },
                     {
                         "keyword": "leverage",
-                        "score": 0.2646
+                        "score": 0.2676
                     },
                     {
-                        "keyword": "ensure",
-                        "score": 0.1816
-                    },
-                    {
-                        "keyword": "prudence",
-                        "score": 0.1687
-                    },
-                    {
-                        "keyword": "financial policy",
-                        "score": 0.1687
+                        "keyword": "policy ensure",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "financial prudence",
-                        "score": 0.1687
-                    },
-                    {
-                        "keyword": "approach",
-                        "score": 0.1657
+                        "score": 0.1736
                     },
                     {
                         "keyword": "balance sheet",
-                        "score": 0.1613
+                        "score": 0.1662
                     },
                     {
                         "keyword": "profile",
-                        "score": 0.1613
+                        "score": 0.1662
                     },
                     {
-                        "keyword": "maintain",
-                        "score": 0.1587
+                        "keyword": "prudence",
+                        "score": 0.1662
+                    },
+                    {
+                        "keyword": "ensure",
+                        "score": 0.165
                     },
                     {
                         "keyword": "acquisition",
-                        "score": 0.1524
+                        "score": 0.1548
                     },
                     {
                         "keyword": "metric",
-                        "score": 0.1491
+                        "score": 0.1541
+                    },
+                    {
+                        "keyword": "approach",
+                        "score": 0.1495
                     },
                     {
                         "keyword": "resilience",
-                        "score": 0.144
+                        "score": 0.1491
                     },
                     {
                         "keyword": "despite",
-                        "score": 0.144
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "maintain",
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sheet",
-                        "score": 0.1352
+                        "score": 0.1403
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:42.046791"
+                "processed_at": "2026-12-28T13:21:58.242987"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "financial",
-                        "score": 0.4398
+                        "score": 0.4408
                     },
                     {
                         "keyword": "leverage",
-                        "score": 0.2646
+                        "score": 0.2676
                     },
                     {
-                        "keyword": "ensure",
-                        "score": 0.1816
-                    },
-                    {
-                        "keyword": "prudence",
-                        "score": 0.1687
-                    },
-                    {
-                        "keyword": "financial policy",
-                        "score": 0.1687
+                        "keyword": "policy ensure",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "financial prudence",
-                        "score": 0.1687
-                    },
-                    {
-                        "keyword": "approach",
-                        "score": 0.1657
+                        "score": 0.1736
                     },
                     {
                         "keyword": "balance sheet",
-                        "score": 0.1613
+                        "score": 0.1662
                     },
                     {
                         "keyword": "profile",
-                        "score": 0.1613
+                        "score": 0.1662
                     },
                     {
-                        "keyword": "maintain",
-                        "score": 0.1587
+                        "keyword": "prudence",
+                        "score": 0.1662
+                    },
+                    {
+                        "keyword": "ensure",
+                        "score": 0.165
                     },
                     {
                         "keyword": "acquisition",
-                        "score": 0.1524
+                        "score": 0.1548
                     },
                     {
                         "keyword": "metric",
-                        "score": 0.1491
+                        "score": 0.1541
+                    },
+                    {
+                        "keyword": "approach",
+                        "score": 0.1495
                     },
                     {
                         "keyword": "resilience",
-                        "score": 0.144
+                        "score": 0.1491
                     },
                     {
                         "keyword": "despite",
-                        "score": 0.144
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "maintain",
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sheet",
-                        "score": 0.1352
+                        "score": 0.1403
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:42.046791"
+                "processed_at": "2026-12-28T13:21:58.242987"
             }
         }
     ]

@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:31.927078"
+        "chunked_at": "2026-12-28T13:22:56.962883"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "end june",
-                        "score": 0.2212
+                        "score": 0.2273
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.2183
+                        "score": 0.2203
                     },
                     {
                         "keyword": "quarter month",
-                        "score": 0.1844
+                        "score": 0.1895
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1818
+                        "score": 0.1815
                     },
                     {
                         "keyword": "month end",
-                        "score": 0.1651
+                        "score": 0.1703
                     },
                     {
                         "keyword": "company",
-                        "score": 0.1486
-                    },
-                    {
-                        "keyword": "june",
-                        "score": 0.1461
-                    },
-                    {
-                        "keyword": "international limited",
-                        "score": 0.1365
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.1354
+                        "score": 0.1429
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.1285
+                        "score": 0.1339
                     },
                     {
-                        "keyword": "motherson international",
-                        "score": 0.1244
+                        "keyword": "june",
+                        "score": 0.1336
+                    },
+                    {
+                        "keyword": "limited",
+                        "score": 0.1268
+                    },
+                    {
+                        "keyword": "international limited",
+                        "score": 0.1221
                     },
                     {
                         "keyword": "month",
-                        "score": 0.1217
+                        "score": 0.1213
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.1194
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1186
+                        "score": 0.1173
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1148
+                        "score": 0.1153
                     },
                     {
-                        "keyword": "regulation",
-                        "score": 0.1148
+                        "keyword": "phone phone",
+                        "score": 0.1137
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.407087"
+                "processed_at": "2026-12-28T13:22:36.661945"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "end june",
-                        "score": 0.2212
+                        "score": 0.2273
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.2183
+                        "score": 0.2203
                     },
                     {
                         "keyword": "quarter month",
-                        "score": 0.1844
+                        "score": 0.1895
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1818
+                        "score": 0.1815
                     },
                     {
                         "keyword": "month end",
-                        "score": 0.1651
+                        "score": 0.1703
                     },
                     {
                         "keyword": "company",
-                        "score": 0.1486
-                    },
-                    {
-                        "keyword": "june",
-                        "score": 0.1461
-                    },
-                    {
-                        "keyword": "international limited",
-                        "score": 0.1365
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.1354
+                        "score": 0.1429
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.1285
+                        "score": 0.1339
                     },
                     {
-                        "keyword": "motherson international",
-                        "score": 0.1244
+                        "keyword": "june",
+                        "score": 0.1336
+                    },
+                    {
+                        "keyword": "limited",
+                        "score": 0.1268
+                    },
+                    {
+                        "keyword": "international limited",
+                        "score": 0.1221
                     },
                     {
                         "keyword": "month",
-                        "score": 0.1217
+                        "score": 0.1213
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.1194
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1186
+                        "score": 0.1173
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1148
+                        "score": 0.1153
                     },
                     {
-                        "keyword": "regulation",
-                        "score": 0.1148
+                        "keyword": "phone phone",
+                        "score": 0.1137
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.407087"
+                "processed_at": "2026-12-28T13:22:36.661945"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "end june",
-                        "score": 0.2212
+                        "score": 0.2273
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.2183
+                        "score": 0.2203
                     },
                     {
                         "keyword": "quarter month",
-                        "score": 0.1844
+                        "score": 0.1895
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1818
+                        "score": 0.1815
                     },
                     {
                         "keyword": "month end",
-                        "score": 0.1651
+                        "score": 0.1703
                     },
                     {
                         "keyword": "company",
-                        "score": 0.1486
-                    },
-                    {
-                        "keyword": "june",
-                        "score": 0.1461
-                    },
-                    {
-                        "keyword": "international limited",
-                        "score": 0.1365
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.1354
+                        "score": 0.1429
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.1285
+                        "score": 0.1339
                     },
                     {
-                        "keyword": "motherson international",
-                        "score": 0.1244
+                        "keyword": "june",
+                        "score": 0.1336
+                    },
+                    {
+                        "keyword": "limited",
+                        "score": 0.1268
+                    },
+                    {
+                        "keyword": "international limited",
+                        "score": 0.1221
                     },
                     {
                         "keyword": "month",
-                        "score": 0.1217
+                        "score": 0.1213
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.1194
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1186
+                        "score": 0.1173
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1148
+                        "score": 0.1153
                     },
                     {
-                        "keyword": "regulation",
-                        "score": 0.1148
+                        "keyword": "phone phone",
+                        "score": 0.1137
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.407087"
+                "processed_at": "2026-12-28T13:22:36.661945"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "end june",
-                        "score": 0.2212
+                        "score": 0.2273
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.2183
+                        "score": 0.2203
                     },
                     {
                         "keyword": "quarter month",
-                        "score": 0.1844
+                        "score": 0.1895
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1818
+                        "score": 0.1815
                     },
                     {
                         "keyword": "month end",
-                        "score": 0.1651
+                        "score": 0.1703
                     },
                     {
                         "keyword": "company",
-                        "score": 0.1486
-                    },
-                    {
-                        "keyword": "june",
-                        "score": 0.1461
-                    },
-                    {
-                        "keyword": "international limited",
-                        "score": 0.1365
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.1354
+                        "score": 0.1429
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.1285
+                        "score": 0.1339
                     },
                     {
-                        "keyword": "motherson international",
-                        "score": 0.1244
+                        "keyword": "june",
+                        "score": 0.1336
+                    },
+                    {
+                        "keyword": "limited",
+                        "score": 0.1268
+                    },
+                    {
+                        "keyword": "international limited",
+                        "score": 0.1221
                     },
                     {
                         "keyword": "month",
-                        "score": 0.1217
+                        "score": 0.1213
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.1194
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1186
+                        "score": 0.1173
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1148
+                        "score": 0.1153
                     },
                     {
-                        "keyword": "regulation",
-                        "score": 0.1148
+                        "keyword": "phone phone",
+                        "score": 0.1137
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.407087"
+                "processed_at": "2026-12-28T13:22:36.661945"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "end june",
-                        "score": 0.2212
+                        "score": 0.2273
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.2183
+                        "score": 0.2203
                     },
                     {
                         "keyword": "quarter month",
-                        "score": 0.1844
+                        "score": 0.1895
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1818
+                        "score": 0.1815
                     },
                     {
                         "keyword": "month end",
-                        "score": 0.1651
+                        "score": 0.1703
                     },
                     {
                         "keyword": "company",
-                        "score": 0.1486
-                    },
-                    {
-                        "keyword": "june",
-                        "score": 0.1461
-                    },
-                    {
-                        "keyword": "international limited",
-                        "score": 0.1365
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.1354
+                        "score": 0.1429
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.1285
+                        "score": 0.1339
                     },
                     {
-                        "keyword": "motherson international",
-                        "score": 0.1244
+                        "keyword": "june",
+                        "score": 0.1336
+                    },
+                    {
+                        "keyword": "limited",
+                        "score": 0.1268
+                    },
+                    {
+                        "keyword": "international limited",
+                        "score": 0.1221
                     },
                     {
                         "keyword": "month",
-                        "score": 0.1217
+                        "score": 0.1213
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.1194
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1186
+                        "score": 0.1173
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1148
+                        "score": 0.1153
                     },
                     {
-                        "keyword": "regulation",
-                        "score": 0.1148
+                        "keyword": "phone phone",
+                        "score": 0.1137
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.407087"
+                "processed_at": "2026-12-28T13:22:36.661945"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "end june",
-                        "score": 0.2212
+                        "score": 0.2273
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.2183
+                        "score": 0.2203
                     },
                     {
                         "keyword": "quarter month",
-                        "score": 0.1844
+                        "score": 0.1895
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1818
+                        "score": 0.1815
                     },
                     {
                         "keyword": "month end",
-                        "score": 0.1651
+                        "score": 0.1703
                     },
                     {
                         "keyword": "company",
-                        "score": 0.1486
-                    },
-                    {
-                        "keyword": "june",
-                        "score": 0.1461
-                    },
-                    {
-                        "keyword": "international limited",
-                        "score": 0.1365
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.1354
+                        "score": 0.1429
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.1285
+                        "score": 0.1339
                     },
                     {
-                        "keyword": "motherson international",
-                        "score": 0.1244
+                        "keyword": "june",
+                        "score": 0.1336
+                    },
+                    {
+                        "keyword": "limited",
+                        "score": 0.1268
+                    },
+                    {
+                        "keyword": "international limited",
+                        "score": 0.1221
                     },
                     {
                         "keyword": "month",
-                        "score": 0.1217
+                        "score": 0.1213
+                    },
+                    {
+                        "keyword": "samil",
+                        "score": 0.1194
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1186
+                        "score": 0.1173
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1148
+                        "score": 0.1153
                     },
                     {
-                        "keyword": "regulation",
-                        "score": 0.1148
+                        "keyword": "phone phone",
+                        "score": 0.1137
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.407087"
+                "processed_at": "2026-12-28T13:22:36.661945"
             }
         }
     ]

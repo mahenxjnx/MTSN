@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.299055"
+        "chunked_at": "2026-12-28T13:22:58.478598"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "disc",
-                        "score": 0.3564
+                        "score": 0.3724
                     },
                     {
                         "keyword": "brake disc",
-                        "score": 0.3564
+                        "score": 0.3724
                     },
                     {
                         "keyword": "brake",
-                        "score": 0.3069
+                        "score": 0.3235
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.2324
-                    },
-                    {
-                        "keyword": "motor component",
-                        "score": 0.2228
+                        "score": 0.2509
                     },
                     {
                         "keyword": "exhaust",
-                        "score": 0.2131
+                        "score": 0.2244
                     },
                     {
                         "keyword": "exhaust system",
-                        "score": 0.2074
+                        "score": 0.2172
                     },
                     {
                         "keyword": "motor",
-                        "score": 0.197
+                        "score": 0.2081
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1724
+                        "score": 0.1753
                     },
                     {
                         "keyword": "performance",
-                        "score": 0.1667
-                    },
-                    {
-                        "keyword": "drive system",
-                        "score": 0.1659
+                        "score": 0.1705
                     },
                     {
                         "keyword": "efficiency",
-                        "score": 0.1492
+                        "score": 0.1563
                     },
                     {
                         "keyword": "drive",
-                        "score": 0.1329
+                        "score": 0.14
                     },
                     {
                         "keyword": "component",
-                        "score": 0.1139
+                        "score": 0.1219
                     },
                     {
                         "keyword": "expertise",
-                        "score": 0.1076
+                        "score": 0.1161
+                    },
+                    {
+                        "keyword": "advanced",
+                        "score": 0.114
+                    },
+                    {
+                        "keyword": "ev",
+                        "score": 0.1078
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.383735"
+                "processed_at": "2026-12-28T13:21:50.712952"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "disc",
-                        "score": 0.3564
+                        "score": 0.3724
                     },
                     {
                         "keyword": "brake disc",
-                        "score": 0.3564
+                        "score": 0.3724
                     },
                     {
                         "keyword": "brake",
-                        "score": 0.3069
+                        "score": 0.3235
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.2324
-                    },
-                    {
-                        "keyword": "motor component",
-                        "score": 0.2228
+                        "score": 0.2509
                     },
                     {
                         "keyword": "exhaust",
-                        "score": 0.2131
+                        "score": 0.2244
                     },
                     {
                         "keyword": "exhaust system",
-                        "score": 0.2074
+                        "score": 0.2172
                     },
                     {
                         "keyword": "motor",
-                        "score": 0.197
+                        "score": 0.2081
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1724
+                        "score": 0.1753
                     },
                     {
                         "keyword": "performance",
-                        "score": 0.1667
-                    },
-                    {
-                        "keyword": "drive system",
-                        "score": 0.1659
+                        "score": 0.1705
                     },
                     {
                         "keyword": "efficiency",
-                        "score": 0.1492
+                        "score": 0.1563
                     },
                     {
                         "keyword": "drive",
-                        "score": 0.1329
+                        "score": 0.14
                     },
                     {
                         "keyword": "component",
-                        "score": 0.1139
+                        "score": 0.1219
                     },
                     {
                         "keyword": "expertise",
-                        "score": 0.1076
+                        "score": 0.1161
+                    },
+                    {
+                        "keyword": "advanced",
+                        "score": 0.114
+                    },
+                    {
+                        "keyword": "ev",
+                        "score": 0.1078
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.383735"
+                "processed_at": "2026-12-28T13:21:50.712952"
             }
         }
     ]

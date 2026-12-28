@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:34.374740"
+        "chunked_at": "2026-12-28T13:22:59.043702"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "islands",
-                        "score": 0.6233
+                        "score": 0.6277
                     },
                     {
                         "keyword": "republic",
-                        "score": 0.3393
+                        "score": 0.3372
                     },
                     {
                         "keyword": "saint",
-                        "score": 0.2469
+                        "score": 0.2498
                     },
                     {
                         "keyword": "parts",
-                        "score": 0.1675
+                        "score": 0.1709
                     },
                     {
                         "keyword": "systems",
-                        "score": 0.1385
+                        "score": 0.1378
                     },
                     {
                         "keyword": "air",
-                        "score": 0.1329
+                        "score": 0.1284
                     },
                     {
                         "keyword": "highway vehicle",
-                        "score": 0.1264
+                        "score": 0.1284
                     },
                     {
                         "keyword": "highway",
-                        "score": 0.1159
+                        "score": 0.1181
                     },
                     {
                         "keyword": "coating",
-                        "score": 0.1078
+                        "score": 0.1102
                     },
                     {
                         "keyword": "hvac",
-                        "score": 0.1078
-                    },
-                    {
-                        "keyword": "united",
-                        "score": 0.1057
+                        "score": 0.1068
                     },
                     {
                         "keyword": "moulding",
-                        "score": 0.1012
+                        "score": 0.1038
                     },
                     {
                         "keyword": "tools",
-                        "score": 0.0983
+                        "score": 0.1009
                     },
                     {
-                        "keyword": "services",
-                        "score": 0.0865
+                        "keyword": "united",
+                        "score": 0.0971
                     },
                     {
                         "keyword": "metal",
-                        "score": 0.0865
+                        "score": 0.0894
+                    },
+                    {
+                        "keyword": "services",
+                        "score": 0.0894
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.215415"
+                "processed_at": "2026-12-28T13:21:54.642511"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "islands",
-                        "score": 0.6233
+                        "score": 0.6277
                     },
                     {
                         "keyword": "republic",
-                        "score": 0.3393
+                        "score": 0.3372
                     },
                     {
                         "keyword": "saint",
-                        "score": 0.2469
+                        "score": 0.2498
                     },
                     {
                         "keyword": "parts",
-                        "score": 0.1675
+                        "score": 0.1709
                     },
                     {
                         "keyword": "systems",
-                        "score": 0.1385
+                        "score": 0.1378
                     },
                     {
                         "keyword": "air",
-                        "score": 0.1329
+                        "score": 0.1284
                     },
                     {
                         "keyword": "highway vehicle",
-                        "score": 0.1264
+                        "score": 0.1284
                     },
                     {
                         "keyword": "highway",
-                        "score": 0.1159
+                        "score": 0.1181
                     },
                     {
                         "keyword": "coating",
-                        "score": 0.1078
+                        "score": 0.1102
                     },
                     {
                         "keyword": "hvac",
-                        "score": 0.1078
-                    },
-                    {
-                        "keyword": "united",
-                        "score": 0.1057
+                        "score": 0.1068
                     },
                     {
                         "keyword": "moulding",
-                        "score": 0.1012
+                        "score": 0.1038
                     },
                     {
                         "keyword": "tools",
-                        "score": 0.0983
+                        "score": 0.1009
                     },
                     {
-                        "keyword": "services",
-                        "score": 0.0865
+                        "keyword": "united",
+                        "score": 0.0971
                     },
                     {
                         "keyword": "metal",
-                        "score": 0.0865
+                        "score": 0.0894
+                    },
+                    {
+                        "keyword": "services",
+                        "score": 0.0894
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.215415"
+                "processed_at": "2026-12-28T13:21:54.642511"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "islands",
-                        "score": 0.6233
+                        "score": 0.6277
                     },
                     {
                         "keyword": "republic",
-                        "score": 0.3393
+                        "score": 0.3372
                     },
                     {
                         "keyword": "saint",
-                        "score": 0.2469
+                        "score": 0.2498
                     },
                     {
                         "keyword": "parts",
-                        "score": 0.1675
+                        "score": 0.1709
                     },
                     {
                         "keyword": "systems",
-                        "score": 0.1385
+                        "score": 0.1378
                     },
                     {
                         "keyword": "air",
-                        "score": 0.1329
+                        "score": 0.1284
                     },
                     {
                         "keyword": "highway vehicle",
-                        "score": 0.1264
+                        "score": 0.1284
                     },
                     {
                         "keyword": "highway",
-                        "score": 0.1159
+                        "score": 0.1181
                     },
                     {
                         "keyword": "coating",
-                        "score": 0.1078
+                        "score": 0.1102
                     },
                     {
                         "keyword": "hvac",
-                        "score": 0.1078
-                    },
-                    {
-                        "keyword": "united",
-                        "score": 0.1057
+                        "score": 0.1068
                     },
                     {
                         "keyword": "moulding",
-                        "score": 0.1012
+                        "score": 0.1038
                     },
                     {
                         "keyword": "tools",
-                        "score": 0.0983
+                        "score": 0.1009
                     },
                     {
-                        "keyword": "services",
-                        "score": 0.0865
+                        "keyword": "united",
+                        "score": 0.0971
                     },
                     {
                         "keyword": "metal",
-                        "score": 0.0865
+                        "score": 0.0894
+                    },
+                    {
+                        "keyword": "services",
+                        "score": 0.0894
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.215415"
+                "processed_at": "2026-12-28T13:21:54.642511"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "islands",
-                        "score": 0.6233
+                        "score": 0.6277
                     },
                     {
                         "keyword": "republic",
-                        "score": 0.3393
+                        "score": 0.3372
                     },
                     {
                         "keyword": "saint",
-                        "score": 0.2469
+                        "score": 0.2498
                     },
                     {
                         "keyword": "parts",
-                        "score": 0.1675
+                        "score": 0.1709
                     },
                     {
                         "keyword": "systems",
-                        "score": 0.1385
+                        "score": 0.1378
                     },
                     {
                         "keyword": "air",
-                        "score": 0.1329
+                        "score": 0.1284
                     },
                     {
                         "keyword": "highway vehicle",
-                        "score": 0.1264
+                        "score": 0.1284
                     },
                     {
                         "keyword": "highway",
-                        "score": 0.1159
+                        "score": 0.1181
                     },
                     {
                         "keyword": "coating",
-                        "score": 0.1078
+                        "score": 0.1102
                     },
                     {
                         "keyword": "hvac",
-                        "score": 0.1078
-                    },
-                    {
-                        "keyword": "united",
-                        "score": 0.1057
+                        "score": 0.1068
                     },
                     {
                         "keyword": "moulding",
-                        "score": 0.1012
+                        "score": 0.1038
                     },
                     {
                         "keyword": "tools",
-                        "score": 0.0983
+                        "score": 0.1009
                     },
                     {
-                        "keyword": "services",
-                        "score": 0.0865
+                        "keyword": "united",
+                        "score": 0.0971
                     },
                     {
                         "keyword": "metal",
-                        "score": 0.0865
+                        "score": 0.0894
+                    },
+                    {
+                        "keyword": "services",
+                        "score": 0.0894
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.215415"
+                "processed_at": "2026-12-28T13:21:54.642511"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "islands",
-                        "score": 0.6233
+                        "score": 0.6277
                     },
                     {
                         "keyword": "republic",
-                        "score": 0.3393
+                        "score": 0.3372
                     },
                     {
                         "keyword": "saint",
-                        "score": 0.2469
+                        "score": 0.2498
                     },
                     {
                         "keyword": "parts",
-                        "score": 0.1675
+                        "score": 0.1709
                     },
                     {
                         "keyword": "systems",
-                        "score": 0.1385
+                        "score": 0.1378
                     },
                     {
                         "keyword": "air",
-                        "score": 0.1329
+                        "score": 0.1284
                     },
                     {
                         "keyword": "highway vehicle",
-                        "score": 0.1264
+                        "score": 0.1284
                     },
                     {
                         "keyword": "highway",
-                        "score": 0.1159
+                        "score": 0.1181
                     },
                     {
                         "keyword": "coating",
-                        "score": 0.1078
+                        "score": 0.1102
                     },
                     {
                         "keyword": "hvac",
-                        "score": 0.1078
-                    },
-                    {
-                        "keyword": "united",
-                        "score": 0.1057
+                        "score": 0.1068
                     },
                     {
                         "keyword": "moulding",
-                        "score": 0.1012
+                        "score": 0.1038
                     },
                     {
                         "keyword": "tools",
-                        "score": 0.0983
+                        "score": 0.1009
                     },
                     {
-                        "keyword": "services",
-                        "score": 0.0865
+                        "keyword": "united",
+                        "score": 0.0971
                     },
                     {
                         "keyword": "metal",
-                        "score": 0.0865
+                        "score": 0.0894
+                    },
+                    {
+                        "keyword": "services",
+                        "score": 0.0894
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.215415"
+                "processed_at": "2026-12-28T13:21:54.642511"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "islands",
-                        "score": 0.6233
+                        "score": 0.6277
                     },
                     {
                         "keyword": "republic",
-                        "score": 0.3393
+                        "score": 0.3372
                     },
                     {
                         "keyword": "saint",
-                        "score": 0.2469
+                        "score": 0.2498
                     },
                     {
                         "keyword": "parts",
-                        "score": 0.1675
+                        "score": 0.1709
                     },
                     {
                         "keyword": "systems",
-                        "score": 0.1385
+                        "score": 0.1378
                     },
                     {
                         "keyword": "air",
-                        "score": 0.1329
+                        "score": 0.1284
                     },
                     {
                         "keyword": "highway vehicle",
-                        "score": 0.1264
+                        "score": 0.1284
                     },
                     {
                         "keyword": "highway",
-                        "score": 0.1159
+                        "score": 0.1181
                     },
                     {
                         "keyword": "coating",
-                        "score": 0.1078
+                        "score": 0.1102
                     },
                     {
                         "keyword": "hvac",
-                        "score": 0.1078
-                    },
-                    {
-                        "keyword": "united",
-                        "score": 0.1057
+                        "score": 0.1068
                     },
                     {
                         "keyword": "moulding",
-                        "score": 0.1012
+                        "score": 0.1038
                     },
                     {
                         "keyword": "tools",
-                        "score": 0.0983
+                        "score": 0.1009
                     },
                     {
-                        "keyword": "services",
-                        "score": 0.0865
+                        "keyword": "united",
+                        "score": 0.0971
                     },
                     {
                         "keyword": "metal",
-                        "score": 0.0865
+                        "score": 0.0894
+                    },
+                    {
+                        "keyword": "services",
+                        "score": 0.0894
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.215415"
+                "processed_at": "2026-12-28T13:21:54.642511"
             }
         }
     ]

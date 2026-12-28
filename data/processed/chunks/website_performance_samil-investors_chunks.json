@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:35.392196"
+        "chunked_at": "2026-12-28T13:23:00.041104"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "results",
-                        "score": 0.3128
+                        "score": 0.3183
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.2992
+                        "score": 0.3035
                     },
                     {
                         "keyword": "performance quarterly",
-                        "score": 0.2718
-                    },
-                    {
-                        "keyword": "results samil",
-                        "score": 0.2718
+                        "score": 0.273
                     },
                     {
                         "keyword": "quarterly results",
-                        "score": 0.2718
+                        "score": 0.273
+                    },
+                    {
+                        "keyword": "results samil",
+                        "score": 0.273
                     },
                     {
                         "keyword": "pdf",
-                        "score": 0.256
+                        "score": 0.2595
                     },
                     {
                         "keyword": "financial performance",
-                        "score": 0.2204
+                        "score": 0.2231
                     },
                     {
                         "keyword": "quarterly",
-                        "score": 0.1811
-                    },
-                    {
-                        "keyword": "financial",
-                        "score": 0.1795
-                    },
-                    {
-                        "keyword": "pdf mb",
-                        "score": 0.1763
+                        "score": 0.1809
                     },
                     {
                         "keyword": "mb",
-                        "score": 0.1763
+                        "score": 0.1785
+                    },
+                    {
+                        "keyword": "pdf mb",
+                        "score": 0.1785
+                    },
+                    {
+                        "keyword": "financial",
+                        "score": 0.1759
                     },
                     {
                         "keyword": "results pdf",
-                        "score": 0.1631
+                        "score": 0.1638
                     },
                     {
                         "keyword": "samil presentation",
-                        "score": 0.1631
+                        "score": 0.1638
                     },
                     {
                         "keyword": "performance",
-                        "score": 0.1506
+                        "score": 0.1475
                     },
                     {
                         "keyword": "detail financial",
-                        "score": 0.1442
+                        "score": 0.1445
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.856817"
+                "processed_at": "2026-12-28T13:21:56.347698"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "results",
-                        "score": 0.3128
+                        "score": 0.3183
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.2992
+                        "score": 0.3035
                     },
                     {
                         "keyword": "performance quarterly",
-                        "score": 0.2718
-                    },
-                    {
-                        "keyword": "results samil",
-                        "score": 0.2718
+                        "score": 0.273
                     },
                     {
                         "keyword": "quarterly results",
-                        "score": 0.2718
+                        "score": 0.273
+                    },
+                    {
+                        "keyword": "results samil",
+                        "score": 0.273
                     },
                     {
                         "keyword": "pdf",
-                        "score": 0.256
+                        "score": 0.2595
                     },
                     {
                         "keyword": "financial performance",
-                        "score": 0.2204
+                        "score": 0.2231
                     },
                     {
                         "keyword": "quarterly",
-                        "score": 0.1811
-                    },
-                    {
-                        "keyword": "financial",
-                        "score": 0.1795
-                    },
-                    {
-                        "keyword": "pdf mb",
-                        "score": 0.1763
+                        "score": 0.1809
                     },
                     {
                         "keyword": "mb",
-                        "score": 0.1763
+                        "score": 0.1785
+                    },
+                    {
+                        "keyword": "pdf mb",
+                        "score": 0.1785
+                    },
+                    {
+                        "keyword": "financial",
+                        "score": 0.1759
                     },
                     {
                         "keyword": "results pdf",
-                        "score": 0.1631
+                        "score": 0.1638
                     },
                     {
                         "keyword": "samil presentation",
-                        "score": 0.1631
+                        "score": 0.1638
                     },
                     {
                         "keyword": "performance",
-                        "score": 0.1506
+                        "score": 0.1475
                     },
                     {
                         "keyword": "detail financial",
-                        "score": 0.1442
+                        "score": 0.1445
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.856817"
+                "processed_at": "2026-12-28T13:21:56.347698"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "results",
-                        "score": 0.3128
+                        "score": 0.3183
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.2992
+                        "score": 0.3035
                     },
                     {
                         "keyword": "performance quarterly",
-                        "score": 0.2718
-                    },
-                    {
-                        "keyword": "results samil",
-                        "score": 0.2718
+                        "score": 0.273
                     },
                     {
                         "keyword": "quarterly results",
-                        "score": 0.2718
+                        "score": 0.273
+                    },
+                    {
+                        "keyword": "results samil",
+                        "score": 0.273
                     },
                     {
                         "keyword": "pdf",
-                        "score": 0.256
+                        "score": 0.2595
                     },
                     {
                         "keyword": "financial performance",
-                        "score": 0.2204
+                        "score": 0.2231
                     },
                     {
                         "keyword": "quarterly",
-                        "score": 0.1811
-                    },
-                    {
-                        "keyword": "financial",
-                        "score": 0.1795
-                    },
-                    {
-                        "keyword": "pdf mb",
-                        "score": 0.1763
+                        "score": 0.1809
                     },
                     {
                         "keyword": "mb",
-                        "score": 0.1763
+                        "score": 0.1785
+                    },
+                    {
+                        "keyword": "pdf mb",
+                        "score": 0.1785
+                    },
+                    {
+                        "keyword": "financial",
+                        "score": 0.1759
                     },
                     {
                         "keyword": "results pdf",
-                        "score": 0.1631
+                        "score": 0.1638
                     },
                     {
                         "keyword": "samil presentation",
-                        "score": 0.1631
+                        "score": 0.1638
                     },
                     {
                         "keyword": "performance",
-                        "score": 0.1506
+                        "score": 0.1475
                     },
                     {
                         "keyword": "detail financial",
-                        "score": 0.1442
+                        "score": 0.1445
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.856817"
+                "processed_at": "2026-12-28T13:21:56.347698"
             }
         }
     ]

@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.244318"
+        "chunked_at": "2026-12-28T13:22:58.429724"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "manufacturing procurement",
-                        "score": 0.3601
+                        "score": 0.3621
                     },
                     {
                         "keyword": "procurement",
-                        "score": 0.3057
+                        "score": 0.3088
                     },
                     {
                         "keyword": "global manufacturing",
-                        "score": 0.229
+                        "score": 0.2326
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.2183
+                        "score": 0.2244
                     },
                     {
                         "keyword": "industrial park",
-                        "score": 0.2054
+                        "score": 0.2083
                     },
                     {
                         "keyword": "park",
-                        "score": 0.1815
+                        "score": 0.1849
                     },
                     {
                         "keyword": "turnkey",
-                        "score": 0.1528
-                    },
-                    {
-                        "keyword": "service",
-                        "score": 0.136
+                        "score": 0.1544
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1319
+                        "score": 0.1364
                     },
                     {
-                        "keyword": "customer",
-                        "score": 0.1296
+                        "keyword": "service",
+                        "score": 0.1327
                     },
                     {
                         "keyword": "global",
-                        "score": 0.1265
+                        "score": 0.1293
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1261
+                        "score": 0.1292
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.127
                     },
                     {
                         "keyword": "industrial",
-                        "score": 0.1237
+                        "score": 0.1261
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1229
+                        "score": 0.1195
                     },
                     {
                         "keyword": "oem",
-                        "score": 0.112
+                        "score": 0.1158
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.288182"
+                "processed_at": "2026-12-28T13:21:50.593340"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "manufacturing procurement",
-                        "score": 0.3601
+                        "score": 0.3621
                     },
                     {
                         "keyword": "procurement",
-                        "score": 0.3057
+                        "score": 0.3088
                     },
                     {
                         "keyword": "global manufacturing",
-                        "score": 0.229
+                        "score": 0.2326
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.2183
+                        "score": 0.2244
                     },
                     {
                         "keyword": "industrial park",
-                        "score": 0.2054
+                        "score": 0.2083
                     },
                     {
                         "keyword": "park",
-                        "score": 0.1815
+                        "score": 0.1849
                     },
                     {
                         "keyword": "turnkey",
-                        "score": 0.1528
-                    },
-                    {
-                        "keyword": "service",
-                        "score": 0.136
+                        "score": 0.1544
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1319
+                        "score": 0.1364
                     },
                     {
-                        "keyword": "customer",
-                        "score": 0.1296
+                        "keyword": "service",
+                        "score": 0.1327
                     },
                     {
                         "keyword": "global",
-                        "score": 0.1265
+                        "score": 0.1293
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1261
+                        "score": 0.1292
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.127
                     },
                     {
                         "keyword": "industrial",
-                        "score": 0.1237
+                        "score": 0.1261
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1229
+                        "score": 0.1195
                     },
                     {
                         "keyword": "oem",
-                        "score": 0.112
+                        "score": 0.1158
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.288182"
+                "processed_at": "2026-12-28T13:21:50.593340"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "manufacturing procurement",
-                        "score": 0.3601
+                        "score": 0.3621
                     },
                     {
                         "keyword": "procurement",
-                        "score": 0.3057
+                        "score": 0.3088
                     },
                     {
                         "keyword": "global manufacturing",
-                        "score": 0.229
+                        "score": 0.2326
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.2183
+                        "score": 0.2244
                     },
                     {
                         "keyword": "industrial park",
-                        "score": 0.2054
+                        "score": 0.2083
                     },
                     {
                         "keyword": "park",
-                        "score": 0.1815
+                        "score": 0.1849
                     },
                     {
                         "keyword": "turnkey",
-                        "score": 0.1528
-                    },
-                    {
-                        "keyword": "service",
-                        "score": 0.136
+                        "score": 0.1544
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1319
+                        "score": 0.1364
                     },
                     {
-                        "keyword": "customer",
-                        "score": 0.1296
+                        "keyword": "service",
+                        "score": 0.1327
                     },
                     {
                         "keyword": "global",
-                        "score": 0.1265
+                        "score": 0.1293
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1261
+                        "score": 0.1292
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.127
                     },
                     {
                         "keyword": "industrial",
-                        "score": 0.1237
+                        "score": 0.1261
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1229
+                        "score": 0.1195
                     },
                     {
                         "keyword": "oem",
-                        "score": 0.112
+                        "score": 0.1158
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.288182"
+                "processed_at": "2026-12-28T13:21:50.593340"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "manufacturing procurement",
-                        "score": 0.3601
+                        "score": 0.3621
                     },
                     {
                         "keyword": "procurement",
-                        "score": 0.3057
+                        "score": 0.3088
                     },
                     {
                         "keyword": "global manufacturing",
-                        "score": 0.229
+                        "score": 0.2326
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.2183
+                        "score": 0.2244
                     },
                     {
                         "keyword": "industrial park",
-                        "score": 0.2054
+                        "score": 0.2083
                     },
                     {
                         "keyword": "park",
-                        "score": 0.1815
+                        "score": 0.1849
                     },
                     {
                         "keyword": "turnkey",
-                        "score": 0.1528
-                    },
-                    {
-                        "keyword": "service",
-                        "score": 0.136
+                        "score": 0.1544
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1319
+                        "score": 0.1364
                     },
                     {
-                        "keyword": "customer",
-                        "score": 0.1296
+                        "keyword": "service",
+                        "score": 0.1327
                     },
                     {
                         "keyword": "global",
-                        "score": 0.1265
+                        "score": 0.1293
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1261
+                        "score": 0.1292
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.127
                     },
                     {
                         "keyword": "industrial",
-                        "score": 0.1237
+                        "score": 0.1261
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1229
+                        "score": 0.1195
                     },
                     {
                         "keyword": "oem",
-                        "score": 0.112
+                        "score": 0.1158
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.288182"
+                "processed_at": "2026-12-28T13:21:50.593340"
             }
         }
     ]

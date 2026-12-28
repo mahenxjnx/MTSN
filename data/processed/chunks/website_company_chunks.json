@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.780089"
+        "chunked_at": "2026-12-28T13:22:58.795703"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "msas",
-                        "score": 0.4191
+                        "score": 0.4249
                     },
                     {
                         "keyword": "year plan",
-                        "score": 0.2874
+                        "score": 0.2934
                     },
                     {
                         "keyword": "year",
-                        "score": 0.2419
+                        "score": 0.2325
                     },
                     {
                         "keyword": "plan",
-                        "score": 0.2182
+                        "score": 0.2048
                     },
                     {
                         "keyword": "company",
-                        "score": 0.2047
-                    },
-                    {
-                        "keyword": "customer",
-                        "score": 0.1566
+                        "score": 0.1953
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1504
+                        "score": 0.155
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.1548
                     },
                     {
                         "keyword": "share",
-                        "score": 0.147
+                        "score": 0.15
                     },
                     {
                         "keyword": "integration",
-                        "score": 0.1398
+                        "score": 0.1463
                     },
                     {
                         "keyword": "proud",
-                        "score": 0.1378
+                        "score": 0.1426
                     },
                     {
                         "keyword": "preferred",
-                        "score": 0.1365
+                        "score": 0.1397
                     },
                     {
                         "keyword": "locally",
-                        "score": 0.1253
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1226
+                        "score": 0.124
                     },
                     {
                         "keyword": "team",
-                        "score": 0.1225
+                        "score": 0.1211
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1202
                     },
                     {
                         "keyword": "learn",
-                        "score": 0.1207
+                        "score": 0.1199
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:31.434160"
+                "processed_at": "2026-12-28T13:21:47.776625"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "msas",
-                        "score": 0.4191
+                        "score": 0.4249
                     },
                     {
                         "keyword": "year plan",
-                        "score": 0.2874
+                        "score": 0.2934
                     },
                     {
                         "keyword": "year",
-                        "score": 0.2419
+                        "score": 0.2325
                     },
                     {
                         "keyword": "plan",
-                        "score": 0.2182
+                        "score": 0.2048
                     },
                     {
                         "keyword": "company",
-                        "score": 0.2047
-                    },
-                    {
-                        "keyword": "customer",
-                        "score": 0.1566
+                        "score": 0.1953
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1504
+                        "score": 0.155
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.1548
                     },
                     {
                         "keyword": "share",
-                        "score": 0.147
+                        "score": 0.15
                     },
                     {
                         "keyword": "integration",
-                        "score": 0.1398
+                        "score": 0.1463
                     },
                     {
                         "keyword": "proud",
-                        "score": 0.1378
+                        "score": 0.1426
                     },
                     {
                         "keyword": "preferred",
-                        "score": 0.1365
+                        "score": 0.1397
                     },
                     {
                         "keyword": "locally",
-                        "score": 0.1253
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1226
+                        "score": 0.124
                     },
                     {
                         "keyword": "team",
-                        "score": 0.1225
+                        "score": 0.1211
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1202
                     },
                     {
                         "keyword": "learn",
-                        "score": 0.1207
+                        "score": 0.1199
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:31.434160"
+                "processed_at": "2026-12-28T13:21:47.776625"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "msas",
-                        "score": 0.4191
+                        "score": 0.4249
                     },
                     {
                         "keyword": "year plan",
-                        "score": 0.2874
+                        "score": 0.2934
                     },
                     {
                         "keyword": "year",
-                        "score": 0.2419
+                        "score": 0.2325
                     },
                     {
                         "keyword": "plan",
-                        "score": 0.2182
+                        "score": 0.2048
                     },
                     {
                         "keyword": "company",
-                        "score": 0.2047
-                    },
-                    {
-                        "keyword": "customer",
-                        "score": 0.1566
+                        "score": 0.1953
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1504
+                        "score": 0.155
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.1548
                     },
                     {
                         "keyword": "share",
-                        "score": 0.147
+                        "score": 0.15
                     },
                     {
                         "keyword": "integration",
-                        "score": 0.1398
+                        "score": 0.1463
                     },
                     {
                         "keyword": "proud",
-                        "score": 0.1378
+                        "score": 0.1426
                     },
                     {
                         "keyword": "preferred",
-                        "score": 0.1365
+                        "score": 0.1397
                     },
                     {
                         "keyword": "locally",
-                        "score": 0.1253
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1226
+                        "score": 0.124
                     },
                     {
                         "keyword": "team",
-                        "score": 0.1225
+                        "score": 0.1211
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1202
                     },
                     {
                         "keyword": "learn",
-                        "score": 0.1207
+                        "score": 0.1199
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:31.434160"
+                "processed_at": "2026-12-28T13:21:47.776625"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "msas",
-                        "score": 0.4191
+                        "score": 0.4249
                     },
                     {
                         "keyword": "year plan",
-                        "score": 0.2874
+                        "score": 0.2934
                     },
                     {
                         "keyword": "year",
-                        "score": 0.2419
+                        "score": 0.2325
                     },
                     {
                         "keyword": "plan",
-                        "score": 0.2182
+                        "score": 0.2048
                     },
                     {
                         "keyword": "company",
-                        "score": 0.2047
-                    },
-                    {
-                        "keyword": "customer",
-                        "score": 0.1566
+                        "score": 0.1953
                     },
                     {
                         "keyword": "sas",
-                        "score": 0.1504
+                        "score": 0.155
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.1548
                     },
                     {
                         "keyword": "share",
-                        "score": 0.147
+                        "score": 0.15
                     },
                     {
                         "keyword": "integration",
-                        "score": 0.1398
+                        "score": 0.1463
                     },
                     {
                         "keyword": "proud",
-                        "score": 0.1378
+                        "score": 0.1426
                     },
                     {
                         "keyword": "preferred",
-                        "score": 0.1365
+                        "score": 0.1397
                     },
                     {
                         "keyword": "locally",
-                        "score": 0.1253
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1226
+                        "score": 0.124
                     },
                     {
                         "keyword": "team",
-                        "score": 0.1225
+                        "score": 0.1211
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1202
                     },
                     {
                         "keyword": "learn",
-                        "score": 0.1207
+                        "score": 0.1199
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:31.434160"
+                "processed_at": "2026-12-28T13:21:47.776625"
             }
         }
     ]

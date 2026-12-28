@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.142518"
+        "chunked_at": "2026-12-28T13:22:58.276487"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "sunroof",
-                        "score": 0.2966
+                        "score": 0.299
                     },
                     {
                         "keyword": "tool",
-                        "score": 0.2079
+                        "score": 0.1954
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1766
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1694
+                        "score": 0.1798
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.1686
+                        "score": 0.1746
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1624
-                    },
-                    {
-                        "keyword": "aesthetic",
-                        "score": 0.1616
-                    },
-                    {
-                        "keyword": "panel",
-                        "score": 0.1611
+                        "score": 0.1666
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1596
+                        "score": 0.1659
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "panel",
+                        "score": 0.1634
                     },
                     {
                         "keyword": "interior",
-                        "score": 0.159
+                        "score": 0.1623
+                    },
+                    {
+                        "keyword": "aesthetic",
+                        "score": 0.162
                     },
                     {
                         "keyword": "fuel",
-                        "score": 0.1559
+                        "score": 0.1584
                     },
                     {
                         "keyword": "part",
-                        "score": 0.1522
+                        "score": 0.1537
                     },
                     {
                         "keyword": "trim",
-                        "score": 0.1419
-                    },
-                    {
-                        "keyword": "range",
-                        "score": 0.1353
+                        "score": 0.1428
                     },
                     {
                         "keyword": "tank",
-                        "score": 0.1348
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "range",
+                        "score": 0.1341
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:33.715663"
+                "processed_at": "2026-12-28T13:21:49.895351"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "sunroof",
-                        "score": 0.2966
+                        "score": 0.299
                     },
                     {
                         "keyword": "tool",
-                        "score": 0.2079
+                        "score": 0.1954
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1766
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1694
+                        "score": 0.1798
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.1686
+                        "score": 0.1746
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1624
-                    },
-                    {
-                        "keyword": "aesthetic",
-                        "score": 0.1616
-                    },
-                    {
-                        "keyword": "panel",
-                        "score": 0.1611
+                        "score": 0.1666
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1596
+                        "score": 0.1659
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "panel",
+                        "score": 0.1634
                     },
                     {
                         "keyword": "interior",
-                        "score": 0.159
+                        "score": 0.1623
+                    },
+                    {
+                        "keyword": "aesthetic",
+                        "score": 0.162
                     },
                     {
                         "keyword": "fuel",
-                        "score": 0.1559
+                        "score": 0.1584
                     },
                     {
                         "keyword": "part",
-                        "score": 0.1522
+                        "score": 0.1537
                     },
                     {
                         "keyword": "trim",
-                        "score": 0.1419
-                    },
-                    {
-                        "keyword": "range",
-                        "score": 0.1353
+                        "score": 0.1428
                     },
                     {
                         "keyword": "tank",
-                        "score": 0.1348
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "range",
+                        "score": 0.1341
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:33.715663"
+                "processed_at": "2026-12-28T13:21:49.895351"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "sunroof",
-                        "score": 0.2966
+                        "score": 0.299
                     },
                     {
                         "keyword": "tool",
-                        "score": 0.2079
+                        "score": 0.1954
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1766
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1694
+                        "score": 0.1798
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.1686
+                        "score": 0.1746
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1624
-                    },
-                    {
-                        "keyword": "aesthetic",
-                        "score": 0.1616
-                    },
-                    {
-                        "keyword": "panel",
-                        "score": 0.1611
+                        "score": 0.1666
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1596
+                        "score": 0.1659
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "panel",
+                        "score": 0.1634
                     },
                     {
                         "keyword": "interior",
-                        "score": 0.159
+                        "score": 0.1623
+                    },
+                    {
+                        "keyword": "aesthetic",
+                        "score": 0.162
                     },
                     {
                         "keyword": "fuel",
-                        "score": 0.1559
+                        "score": 0.1584
                     },
                     {
                         "keyword": "part",
-                        "score": 0.1522
+                        "score": 0.1537
                     },
                     {
                         "keyword": "trim",
-                        "score": 0.1419
-                    },
-                    {
-                        "keyword": "range",
-                        "score": 0.1353
+                        "score": 0.1428
                     },
                     {
                         "keyword": "tank",
-                        "score": 0.1348
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "range",
+                        "score": 0.1341
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:33.715663"
+                "processed_at": "2026-12-28T13:21:49.895351"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "sunroof",
-                        "score": 0.2966
+                        "score": 0.299
                     },
                     {
                         "keyword": "tool",
-                        "score": 0.2079
+                        "score": 0.1954
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1766
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1694
+                        "score": 0.1798
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.1686
+                        "score": 0.1746
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1624
-                    },
-                    {
-                        "keyword": "aesthetic",
-                        "score": 0.1616
-                    },
-                    {
-                        "keyword": "panel",
-                        "score": 0.1611
+                        "score": 0.1666
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1596
+                        "score": 0.1659
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "panel",
+                        "score": 0.1634
                     },
                     {
                         "keyword": "interior",
-                        "score": 0.159
+                        "score": 0.1623
+                    },
+                    {
+                        "keyword": "aesthetic",
+                        "score": 0.162
                     },
                     {
                         "keyword": "fuel",
-                        "score": 0.1559
+                        "score": 0.1584
                     },
                     {
                         "keyword": "part",
-                        "score": 0.1522
+                        "score": 0.1537
                     },
                     {
                         "keyword": "trim",
-                        "score": 0.1419
-                    },
-                    {
-                        "keyword": "range",
-                        "score": 0.1353
+                        "score": 0.1428
                     },
                     {
                         "keyword": "tank",
-                        "score": 0.1348
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "range",
+                        "score": 0.1341
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:33.715663"
+                "processed_at": "2026-12-28T13:21:49.895351"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "sunroof",
-                        "score": 0.2966
+                        "score": 0.299
                     },
                     {
                         "keyword": "tool",
-                        "score": 0.2079
+                        "score": 0.1954
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1766
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1694
+                        "score": 0.1798
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.1686
+                        "score": 0.1746
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1624
-                    },
-                    {
-                        "keyword": "aesthetic",
-                        "score": 0.1616
-                    },
-                    {
-                        "keyword": "panel",
-                        "score": 0.1611
+                        "score": 0.1666
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1596
+                        "score": 0.1659
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "panel",
+                        "score": 0.1634
                     },
                     {
                         "keyword": "interior",
-                        "score": 0.159
+                        "score": 0.1623
+                    },
+                    {
+                        "keyword": "aesthetic",
+                        "score": 0.162
                     },
                     {
                         "keyword": "fuel",
-                        "score": 0.1559
+                        "score": 0.1584
                     },
                     {
                         "keyword": "part",
-                        "score": 0.1522
+                        "score": 0.1537
                     },
                     {
                         "keyword": "trim",
-                        "score": 0.1419
-                    },
-                    {
-                        "keyword": "range",
-                        "score": 0.1353
+                        "score": 0.1428
                     },
                     {
                         "keyword": "tank",
-                        "score": 0.1348
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "range",
+                        "score": 0.1341
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:33.715663"
+                "processed_at": "2026-12-28T13:21:49.895351"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "sunroof",
-                        "score": 0.2966
+                        "score": 0.299
                     },
                     {
                         "keyword": "tool",
-                        "score": 0.2079
+                        "score": 0.1954
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1766
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1694
+                        "score": 0.1798
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.1686
+                        "score": 0.1746
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1624
-                    },
-                    {
-                        "keyword": "aesthetic",
-                        "score": 0.1616
-                    },
-                    {
-                        "keyword": "panel",
-                        "score": 0.1611
+                        "score": 0.1666
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1596
+                        "score": 0.1659
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "panel",
+                        "score": 0.1634
                     },
                     {
                         "keyword": "interior",
-                        "score": 0.159
+                        "score": 0.1623
+                    },
+                    {
+                        "keyword": "aesthetic",
+                        "score": 0.162
                     },
                     {
                         "keyword": "fuel",
-                        "score": 0.1559
+                        "score": 0.1584
                     },
                     {
                         "keyword": "part",
-                        "score": 0.1522
+                        "score": 0.1537
                     },
                     {
                         "keyword": "trim",
-                        "score": 0.1419
-                    },
-                    {
-                        "keyword": "range",
-                        "score": 0.1353
+                        "score": 0.1428
                     },
                     {
                         "keyword": "tank",
-                        "score": 0.1348
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "range",
+                        "score": 0.1341
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:33.715663"
+                "processed_at": "2026-12-28T13:21:49.895351"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "sunroof",
-                        "score": 0.2966
+                        "score": 0.299
                     },
                     {
                         "keyword": "tool",
-                        "score": 0.2079
+                        "score": 0.1954
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1766
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1694
+                        "score": 0.1798
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.1686
+                        "score": 0.1746
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1624
-                    },
-                    {
-                        "keyword": "aesthetic",
-                        "score": 0.1616
-                    },
-                    {
-                        "keyword": "panel",
-                        "score": 0.1611
+                        "score": 0.1666
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1596
+                        "score": 0.1659
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1638
+                    },
+                    {
+                        "keyword": "panel",
+                        "score": 0.1634
                     },
                     {
                         "keyword": "interior",
-                        "score": 0.159
+                        "score": 0.1623
+                    },
+                    {
+                        "keyword": "aesthetic",
+                        "score": 0.162
                     },
                     {
                         "keyword": "fuel",
-                        "score": 0.1559
+                        "score": 0.1584
                     },
                     {
                         "keyword": "part",
-                        "score": 0.1522
+                        "score": 0.1537
                     },
                     {
                         "keyword": "trim",
-                        "score": 0.1419
-                    },
-                    {
-                        "keyword": "range",
-                        "score": 0.1353
+                        "score": 0.1428
                     },
                     {
                         "keyword": "tank",
-                        "score": 0.1348
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "range",
+                        "score": 0.1341
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:33.715663"
+                "processed_at": "2026-12-28T13:21:49.895351"
             }
         }
     ]

@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:34.305243"
+        "chunked_at": "2026-12-28T13:22:58.985740"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.356
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.2153
+                        "score": 0.3525
                     },
                     {
                         "keyword": "operational units",
-                        "score": 0.2098
-                    },
-                    {
-                        "keyword": "units",
-                        "score": 0.1954
+                        "score": 0.2153
                     },
                     {
                         "keyword": "aerospace",
-                        "score": 0.1947
+                        "score": 0.2048
                     },
                     {
-                        "keyword": "private",
-                        "score": 0.1841
+                        "keyword": "limited",
+                        "score": 0.2017
+                    },
+                    {
+                        "keyword": "units",
+                        "score": 0.2009
                     },
                     {
                         "keyword": "private limited",
-                        "score": 0.1722
+                        "score": 0.1798
+                    },
+                    {
+                        "keyword": "private",
+                        "score": 0.1771
                     },
                     {
                         "keyword": "bengaluru",
-                        "score": 0.1657
+                        "score": 0.1708
                     },
                     {
                         "keyword": "page page",
-                        "score": 0.1575
+                        "score": 0.1626
                     },
                     {
                         "keyword": "india",
-                        "score": 0.1412
-                    },
-                    {
-                        "keyword": "india address",
-                        "score": 0.1259
+                        "score": 0.1346
                     },
                     {
                         "keyword": "india aerospace",
-                        "score": 0.1259
+                        "score": 0.1292
+                    },
+                    {
+                        "keyword": "india address",
+                        "score": 0.1292
                     },
                     {
                         "keyword": "limited operational",
-                        "score": 0.1259
+                        "score": 0.1292
                     },
                     {
                         "keyword": "address",
-                        "score": 0.1252
+                        "score": 0.1202
                     },
                     {
-                        "keyword": "samvardhana motherson",
-                        "score": 0.1215
+                        "keyword": "samvardhana",
+                        "score": 0.1136
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:37.684709"
+                "processed_at": "2026-12-28T13:21:54.179768"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.356
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.2153
+                        "score": 0.3525
                     },
                     {
                         "keyword": "operational units",
-                        "score": 0.2098
-                    },
-                    {
-                        "keyword": "units",
-                        "score": 0.1954
+                        "score": 0.2153
                     },
                     {
                         "keyword": "aerospace",
-                        "score": 0.1947
+                        "score": 0.2048
                     },
                     {
-                        "keyword": "private",
-                        "score": 0.1841
+                        "keyword": "limited",
+                        "score": 0.2017
+                    },
+                    {
+                        "keyword": "units",
+                        "score": 0.2009
                     },
                     {
                         "keyword": "private limited",
-                        "score": 0.1722
+                        "score": 0.1798
+                    },
+                    {
+                        "keyword": "private",
+                        "score": 0.1771
                     },
                     {
                         "keyword": "bengaluru",
-                        "score": 0.1657
+                        "score": 0.1708
                     },
                     {
                         "keyword": "page page",
-                        "score": 0.1575
+                        "score": 0.1626
                     },
                     {
                         "keyword": "india",
-                        "score": 0.1412
-                    },
-                    {
-                        "keyword": "india address",
-                        "score": 0.1259
+                        "score": 0.1346
                     },
                     {
                         "keyword": "india aerospace",
-                        "score": 0.1259
+                        "score": 0.1292
+                    },
+                    {
+                        "keyword": "india address",
+                        "score": 0.1292
                     },
                     {
                         "keyword": "limited operational",
-                        "score": 0.1259
+                        "score": 0.1292
                     },
                     {
                         "keyword": "address",
-                        "score": 0.1252
+                        "score": 0.1202
                     },
                     {
-                        "keyword": "samvardhana motherson",
-                        "score": 0.1215
+                        "keyword": "samvardhana",
+                        "score": 0.1136
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:37.684709"
+                "processed_at": "2026-12-28T13:21:54.179768"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.356
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.2153
+                        "score": 0.3525
                     },
                     {
                         "keyword": "operational units",
-                        "score": 0.2098
-                    },
-                    {
-                        "keyword": "units",
-                        "score": 0.1954
+                        "score": 0.2153
                     },
                     {
                         "keyword": "aerospace",
-                        "score": 0.1947
+                        "score": 0.2048
                     },
                     {
-                        "keyword": "private",
-                        "score": 0.1841
+                        "keyword": "limited",
+                        "score": 0.2017
+                    },
+                    {
+                        "keyword": "units",
+                        "score": 0.2009
                     },
                     {
                         "keyword": "private limited",
-                        "score": 0.1722
+                        "score": 0.1798
+                    },
+                    {
+                        "keyword": "private",
+                        "score": 0.1771
                     },
                     {
                         "keyword": "bengaluru",
-                        "score": 0.1657
+                        "score": 0.1708
                     },
                     {
                         "keyword": "page page",
-                        "score": 0.1575
+                        "score": 0.1626
                     },
                     {
                         "keyword": "india",
-                        "score": 0.1412
-                    },
-                    {
-                        "keyword": "india address",
-                        "score": 0.1259
+                        "score": 0.1346
                     },
                     {
                         "keyword": "india aerospace",
-                        "score": 0.1259
+                        "score": 0.1292
+                    },
+                    {
+                        "keyword": "india address",
+                        "score": 0.1292
                     },
                     {
                         "keyword": "limited operational",
-                        "score": 0.1259
+                        "score": 0.1292
                     },
                     {
                         "keyword": "address",
-                        "score": 0.1252
+                        "score": 0.1202
                     },
                     {
-                        "keyword": "samvardhana motherson",
-                        "score": 0.1215
+                        "keyword": "samvardhana",
+                        "score": 0.1136
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:37.684709"
+                "processed_at": "2026-12-28T13:21:54.179768"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.356
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.2153
+                        "score": 0.3525
                     },
                     {
                         "keyword": "operational units",
-                        "score": 0.2098
-                    },
-                    {
-                        "keyword": "units",
-                        "score": 0.1954
+                        "score": 0.2153
                     },
                     {
                         "keyword": "aerospace",
-                        "score": 0.1947
+                        "score": 0.2048
                     },
                     {
-                        "keyword": "private",
-                        "score": 0.1841
+                        "keyword": "limited",
+                        "score": 0.2017
+                    },
+                    {
+                        "keyword": "units",
+                        "score": 0.2009
                     },
                     {
                         "keyword": "private limited",
-                        "score": 0.1722
+                        "score": 0.1798
+                    },
+                    {
+                        "keyword": "private",
+                        "score": 0.1771
                     },
                     {
                         "keyword": "bengaluru",
-                        "score": 0.1657
+                        "score": 0.1708
                     },
                     {
                         "keyword": "page page",
-                        "score": 0.1575
+                        "score": 0.1626
                     },
                     {
                         "keyword": "india",
-                        "score": 0.1412
-                    },
-                    {
-                        "keyword": "india address",
-                        "score": 0.1259
+                        "score": 0.1346
                     },
                     {
                         "keyword": "india aerospace",
-                        "score": 0.1259
+                        "score": 0.1292
+                    },
+                    {
+                        "keyword": "india address",
+                        "score": 0.1292
                     },
                     {
                         "keyword": "limited operational",
-                        "score": 0.1259
+                        "score": 0.1292
                     },
                     {
                         "keyword": "address",
-                        "score": 0.1252
+                        "score": 0.1202
                     },
                     {
-                        "keyword": "samvardhana motherson",
-                        "score": 0.1215
+                        "keyword": "samvardhana",
+                        "score": 0.1136
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:37.684709"
+                "processed_at": "2026-12-28T13:21:54.179768"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.356
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.2153
+                        "score": 0.3525
                     },
                     {
                         "keyword": "operational units",
-                        "score": 0.2098
-                    },
-                    {
-                        "keyword": "units",
-                        "score": 0.1954
+                        "score": 0.2153
                     },
                     {
                         "keyword": "aerospace",
-                        "score": 0.1947
+                        "score": 0.2048
                     },
                     {
-                        "keyword": "private",
-                        "score": 0.1841
+                        "keyword": "limited",
+                        "score": 0.2017
+                    },
+                    {
+                        "keyword": "units",
+                        "score": 0.2009
                     },
                     {
                         "keyword": "private limited",
-                        "score": 0.1722
+                        "score": 0.1798
+                    },
+                    {
+                        "keyword": "private",
+                        "score": 0.1771
                     },
                     {
                         "keyword": "bengaluru",
-                        "score": 0.1657
+                        "score": 0.1708
                     },
                     {
                         "keyword": "page page",
-                        "score": 0.1575
+                        "score": 0.1626
                     },
                     {
                         "keyword": "india",
-                        "score": 0.1412
-                    },
-                    {
-                        "keyword": "india address",
-                        "score": 0.1259
+                        "score": 0.1346
                     },
                     {
                         "keyword": "india aerospace",
-                        "score": 0.1259
+                        "score": 0.1292
+                    },
+                    {
+                        "keyword": "india address",
+                        "score": 0.1292
                     },
                     {
                         "keyword": "limited operational",
-                        "score": 0.1259
+                        "score": 0.1292
                     },
                     {
                         "keyword": "address",
-                        "score": 0.1252
+                        "score": 0.1202
                     },
                     {
-                        "keyword": "samvardhana motherson",
-                        "score": 0.1215
+                        "keyword": "samvardhana",
+                        "score": 0.1136
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:37.684709"
+                "processed_at": "2026-12-28T13:21:54.179768"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.356
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.2153
+                        "score": 0.3525
                     },
                     {
                         "keyword": "operational units",
-                        "score": 0.2098
-                    },
-                    {
-                        "keyword": "units",
-                        "score": 0.1954
+                        "score": 0.2153
                     },
                     {
                         "keyword": "aerospace",
-                        "score": 0.1947
+                        "score": 0.2048
                     },
                     {
-                        "keyword": "private",
-                        "score": 0.1841
+                        "keyword": "limited",
+                        "score": 0.2017
+                    },
+                    {
+                        "keyword": "units",
+                        "score": 0.2009
                     },
                     {
                         "keyword": "private limited",
-                        "score": 0.1722
+                        "score": 0.1798
+                    },
+                    {
+                        "keyword": "private",
+                        "score": 0.1771
                     },
                     {
                         "keyword": "bengaluru",
-                        "score": 0.1657
+                        "score": 0.1708
                     },
                     {
                         "keyword": "page page",
-                        "score": 0.1575
+                        "score": 0.1626
                     },
                     {
                         "keyword": "india",
-                        "score": 0.1412
-                    },
-                    {
-                        "keyword": "india address",
-                        "score": 0.1259
+                        "score": 0.1346
                     },
                     {
                         "keyword": "india aerospace",
-                        "score": 0.1259
+                        "score": 0.1292
+                    },
+                    {
+                        "keyword": "india address",
+                        "score": 0.1292
                     },
                     {
                         "keyword": "limited operational",
-                        "score": 0.1259
+                        "score": 0.1292
                     },
                     {
                         "keyword": "address",
-                        "score": 0.1252
+                        "score": 0.1202
                     },
                     {
-                        "keyword": "samvardhana motherson",
-                        "score": 0.1215
+                        "keyword": "samvardhana",
+                        "score": 0.1136
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:37.684709"
+                "processed_at": "2026-12-28T13:21:54.179768"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "motherson",
-                        "score": 0.356
-                    },
-                    {
-                        "keyword": "limited",
-                        "score": 0.2153
+                        "score": 0.3525
                     },
                     {
                         "keyword": "operational units",
-                        "score": 0.2098
-                    },
-                    {
-                        "keyword": "units",
-                        "score": 0.1954
+                        "score": 0.2153
                     },
                     {
                         "keyword": "aerospace",
-                        "score": 0.1947
+                        "score": 0.2048
                     },
                     {
-                        "keyword": "private",
-                        "score": 0.1841
+                        "keyword": "limited",
+                        "score": 0.2017
+                    },
+                    {
+                        "keyword": "units",
+                        "score": 0.2009
                     },
                     {
                         "keyword": "private limited",
-                        "score": 0.1722
+                        "score": 0.1798
+                    },
+                    {
+                        "keyword": "private",
+                        "score": 0.1771
                     },
                     {
                         "keyword": "bengaluru",
-                        "score": 0.1657
+                        "score": 0.1708
                     },
                     {
                         "keyword": "page page",
-                        "score": 0.1575
+                        "score": 0.1626
                     },
                     {
                         "keyword": "india",
-                        "score": 0.1412
-                    },
-                    {
-                        "keyword": "india address",
-                        "score": 0.1259
+                        "score": 0.1346
                     },
                     {
                         "keyword": "india aerospace",
-                        "score": 0.1259
+                        "score": 0.1292
+                    },
+                    {
+                        "keyword": "india address",
+                        "score": 0.1292
                     },
                     {
                         "keyword": "limited operational",
-                        "score": 0.1259
+                        "score": 0.1292
                     },
                     {
                         "keyword": "address",
-                        "score": 0.1252
+                        "score": 0.1202
                     },
                     {
-                        "keyword": "samvardhana motherson",
-                        "score": 0.1215
+                        "keyword": "samvardhana",
+                        "score": 0.1136
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:37.684709"
+                "processed_at": "2026-12-28T13:21:54.179768"
             }
         }
     ]

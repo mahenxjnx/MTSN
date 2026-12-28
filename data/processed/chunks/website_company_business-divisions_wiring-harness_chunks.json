@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.563680"
+        "chunked_at": "2026-12-28T13:22:58.541121"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "vehicle",
-                        "score": 0.2452
+                        "score": 0.2542
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.2099
+                        "score": 0.2174
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1892
+                        "score": 0.1847
                     },
                     {
                         "keyword": "electrical",
-                        "score": 0.178
+                        "score": 0.1776
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.1729
+                        "score": 0.1769
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1642
+                        "score": 0.171
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.1586
+                        "score": 0.1656
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1578
+                        "score": 0.1642
                     },
                     {
                         "keyword": "voltage",
-                        "score": 0.1541
+                        "score": 0.1549
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1425
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1351
+                        "score": 0.139
                     },
                     {
                         "keyword": "high voltage",
+                        "score": 0.1356
+                    },
+                    {
+                        "keyword": "solution",
                         "score": 0.1348
                     },
                     {
-                        "keyword": "production",
-                        "score": 0.13
-                    },
-                    {
-                        "keyword": "process",
-                        "score": 0.1275
-                    },
-                    {
                         "keyword": "wiring",
-                        "score": 0.1251
+                        "score": 0.1299
+                    },
+                    {
+                        "keyword": "production",
+                        "score": 0.1278
+                    },
+                    {
+                        "keyword": "architecture",
+                        "score": 0.1245
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.102488"
+                "processed_at": "2026-12-28T13:21:51.558642"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "vehicle",
-                        "score": 0.2452
+                        "score": 0.2542
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.2099
+                        "score": 0.2174
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1892
+                        "score": 0.1847
                     },
                     {
                         "keyword": "electrical",
-                        "score": 0.178
+                        "score": 0.1776
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.1729
+                        "score": 0.1769
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1642
+                        "score": 0.171
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.1586
+                        "score": 0.1656
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1578
+                        "score": 0.1642
                     },
                     {
                         "keyword": "voltage",
-                        "score": 0.1541
+                        "score": 0.1549
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1425
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1351
+                        "score": 0.139
                     },
                     {
                         "keyword": "high voltage",
+                        "score": 0.1356
+                    },
+                    {
+                        "keyword": "solution",
                         "score": 0.1348
                     },
                     {
-                        "keyword": "production",
-                        "score": 0.13
-                    },
-                    {
-                        "keyword": "process",
-                        "score": 0.1275
-                    },
-                    {
                         "keyword": "wiring",
-                        "score": 0.1251
+                        "score": 0.1299
+                    },
+                    {
+                        "keyword": "production",
+                        "score": 0.1278
+                    },
+                    {
+                        "keyword": "architecture",
+                        "score": 0.1245
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.102488"
+                "processed_at": "2026-12-28T13:21:51.558642"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "vehicle",
-                        "score": 0.2452
+                        "score": 0.2542
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.2099
+                        "score": 0.2174
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1892
+                        "score": 0.1847
                     },
                     {
                         "keyword": "electrical",
-                        "score": 0.178
+                        "score": 0.1776
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.1729
+                        "score": 0.1769
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1642
+                        "score": 0.171
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.1586
+                        "score": 0.1656
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1578
+                        "score": 0.1642
                     },
                     {
                         "keyword": "voltage",
-                        "score": 0.1541
+                        "score": 0.1549
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1425
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1351
+                        "score": 0.139
                     },
                     {
                         "keyword": "high voltage",
+                        "score": 0.1356
+                    },
+                    {
+                        "keyword": "solution",
                         "score": 0.1348
                     },
                     {
-                        "keyword": "production",
-                        "score": 0.13
-                    },
-                    {
-                        "keyword": "process",
-                        "score": 0.1275
-                    },
-                    {
                         "keyword": "wiring",
-                        "score": 0.1251
+                        "score": 0.1299
+                    },
+                    {
+                        "keyword": "production",
+                        "score": 0.1278
+                    },
+                    {
+                        "keyword": "architecture",
+                        "score": 0.1245
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.102488"
+                "processed_at": "2026-12-28T13:21:51.558642"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "vehicle",
-                        "score": 0.2452
+                        "score": 0.2542
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.2099
+                        "score": 0.2174
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1892
+                        "score": 0.1847
                     },
                     {
                         "keyword": "electrical",
-                        "score": 0.178
+                        "score": 0.1776
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.1729
+                        "score": 0.1769
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1642
+                        "score": 0.171
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.1586
+                        "score": 0.1656
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1578
+                        "score": 0.1642
                     },
                     {
                         "keyword": "voltage",
-                        "score": 0.1541
+                        "score": 0.1549
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1425
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1351
+                        "score": 0.139
                     },
                     {
                         "keyword": "high voltage",
+                        "score": 0.1356
+                    },
+                    {
+                        "keyword": "solution",
                         "score": 0.1348
                     },
                     {
-                        "keyword": "production",
-                        "score": 0.13
-                    },
-                    {
-                        "keyword": "process",
-                        "score": 0.1275
-                    },
-                    {
                         "keyword": "wiring",
-                        "score": 0.1251
+                        "score": 0.1299
+                    },
+                    {
+                        "keyword": "production",
+                        "score": 0.1278
+                    },
+                    {
+                        "keyword": "architecture",
+                        "score": 0.1245
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.102488"
+                "processed_at": "2026-12-28T13:21:51.558642"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "vehicle",
-                        "score": 0.2452
+                        "score": 0.2542
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.2099
+                        "score": 0.2174
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1892
+                        "score": 0.1847
                     },
                     {
                         "keyword": "electrical",
-                        "score": 0.178
+                        "score": 0.1776
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.1729
+                        "score": 0.1769
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1642
+                        "score": 0.171
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.1586
+                        "score": 0.1656
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1578
+                        "score": 0.1642
                     },
                     {
                         "keyword": "voltage",
-                        "score": 0.1541
+                        "score": 0.1549
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1425
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1351
+                        "score": 0.139
                     },
                     {
                         "keyword": "high voltage",
+                        "score": 0.1356
+                    },
+                    {
+                        "keyword": "solution",
                         "score": 0.1348
                     },
                     {
-                        "keyword": "production",
-                        "score": 0.13
-                    },
-                    {
-                        "keyword": "process",
-                        "score": 0.1275
-                    },
-                    {
                         "keyword": "wiring",
-                        "score": 0.1251
+                        "score": 0.1299
+                    },
+                    {
+                        "keyword": "production",
+                        "score": 0.1278
+                    },
+                    {
+                        "keyword": "architecture",
+                        "score": 0.1245
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.102488"
+                "processed_at": "2026-12-28T13:21:51.558642"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "vehicle",
-                        "score": 0.2452
+                        "score": 0.2542
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.2099
+                        "score": 0.2174
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1892
+                        "score": 0.1847
                     },
                     {
                         "keyword": "electrical",
-                        "score": 0.178
+                        "score": 0.1776
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.1729
+                        "score": 0.1769
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1642
+                        "score": 0.171
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.1586
+                        "score": 0.1656
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1578
+                        "score": 0.1642
                     },
                     {
                         "keyword": "voltage",
-                        "score": 0.1541
+                        "score": 0.1549
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1425
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1351
+                        "score": 0.139
                     },
                     {
                         "keyword": "high voltage",
+                        "score": 0.1356
+                    },
+                    {
+                        "keyword": "solution",
                         "score": 0.1348
                     },
                     {
-                        "keyword": "production",
-                        "score": 0.13
-                    },
-                    {
-                        "keyword": "process",
-                        "score": 0.1275
-                    },
-                    {
                         "keyword": "wiring",
-                        "score": 0.1251
+                        "score": 0.1299
+                    },
+                    {
+                        "keyword": "production",
+                        "score": 0.1278
+                    },
+                    {
+                        "keyword": "architecture",
+                        "score": 0.1245
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.102488"
+                "processed_at": "2026-12-28T13:21:51.558642"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "vehicle",
-                        "score": 0.2452
+                        "score": 0.2542
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.2099
+                        "score": 0.2174
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1892
+                        "score": 0.1847
                     },
                     {
                         "keyword": "electrical",
-                        "score": 0.178
+                        "score": 0.1776
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.1729
+                        "score": 0.1769
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1642
+                        "score": 0.171
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.1586
+                        "score": 0.1656
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1578
+                        "score": 0.1642
                     },
                     {
                         "keyword": "voltage",
-                        "score": 0.1541
+                        "score": 0.1549
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1425
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1351
+                        "score": 0.139
                     },
                     {
                         "keyword": "high voltage",
+                        "score": 0.1356
+                    },
+                    {
+                        "keyword": "solution",
                         "score": 0.1348
                     },
                     {
-                        "keyword": "production",
-                        "score": 0.13
-                    },
-                    {
-                        "keyword": "process",
-                        "score": 0.1275
-                    },
-                    {
                         "keyword": "wiring",
-                        "score": 0.1251
+                        "score": 0.1299
+                    },
+                    {
+                        "keyword": "production",
+                        "score": 0.1278
+                    },
+                    {
+                        "keyword": "architecture",
+                        "score": 0.1245
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.102488"
+                "processed_at": "2026-12-28T13:21:51.558642"
             }
         },
         {
@@ -557,66 +557,66 @@
                 "keywords": [
                     {
                         "keyword": "vehicle",
-                        "score": 0.2452
+                        "score": 0.2542
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.2099
+                        "score": 0.2174
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1892
+                        "score": 0.1847
                     },
                     {
                         "keyword": "electrical",
-                        "score": 0.178
+                        "score": 0.1776
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.1729
+                        "score": 0.1769
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1642
+                        "score": 0.171
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.1586
+                        "score": 0.1656
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1578
+                        "score": 0.1642
                     },
                     {
                         "keyword": "voltage",
-                        "score": 0.1541
+                        "score": 0.1549
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1425
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1351
+                        "score": 0.139
                     },
                     {
                         "keyword": "high voltage",
+                        "score": 0.1356
+                    },
+                    {
+                        "keyword": "solution",
                         "score": 0.1348
                     },
                     {
-                        "keyword": "production",
-                        "score": 0.13
-                    },
-                    {
-                        "keyword": "process",
-                        "score": 0.1275
-                    },
-                    {
                         "keyword": "wiring",
-                        "score": 0.1251
+                        "score": 0.1299
+                    },
+                    {
+                        "keyword": "production",
+                        "score": 0.1278
+                    },
+                    {
+                        "keyword": "architecture",
+                        "score": 0.1245
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.102488"
+                "processed_at": "2026-12-28T13:21:51.558642"
             }
         },
         {
@@ -633,66 +633,66 @@
                 "keywords": [
                     {
                         "keyword": "vehicle",
-                        "score": 0.2452
+                        "score": 0.2542
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.2099
+                        "score": 0.2174
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1892
+                        "score": 0.1847
                     },
                     {
                         "keyword": "electrical",
-                        "score": 0.178
+                        "score": 0.1776
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.1729
+                        "score": 0.1769
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1642
+                        "score": 0.171
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.1586
+                        "score": 0.1656
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1578
+                        "score": 0.1642
                     },
                     {
                         "keyword": "voltage",
-                        "score": 0.1541
+                        "score": 0.1549
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1425
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1351
+                        "score": 0.139
                     },
                     {
                         "keyword": "high voltage",
+                        "score": 0.1356
+                    },
+                    {
+                        "keyword": "solution",
                         "score": 0.1348
                     },
                     {
-                        "keyword": "production",
-                        "score": 0.13
-                    },
-                    {
-                        "keyword": "process",
-                        "score": 0.1275
-                    },
-                    {
                         "keyword": "wiring",
-                        "score": 0.1251
+                        "score": 0.1299
+                    },
+                    {
+                        "keyword": "production",
+                        "score": 0.1278
+                    },
+                    {
+                        "keyword": "architecture",
+                        "score": 0.1245
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.102488"
+                "processed_at": "2026-12-28T13:21:51.558642"
             }
         },
         {
@@ -709,66 +709,66 @@
                 "keywords": [
                     {
                         "keyword": "vehicle",
-                        "score": 0.2452
+                        "score": 0.2542
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.2099
+                        "score": 0.2174
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1892
+                        "score": 0.1847
                     },
                     {
                         "keyword": "electrical",
-                        "score": 0.178
+                        "score": 0.1776
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.1729
+                        "score": 0.1769
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1642
+                        "score": 0.171
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.1586
+                        "score": 0.1656
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1578
+                        "score": 0.1642
                     },
                     {
                         "keyword": "voltage",
-                        "score": 0.1541
+                        "score": 0.1549
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1425
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1351
+                        "score": 0.139
                     },
                     {
                         "keyword": "high voltage",
+                        "score": 0.1356
+                    },
+                    {
+                        "keyword": "solution",
                         "score": 0.1348
                     },
                     {
-                        "keyword": "production",
-                        "score": 0.13
-                    },
-                    {
-                        "keyword": "process",
-                        "score": 0.1275
-                    },
-                    {
                         "keyword": "wiring",
-                        "score": 0.1251
+                        "score": 0.1299
+                    },
+                    {
+                        "keyword": "production",
+                        "score": 0.1278
+                    },
+                    {
+                        "keyword": "architecture",
+                        "score": 0.1245
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.102488"
+                "processed_at": "2026-12-28T13:21:51.558642"
             }
         },
         {
@@ -785,66 +785,66 @@
                 "keywords": [
                     {
                         "keyword": "vehicle",
-                        "score": 0.2452
+                        "score": 0.2542
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.2099
+                        "score": 0.2174
                     },
                     {
                         "keyword": "system",
-                        "score": 0.1892
+                        "score": 0.1847
                     },
                     {
                         "keyword": "electrical",
-                        "score": 0.178
+                        "score": 0.1776
                     },
                     {
                         "keyword": "manufacturing",
-                        "score": 0.1729
+                        "score": 0.1769
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1642
+                        "score": 0.171
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.1586
+                        "score": 0.1656
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1578
+                        "score": 0.1642
                     },
                     {
                         "keyword": "voltage",
-                        "score": 0.1541
+                        "score": 0.1549
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1425
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1351
+                        "score": 0.139
                     },
                     {
                         "keyword": "high voltage",
+                        "score": 0.1356
+                    },
+                    {
+                        "keyword": "solution",
                         "score": 0.1348
                     },
                     {
-                        "keyword": "production",
-                        "score": 0.13
-                    },
-                    {
-                        "keyword": "process",
-                        "score": 0.1275
-                    },
-                    {
                         "keyword": "wiring",
-                        "score": 0.1251
+                        "score": 0.1299
+                    },
+                    {
+                        "keyword": "production",
+                        "score": 0.1278
+                    },
+                    {
+                        "keyword": "architecture",
+                        "score": 0.1245
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.102488"
+                "processed_at": "2026-12-28T13:21:51.558642"
             }
         }
     ]

@@ -4,7 +4,7 @@
         "source_type": "website",
         "source_url": "https://www.motherson.com/contact",
         "title": "Contact - Motherson Group",
-        "processed_at": "2026-12-25T11:02:37.362815"
+        "processed_at": "2026-12-28T13:21:53.837997"
     },
     "processed_text": "Contact At Motherson, we are responsive to your requests and value your questions and needs. We’re here to provide you with more information, answer your questions and create effective solutions to any request or inquiry you may have. General Contact General questions regarding Motherson can be directed to our five regional headquarters, the ‘Regional Chairman’s Offices’. Please see the list for a head office near you. Inquiries Customers and suppliers with specific questions and requests about our products and services, can submit these using this form. Address Directory Motherson supports customers through over 475 facilities in 47 countries across North America, South America, Europe, Africa, Middle East, Asia Pacific and Australia. In this directory you can search all of our addresses. Supplier Portal Looking for supplier portal? Click here Read on Career Looking for a career at Motherson? Find out more at our Motherson careers website Read on",
     "sentences": [
@@ -426,63 +426,63 @@
     "keywords": [
         {
             "keyword": "question",
-            "score": 0.3796
-        },
-        {
-            "keyword": "request",
-            "score": 0.2847
+            "score": 0.3699
         },
         {
             "keyword": "career",
-            "score": 0.2847
+            "score": 0.2929
         },
         {
             "keyword": "supplier portal",
-            "score": 0.2755
+            "score": 0.2879
+        },
+        {
+            "keyword": "request",
+            "score": 0.2579
         },
         {
             "keyword": "portal",
-            "score": 0.2565
-        },
-        {
-            "keyword": "motherson",
-            "score": 0.1718
-        },
-        {
-            "keyword": "regional",
-            "score": 0.1651
+            "score": 0.2416
         },
         {
             "keyword": "read",
-            "score": 0.1651
+            "score": 0.176
         },
         {
-            "keyword": "contact",
-            "score": 0.1651
+            "keyword": "motherson",
+            "score": 0.1733
         },
         {
             "keyword": "directory",
-            "score": 0.1573
+            "score": 0.1681
         },
         {
             "keyword": "america",
-            "score": 0.1573
+            "score": 0.1645
+        },
+        {
+            "keyword": "contact",
+            "score": 0.1611
+        },
+        {
+            "keyword": "regional",
+            "score": 0.1578
         },
         {
             "keyword": "general",
-            "score": 0.1538
+            "score": 0.1547
         },
         {
             "keyword": "supplier",
-            "score": 0.1522
+            "score": 0.1518
         },
         {
             "keyword": "supplier specific",
-            "score": 0.1282
+            "score": 0.1343
         },
         {
-            "keyword": "office",
-            "score": 0.1259
+            "keyword": "look",
+            "score": 0.134
         }
     ]
 }

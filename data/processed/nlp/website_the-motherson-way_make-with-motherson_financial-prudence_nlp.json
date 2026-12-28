@@ -4,7 +4,7 @@
         "source_type": "website",
         "source_url": "https://www.motherson.com/the-motherson-way/make-with-motherson/financial-prudence",
         "title": "Financial Prudence - Motherson Group",
-        "processed_at": "2026-12-25T11:02:42.046791"
+        "processed_at": "2026-12-28T13:21:58.242987"
     },
     "processed_text": "Financial Prudence At Motherson, financial discipline is at the heart of our success. Our strategic approach to growth, particularly through mergers and acquisitions, has enabled us to expand our technological and operational capabilities while maintaining financial resilience. Since 2002, we have successfully integrated 48 acquisitions, 23 of which were executed during the latter half of the Vision 2025 period. Despite this ambitious expansion, we have consistently upheld a stable net leverage profile, reflecting our disciplined approach to financial management. Our conservative financial policy ensures that our leverage metrics remain within a stated ceiling of 2.5x Net Leverage Ratio, with a management comfort level of 1.5x. This disciplined framework has fortified our balance sheet, ensuring long-term resilience and the ability to navigate dynamic market conditions. Our conservative financial policy ensures that we maintain a strong balance sheet, with leverage metrics consistently within our stated limits. Even as we invested in future growth through Greenfield projects and acquisitions, we significantly reduced our leverage, demonstrating our commitment to prudent capital allocation. This disciplined approach has been further supported by strategic actions in the capital markets, enabling us to refinance debt and strengthen our financial position. Despite substantial investments, we have maintained a robust financial profile, earning positive credit ratings from multiple agencies. click here At Motherson, financial prudence is more than a practice—it’s a commitment to sustainable growth, ensuring we remain resilient, innovative, and a trusted partner to our stakeholders.",
     "sentences": [
@@ -548,63 +548,63 @@
     "keywords": [
         {
             "keyword": "financial",
-            "score": 0.4398
+            "score": 0.4408
         },
         {
             "keyword": "leverage",
-            "score": 0.2646
+            "score": 0.2676
         },
         {
-            "keyword": "ensure",
-            "score": 0.1816
-        },
-        {
-            "keyword": "prudence",
-            "score": 0.1687
-        },
-        {
-            "keyword": "financial policy",
-            "score": 0.1687
+            "keyword": "policy ensure",
+            "score": 0.1736
         },
         {
             "keyword": "financial prudence",
-            "score": 0.1687
-        },
-        {
-            "keyword": "approach",
-            "score": 0.1657
+            "score": 0.1736
         },
         {
             "keyword": "balance sheet",
-            "score": 0.1613
+            "score": 0.1662
         },
         {
             "keyword": "profile",
-            "score": 0.1613
+            "score": 0.1662
         },
         {
-            "keyword": "maintain",
-            "score": 0.1587
+            "keyword": "prudence",
+            "score": 0.1662
+        },
+        {
+            "keyword": "ensure",
+            "score": 0.165
         },
         {
             "keyword": "acquisition",
-            "score": 0.1524
+            "score": 0.1548
         },
         {
             "keyword": "metric",
-            "score": 0.1491
+            "score": 0.1541
+        },
+        {
+            "keyword": "approach",
+            "score": 0.1495
         },
         {
             "keyword": "resilience",
-            "score": 0.144
+            "score": 0.1491
         },
         {
             "keyword": "despite",
-            "score": 0.144
+            "score": 0.1445
+        },
+        {
+            "keyword": "maintain",
+            "score": 0.1421
         },
         {
             "keyword": "sheet",
-            "score": 0.1352
+            "score": 0.1403
         }
     ]
 }

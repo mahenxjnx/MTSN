@@ -4,7 +4,7 @@
         "source_type": "website",
         "source_url": "https://www.motherson.com/performance/investors-in-motherson",
         "title": "Investors in Motherson - Motherson Group",
-        "processed_at": "2026-12-25T11:02:39.696409"
+        "processed_at": "2026-12-28T13:21:56.207251"
     },
     "processed_text": "Investors in Motherson Investors can participate in the Motherson growth story through various avenues. Equity Investors Samvardhana Motherson International Ltd. (SAMIL) Motherson Sumi Wiring India Limited Bond Investors Samvardhana Motherson International Ltd. (SAMIL)",
     "sentences": [
@@ -183,63 +183,63 @@
     "keywords": [
         {
             "keyword": "investors",
-            "score": 0.5267
-        },
-        {
-            "keyword": "international samil",
-            "score": 0.3974
+            "score": 0.5926
         },
         {
             "keyword": "motherson",
-            "score": 0.2972
+            "score": 0.3192
         },
         {
             "keyword": "samil",
-            "score": 0.2302
+            "score": 0.2598
         },
         {
             "keyword": "motherson international",
-            "score": 0.2138
-        },
-        {
-            "keyword": "samvardhana motherson",
-            "score": 0.1839
-        },
-        {
-            "keyword": "samvardhana",
-            "score": 0.1839
-        },
-        {
-            "keyword": "international",
-            "score": 0.1839
+            "score": 0.2115
         },
         {
             "keyword": "bond",
-            "score": 0.1823
+            "score": 0.1911
         },
         {
-            "keyword": "participate",
-            "score": 0.1696
+            "keyword": "samvardhana motherson",
+            "score": 0.1865
         },
         {
-            "keyword": "wiring india",
-            "score": 0.1592
+            "keyword": "samvardhana",
+            "score": 0.1865
         },
         {
-            "keyword": "sumi wiring",
-            "score": 0.1592
+            "keyword": "international",
+            "score": 0.1865
         },
         {
             "keyword": "story",
-            "score": 0.1592
+            "score": 0.1798
+        },
+        {
+            "keyword": "sumi wiring",
+            "score": 0.1798
+        },
+        {
+            "keyword": "wiring india",
+            "score": 0.1798
+        },
+        {
+            "keyword": "participate",
+            "score": 0.1703
         },
         {
             "keyword": "equity",
-            "score": 0.1546
+            "score": 0.1703
         },
         {
             "keyword": "motherson sumi",
-            "score": 0.1464
+            "score": 0.1584
+        },
+        {
+            "keyword": "sumi",
+            "score": 0.1584
         }
     ]
 }

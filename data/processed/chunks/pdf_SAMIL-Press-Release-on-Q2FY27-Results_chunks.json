@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:31.991353"
+        "chunked_at": "2026-12-28T13:22:57.033091"
     },
     "chunks": [
         {
@@ -24,67 +24,67 @@
                 "title": "SAMIL-Press-Release-on-Q2FY27-Results",
                 "keywords": [
                     {
-                        "keyword": "second quarter",
-                        "score": 0.1994
+                        "keyword": "end september",
+                        "score": 0.2044
                     },
                     {
-                        "keyword": "end september",
-                        "score": 0.1994
+                        "keyword": "second quarter",
+                        "score": 0.2044
                     },
                     {
                         "keyword": "quarter half",
-                        "score": 0.1994
+                        "score": 0.2044
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1967
-                    },
-                    {
-                        "keyword": "second",
-                        "score": 0.1786
+                        "score": 0.1981
                     },
                     {
                         "keyword": "half",
-                        "score": 0.1778
+                        "score": 0.1842
+                    },
+                    {
+                        "keyword": "second",
+                        "score": 0.1838
                     },
                     {
                         "keyword": "half year",
-                        "score": 0.1707
-                    },
-                    {
-                        "keyword": "phone",
-                        "score": 0.1639
+                        "score": 0.176
                     },
                     {
                         "keyword": "september",
-                        "score": 0.1639
+                        "score": 0.1692
                     },
                     {
-                        "keyword": "limited",
-                        "score": 0.1356
-                    },
-                    {
-                        "keyword": "company",
-                        "score": 0.1339
+                        "keyword": "phone",
+                        "score": 0.1632
                     },
                     {
                         "keyword": "rs",
-                        "score": 0.1315
+                        "score": 0.136
                     },
                     {
-                        "keyword": "international limited",
-                        "score": 0.123
+                        "keyword": "company",
+                        "score": 0.1285
+                    },
+                    {
+                        "keyword": "limited",
+                        "score": 0.1267
+                    },
+                    {
+                        "keyword": "year end",
+                        "score": 0.1238
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1207
+                        "score": 0.121
                     },
                     {
-                        "keyword": "india",
-                        "score": 0.1201
+                        "keyword": "consolidated",
+                        "score": 0.1204
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.676796"
+                "processed_at": "2026-12-28T13:22:36.886240"
             }
         },
         {
@@ -100,67 +100,67 @@
                 "title": "SAMIL-Press-Release-on-Q2FY27-Results",
                 "keywords": [
                     {
-                        "keyword": "second quarter",
-                        "score": 0.1994
+                        "keyword": "end september",
+                        "score": 0.2044
                     },
                     {
-                        "keyword": "end september",
-                        "score": 0.1994
+                        "keyword": "second quarter",
+                        "score": 0.2044
                     },
                     {
                         "keyword": "quarter half",
-                        "score": 0.1994
+                        "score": 0.2044
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1967
-                    },
-                    {
-                        "keyword": "second",
-                        "score": 0.1786
+                        "score": 0.1981
                     },
                     {
                         "keyword": "half",
-                        "score": 0.1778
+                        "score": 0.1842
+                    },
+                    {
+                        "keyword": "second",
+                        "score": 0.1838
                     },
                     {
                         "keyword": "half year",
-                        "score": 0.1707
-                    },
-                    {
-                        "keyword": "phone",
-                        "score": 0.1639
+                        "score": 0.176
                     },
                     {
                         "keyword": "september",
-                        "score": 0.1639
+                        "score": 0.1692
                     },
                     {
-                        "keyword": "limited",
-                        "score": 0.1356
-                    },
-                    {
-                        "keyword": "company",
-                        "score": 0.1339
+                        "keyword": "phone",
+                        "score": 0.1632
                     },
                     {
                         "keyword": "rs",
-                        "score": 0.1315
+                        "score": 0.136
                     },
                     {
-                        "keyword": "international limited",
-                        "score": 0.123
+                        "keyword": "company",
+                        "score": 0.1285
+                    },
+                    {
+                        "keyword": "limited",
+                        "score": 0.1267
+                    },
+                    {
+                        "keyword": "year end",
+                        "score": 0.1238
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1207
+                        "score": 0.121
                     },
                     {
-                        "keyword": "india",
-                        "score": 0.1201
+                        "keyword": "consolidated",
+                        "score": 0.1204
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.676796"
+                "processed_at": "2026-12-28T13:22:36.886240"
             }
         },
         {
@@ -176,67 +176,67 @@
                 "title": "SAMIL-Press-Release-on-Q2FY27-Results",
                 "keywords": [
                     {
-                        "keyword": "second quarter",
-                        "score": 0.1994
+                        "keyword": "end september",
+                        "score": 0.2044
                     },
                     {
-                        "keyword": "end september",
-                        "score": 0.1994
+                        "keyword": "second quarter",
+                        "score": 0.2044
                     },
                     {
                         "keyword": "quarter half",
-                        "score": 0.1994
+                        "score": 0.2044
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1967
-                    },
-                    {
-                        "keyword": "second",
-                        "score": 0.1786
+                        "score": 0.1981
                     },
                     {
                         "keyword": "half",
-                        "score": 0.1778
+                        "score": 0.1842
+                    },
+                    {
+                        "keyword": "second",
+                        "score": 0.1838
                     },
                     {
                         "keyword": "half year",
-                        "score": 0.1707
-                    },
-                    {
-                        "keyword": "phone",
-                        "score": 0.1639
+                        "score": 0.176
                     },
                     {
                         "keyword": "september",
-                        "score": 0.1639
+                        "score": 0.1692
                     },
                     {
-                        "keyword": "limited",
-                        "score": 0.1356
-                    },
-                    {
-                        "keyword": "company",
-                        "score": 0.1339
+                        "keyword": "phone",
+                        "score": 0.1632
                     },
                     {
                         "keyword": "rs",
-                        "score": 0.1315
+                        "score": 0.136
                     },
                     {
-                        "keyword": "international limited",
-                        "score": 0.123
+                        "keyword": "company",
+                        "score": 0.1285
+                    },
+                    {
+                        "keyword": "limited",
+                        "score": 0.1267
+                    },
+                    {
+                        "keyword": "year end",
+                        "score": 0.1238
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1207
+                        "score": 0.121
                     },
                     {
-                        "keyword": "india",
-                        "score": 0.1201
+                        "keyword": "consolidated",
+                        "score": 0.1204
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.676796"
+                "processed_at": "2026-12-28T13:22:36.886240"
             }
         },
         {
@@ -252,67 +252,67 @@
                 "title": "SAMIL-Press-Release-on-Q2FY27-Results",
                 "keywords": [
                     {
-                        "keyword": "second quarter",
-                        "score": 0.1994
+                        "keyword": "end september",
+                        "score": 0.2044
                     },
                     {
-                        "keyword": "end september",
-                        "score": 0.1994
+                        "keyword": "second quarter",
+                        "score": 0.2044
                     },
                     {
                         "keyword": "quarter half",
-                        "score": 0.1994
+                        "score": 0.2044
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1967
-                    },
-                    {
-                        "keyword": "second",
-                        "score": 0.1786
+                        "score": 0.1981
                     },
                     {
                         "keyword": "half",
-                        "score": 0.1778
+                        "score": 0.1842
+                    },
+                    {
+                        "keyword": "second",
+                        "score": 0.1838
                     },
                     {
                         "keyword": "half year",
-                        "score": 0.1707
-                    },
-                    {
-                        "keyword": "phone",
-                        "score": 0.1639
+                        "score": 0.176
                     },
                     {
                         "keyword": "september",
-                        "score": 0.1639
+                        "score": 0.1692
                     },
                     {
-                        "keyword": "limited",
-                        "score": 0.1356
-                    },
-                    {
-                        "keyword": "company",
-                        "score": 0.1339
+                        "keyword": "phone",
+                        "score": 0.1632
                     },
                     {
                         "keyword": "rs",
-                        "score": 0.1315
+                        "score": 0.136
                     },
                     {
-                        "keyword": "international limited",
-                        "score": 0.123
+                        "keyword": "company",
+                        "score": 0.1285
+                    },
+                    {
+                        "keyword": "limited",
+                        "score": 0.1267
+                    },
+                    {
+                        "keyword": "year end",
+                        "score": 0.1238
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1207
+                        "score": 0.121
                     },
                     {
-                        "keyword": "india",
-                        "score": 0.1201
+                        "keyword": "consolidated",
+                        "score": 0.1204
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.676796"
+                "processed_at": "2026-12-28T13:22:36.886240"
             }
         },
         {
@@ -328,67 +328,67 @@
                 "title": "SAMIL-Press-Release-on-Q2FY27-Results",
                 "keywords": [
                     {
-                        "keyword": "second quarter",
-                        "score": 0.1994
+                        "keyword": "end september",
+                        "score": 0.2044
                     },
                     {
-                        "keyword": "end september",
-                        "score": 0.1994
+                        "keyword": "second quarter",
+                        "score": 0.2044
                     },
                     {
                         "keyword": "quarter half",
-                        "score": 0.1994
+                        "score": 0.2044
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1967
-                    },
-                    {
-                        "keyword": "second",
-                        "score": 0.1786
+                        "score": 0.1981
                     },
                     {
                         "keyword": "half",
-                        "score": 0.1778
+                        "score": 0.1842
+                    },
+                    {
+                        "keyword": "second",
+                        "score": 0.1838
                     },
                     {
                         "keyword": "half year",
-                        "score": 0.1707
-                    },
-                    {
-                        "keyword": "phone",
-                        "score": 0.1639
+                        "score": 0.176
                     },
                     {
                         "keyword": "september",
-                        "score": 0.1639
+                        "score": 0.1692
                     },
                     {
-                        "keyword": "limited",
-                        "score": 0.1356
-                    },
-                    {
-                        "keyword": "company",
-                        "score": 0.1339
+                        "keyword": "phone",
+                        "score": 0.1632
                     },
                     {
                         "keyword": "rs",
-                        "score": 0.1315
+                        "score": 0.136
                     },
                     {
-                        "keyword": "international limited",
-                        "score": 0.123
+                        "keyword": "company",
+                        "score": 0.1285
+                    },
+                    {
+                        "keyword": "limited",
+                        "score": 0.1267
+                    },
+                    {
+                        "keyword": "year end",
+                        "score": 0.1238
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1207
+                        "score": 0.121
                     },
                     {
-                        "keyword": "india",
-                        "score": 0.1201
+                        "keyword": "consolidated",
+                        "score": 0.1204
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.676796"
+                "processed_at": "2026-12-28T13:22:36.886240"
             }
         },
         {
@@ -404,67 +404,67 @@
                 "title": "SAMIL-Press-Release-on-Q2FY27-Results",
                 "keywords": [
                     {
-                        "keyword": "second quarter",
-                        "score": 0.1994
+                        "keyword": "end september",
+                        "score": 0.2044
                     },
                     {
-                        "keyword": "end september",
-                        "score": 0.1994
+                        "keyword": "second quarter",
+                        "score": 0.2044
                     },
                     {
                         "keyword": "quarter half",
-                        "score": 0.1994
+                        "score": 0.2044
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1967
-                    },
-                    {
-                        "keyword": "second",
-                        "score": 0.1786
+                        "score": 0.1981
                     },
                     {
                         "keyword": "half",
-                        "score": 0.1778
+                        "score": 0.1842
+                    },
+                    {
+                        "keyword": "second",
+                        "score": 0.1838
                     },
                     {
                         "keyword": "half year",
-                        "score": 0.1707
-                    },
-                    {
-                        "keyword": "phone",
-                        "score": 0.1639
+                        "score": 0.176
                     },
                     {
                         "keyword": "september",
-                        "score": 0.1639
+                        "score": 0.1692
                     },
                     {
-                        "keyword": "limited",
-                        "score": 0.1356
-                    },
-                    {
-                        "keyword": "company",
-                        "score": 0.1339
+                        "keyword": "phone",
+                        "score": 0.1632
                     },
                     {
                         "keyword": "rs",
-                        "score": 0.1315
+                        "score": 0.136
                     },
                     {
-                        "keyword": "international limited",
-                        "score": 0.123
+                        "keyword": "company",
+                        "score": 0.1285
+                    },
+                    {
+                        "keyword": "limited",
+                        "score": 0.1267
+                    },
+                    {
+                        "keyword": "year end",
+                        "score": 0.1238
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1207
+                        "score": 0.121
                     },
                     {
-                        "keyword": "india",
-                        "score": 0.1201
+                        "keyword": "consolidated",
+                        "score": 0.1204
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.676796"
+                "processed_at": "2026-12-28T13:22:36.886240"
             }
         }
     ]

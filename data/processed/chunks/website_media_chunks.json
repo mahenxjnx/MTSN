@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:34.673467"
+        "chunked_at": "2026-12-28T13:22:59.403606"
     },
     "chunks": [
         {
@@ -25,19 +25,19 @@
                 "keywords": [
                     {
                         "keyword": "video",
-                        "score": 0.389
+                        "score": 0.3786
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.2537
+                        "score": 0.2447
                     },
                     {
                         "keyword": "group",
-                        "score": 0.2246
+                        "score": 0.209
                     },
                     {
                         "keyword": "motherson group",
-                        "score": 0.2166
+                        "score": 0.2026
                     },
                     {
                         "keyword": "find",
@@ -45,46 +45,46 @@
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1735
+                        "score": 0.1763
                     },
                     {
                         "keyword": "relevant information",
-                        "score": 0.1578
+                        "score": 0.1581
                     },
                     {
-                        "keyword": "provider customer",
-                        "score": 0.1487
+                        "keyword": "marcom",
+                        "score": 0.1493
                     },
                     {
                         "keyword": "group update",
-                        "score": 0.1487
+                        "score": 0.1493
+                    },
+                    {
+                        "keyword": "provider customer",
+                        "score": 0.1421
                     },
                     {
                         "keyword": "lead",
-                        "score": 0.142
+                        "score": 0.1391
                     },
                     {
-                        "keyword": "relations",
-                        "score": 0.1413
+                        "keyword": "product quality",
+                        "score": 0.1361
                     },
                     {
-                        "keyword": "customer globe",
-                        "score": 0.1351
-                    },
-                    {
-                        "keyword": "found",
-                        "score": 0.1351
-                    },
-                    {
-                        "keyword": "query",
-                        "score": 0.1297
+                        "keyword": "service system",
+                        "score": 0.1361
                     },
                     {
                         "keyword": "communications",
-                        "score": 0.1297
+                        "score": 0.1308
+                    },
+                    {
+                        "keyword": "diverse industry",
+                        "score": 0.1308
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.791756"
+                "processed_at": "2026-12-28T13:21:55.378179"
             }
         }
     ]

@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:35.426985"
+        "chunked_at": "2026-12-28T13:23:00.106356"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -557,66 +557,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -633,66 +633,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -709,66 +709,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -785,66 +785,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -861,66 +861,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -937,66 +937,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -1013,66 +1013,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -1089,66 +1089,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -1165,66 +1165,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -1241,66 +1241,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -1317,66 +1317,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -1393,66 +1393,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -1469,66 +1469,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -1545,66 +1545,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         },
         {
@@ -1621,66 +1621,66 @@
                 "keywords": [
                     {
                         "keyword": "datum",
-                        "score": 0.5245
+                        "score": 0.5149
                     },
                     {
                         "keyword": "personal datum",
-                        "score": 0.2889
-                    },
-                    {
-                        "keyword": "processing",
-                        "score": 0.2074
+                        "score": 0.2715
                     },
                     {
                         "keyword": "gdpr",
-                        "score": 0.1986
+                        "score": 0.2115
                     },
                     {
-                        "keyword": "personal",
-                        "score": 0.1927
+                        "keyword": "processing",
+                        "score": 0.2104
                     },
                     {
                         "keyword": "cookie",
-                        "score": 0.1892
-                    },
-                    {
-                        "keyword": "website",
-                        "score": 0.1819
+                        "score": 0.2021
                     },
                     {
                         "keyword": "newsletter",
-                        "score": 0.1805
+                        "score": 0.1923
+                    },
+                    {
+                        "keyword": "personal",
+                        "score": 0.1864
+                    },
+                    {
+                        "keyword": "website",
+                        "score": 0.1736
                     },
                     {
                         "keyword": "google",
-                        "score": 0.1399
+                        "score": 0.1494
                     },
                     {
                         "keyword": "data",
-                        "score": 0.1366
-                    },
-                    {
-                        "keyword": "processing personal",
-                        "score": 0.1264
+                        "score": 0.1356
                     },
                     {
                         "keyword": "art",
-                        "score": 0.123
+                        "score": 0.133
                     },
                     {
                         "keyword": "use",
-                        "score": 0.1225
-                    },
-                    {
-                        "keyword": "legal",
-                        "score": 0.1168
+                        "score": 0.1247
                     },
                     {
                         "keyword": "ip",
-                        "score": 0.1152
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "processing personal",
+                        "score": 0.123
+                    },
+                    {
+                        "keyword": "light gdpr",
+                        "score": 0.1154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.483625"
+                "processed_at": "2026-12-28T13:21:57.726986"
             }
         }
     ]

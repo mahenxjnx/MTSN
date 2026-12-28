@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.706204"
+        "chunked_at": "2026-12-28T13:22:58.713104"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "policy pdf",
-                        "score": 0.5358
+                        "score": 0.535
                     },
                     {
                         "keyword": "pdf",
-                        "score": 0.4567
+                        "score": 0.4635
                     },
                     {
                         "keyword": "pdf kb",
-                        "score": 0.4004
+                        "score": 0.4047
                     },
                     {
                         "keyword": "kb",
-                        "score": 0.4004
+                        "score": 0.4047
                     },
                     {
                         "keyword": "policy",
-                        "score": 0.2577
-                    },
-                    {
-                        "keyword": "pdf mb",
-                        "score": 0.0993
+                        "score": 0.2252
                     },
                     {
                         "keyword": "mb",
-                        "score": 0.0993
+                        "score": 0.1007
+                    },
+                    {
+                        "keyword": "pdf mb",
+                        "score": 0.1007
                     },
                     {
                         "keyword": "code conduct",
-                        "score": 0.0873
+                        "score": 0.0755
                     },
                     {
                         "keyword": "conduct",
-                        "score": 0.073
+                        "score": 0.0661
                     },
                     {
                         "keyword": "code",
-                        "score": 0.0571
+                        "score": 0.0532
                     },
                     {
                         "keyword": "anti",
-                        "score": 0.044
+                        "score": 0.0417
                     },
                     {
-                        "keyword": "legal",
-                        "score": 0.0381
-                    },
-                    {
-                        "keyword": "statement",
-                        "score": 0.0365
-                    },
-                    {
-                        "keyword": "laundering",
+                        "keyword": "diversity policy",
                         "score": 0.0349
                     },
                     {
-                        "keyword": "practices policy",
+                        "keyword": "prevention harassment",
+                        "score": 0.0349
+                    },
+                    {
+                        "keyword": "terrorism framework",
+                        "score": 0.0349
+                    },
+                    {
+                        "keyword": "usage workplace",
                         "score": 0.0349
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.930284"
+                "processed_at": "2026-12-28T13:21:52.424931"
             }
         }
     ]

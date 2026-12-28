@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.209139"
+        "chunked_at": "2026-12-28T13:22:58.406802"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "division",
-                        "score": 0.4794
+                        "score": 0.4966
                     },
                     {
                         "keyword": "supply",
-                        "score": 0.1876
+                        "score": 0.1881
                     },
                     {
                         "keyword": "industry",
-                        "score": 0.1684
+                        "score": 0.1699
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1585
+                        "score": 0.1609
                     },
                     {
                         "keyword": "division motherson",
-                        "score": 0.1421
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1365
+                        "score": 0.1433
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1327
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "solution",
+                        "score": 0.1356
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1296
+                        "score": 0.1325
                     },
                     {
                         "keyword": "business",
-                        "score": 0.1252
+                        "score": 0.1194
                     },
                     {
                         "keyword": "service",
-                        "score": 0.1197
-                    },
-                    {
-                        "keyword": "system",
-                        "score": 0.1144
-                    },
-                    {
-                        "keyword": "spectrum",
-                        "score": 0.1111
+                        "score": 0.1157
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.1101
+                        "score": 0.1136
                     },
                     {
-                        "keyword": "group",
-                        "score": 0.1077
+                        "keyword": "spectrum",
+                        "score": 0.1118
                     },
                     {
-                        "keyword": "product range",
-                        "score": 0.1066
+                        "keyword": "system",
+                        "score": 0.1111
+                    },
+                    {
+                        "keyword": "automotive industry",
+                        "score": 0.1038
+                    },
+                    {
+                        "keyword": "oem",
+                        "score": 0.1038
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:31.697602"
+                "processed_at": "2026-12-28T13:21:48.038108"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "division",
-                        "score": 0.4794
+                        "score": 0.4966
                     },
                     {
                         "keyword": "supply",
-                        "score": 0.1876
+                        "score": 0.1881
                     },
                     {
                         "keyword": "industry",
-                        "score": 0.1684
+                        "score": 0.1699
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1585
+                        "score": 0.1609
                     },
                     {
                         "keyword": "division motherson",
-                        "score": 0.1421
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1365
+                        "score": 0.1433
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1327
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "solution",
+                        "score": 0.1356
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1296
+                        "score": 0.1325
                     },
                     {
                         "keyword": "business",
-                        "score": 0.1252
+                        "score": 0.1194
                     },
                     {
                         "keyword": "service",
-                        "score": 0.1197
-                    },
-                    {
-                        "keyword": "system",
-                        "score": 0.1144
-                    },
-                    {
-                        "keyword": "spectrum",
-                        "score": 0.1111
+                        "score": 0.1157
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.1101
+                        "score": 0.1136
                     },
                     {
-                        "keyword": "group",
-                        "score": 0.1077
+                        "keyword": "spectrum",
+                        "score": 0.1118
                     },
                     {
-                        "keyword": "product range",
-                        "score": 0.1066
+                        "keyword": "system",
+                        "score": 0.1111
+                    },
+                    {
+                        "keyword": "automotive industry",
+                        "score": 0.1038
+                    },
+                    {
+                        "keyword": "oem",
+                        "score": 0.1038
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:31.697602"
+                "processed_at": "2026-12-28T13:21:48.038108"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "division",
-                        "score": 0.4794
+                        "score": 0.4966
                     },
                     {
                         "keyword": "supply",
-                        "score": 0.1876
+                        "score": 0.1881
                     },
                     {
                         "keyword": "industry",
-                        "score": 0.1684
+                        "score": 0.1699
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1585
+                        "score": 0.1609
                     },
                     {
                         "keyword": "division motherson",
-                        "score": 0.1421
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1365
+                        "score": 0.1433
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1327
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "solution",
+                        "score": 0.1356
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1296
+                        "score": 0.1325
                     },
                     {
                         "keyword": "business",
-                        "score": 0.1252
+                        "score": 0.1194
                     },
                     {
                         "keyword": "service",
-                        "score": 0.1197
-                    },
-                    {
-                        "keyword": "system",
-                        "score": 0.1144
-                    },
-                    {
-                        "keyword": "spectrum",
-                        "score": 0.1111
+                        "score": 0.1157
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.1101
+                        "score": 0.1136
                     },
                     {
-                        "keyword": "group",
-                        "score": 0.1077
+                        "keyword": "spectrum",
+                        "score": 0.1118
                     },
                     {
-                        "keyword": "product range",
-                        "score": 0.1066
+                        "keyword": "system",
+                        "score": 0.1111
+                    },
+                    {
+                        "keyword": "automotive industry",
+                        "score": 0.1038
+                    },
+                    {
+                        "keyword": "oem",
+                        "score": 0.1038
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:31.697602"
+                "processed_at": "2026-12-28T13:21:48.038108"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "division",
-                        "score": 0.4794
+                        "score": 0.4966
                     },
                     {
                         "keyword": "supply",
-                        "score": 0.1876
+                        "score": 0.1881
                     },
                     {
                         "keyword": "industry",
-                        "score": 0.1684
+                        "score": 0.1699
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1585
+                        "score": 0.1609
                     },
                     {
                         "keyword": "division motherson",
-                        "score": 0.1421
-                    },
-                    {
-                        "keyword": "solution",
-                        "score": 0.1365
+                        "score": 0.1433
                     },
                     {
                         "keyword": "automotive",
-                        "score": 0.1327
+                        "score": 0.1359
+                    },
+                    {
+                        "keyword": "solution",
+                        "score": 0.1356
                     },
                     {
                         "keyword": "module",
-                        "score": 0.1296
+                        "score": 0.1325
                     },
                     {
                         "keyword": "business",
-                        "score": 0.1252
+                        "score": 0.1194
                     },
                     {
                         "keyword": "service",
-                        "score": 0.1197
-                    },
-                    {
-                        "keyword": "system",
-                        "score": 0.1144
-                    },
-                    {
-                        "keyword": "spectrum",
-                        "score": 0.1111
+                        "score": 0.1157
                     },
                     {
                         "keyword": "vehicle",
-                        "score": 0.1101
+                        "score": 0.1136
                     },
                     {
-                        "keyword": "group",
-                        "score": 0.1077
+                        "keyword": "spectrum",
+                        "score": 0.1118
                     },
                     {
-                        "keyword": "product range",
-                        "score": 0.1066
+                        "keyword": "system",
+                        "score": 0.1111
+                    },
+                    {
+                        "keyword": "automotive industry",
+                        "score": 0.1038
+                    },
+                    {
+                        "keyword": "oem",
+                        "score": 0.1038
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:31.697602"
+                "processed_at": "2026-12-28T13:21:48.038108"
             }
         }
     ]

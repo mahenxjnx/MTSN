@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:34.744320"
+        "chunked_at": "2026-12-28T13:22:59.463906"
     },
     "chunks": [
         {
@@ -24,67 +24,67 @@
                 "title": "Be part of something bigger",
                 "keywords": [
                     {
-                        "keyword": "people",
-                        "score": 0.2585
+                        "keyword": "achieve extraordinary",
+                        "score": 0.2567
                     },
                     {
-                        "keyword": "achieve extraordinary",
-                        "score": 0.2522
+                        "keyword": "people",
+                        "score": 0.256
                     },
                     {
                         "keyword": "extraordinary thing",
-                        "score": 0.2104
+                        "score": 0.2154
                     },
                     {
                         "keyword": "thing",
-                        "score": 0.2085
+                        "score": 0.2151
                     },
                     {
                         "keyword": "extraordinary",
-                        "score": 0.193
-                    },
-                    {
-                        "keyword": "team",
-                        "score": 0.1811
-                    },
-                    {
-                        "keyword": "build",
-                        "score": 0.1809
+                        "score": 0.1982
                     },
                     {
                         "keyword": "challenge",
-                        "score": 0.1795
+                        "score": 0.1793
+                    },
+                    {
+                        "keyword": "team",
+                        "score": 0.1793
+                    },
+                    {
+                        "keyword": "build",
+                        "score": 0.1792
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1762
-                    },
-                    {
-                        "keyword": "trust",
-                        "score": 0.1614
+                        "score": 0.173
                     },
                     {
                         "keyword": "engineer",
-                        "score": 0.1608
+                        "score": 0.165
+                    },
+                    {
+                        "keyword": "trust",
+                        "score": 0.1619
                     },
                     {
                         "keyword": "achieve",
-                        "score": 0.1435
+                        "score": 0.1458
                     },
                     {
                         "keyword": "last",
-                        "score": 0.1328
+                        "score": 0.1357
                     },
                     {
                         "keyword": "big",
-                        "score": 0.1328
+                        "score": 0.1357
                     },
                     {
                         "keyword": "stand",
-                        "score": 0.1309
+                        "score": 0.1355
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.411125"
+                "processed_at": "2026-12-28T13:21:55.891270"
             }
         },
         {
@@ -100,67 +100,67 @@
                 "title": "Be part of something bigger",
                 "keywords": [
                     {
-                        "keyword": "people",
-                        "score": 0.2585
+                        "keyword": "achieve extraordinary",
+                        "score": 0.2567
                     },
                     {
-                        "keyword": "achieve extraordinary",
-                        "score": 0.2522
+                        "keyword": "people",
+                        "score": 0.256
                     },
                     {
                         "keyword": "extraordinary thing",
-                        "score": 0.2104
+                        "score": 0.2154
                     },
                     {
                         "keyword": "thing",
-                        "score": 0.2085
+                        "score": 0.2151
                     },
                     {
                         "keyword": "extraordinary",
-                        "score": 0.193
-                    },
-                    {
-                        "keyword": "team",
-                        "score": 0.1811
-                    },
-                    {
-                        "keyword": "build",
-                        "score": 0.1809
+                        "score": 0.1982
                     },
                     {
                         "keyword": "challenge",
-                        "score": 0.1795
+                        "score": 0.1793
+                    },
+                    {
+                        "keyword": "team",
+                        "score": 0.1793
+                    },
+                    {
+                        "keyword": "build",
+                        "score": 0.1792
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1762
-                    },
-                    {
-                        "keyword": "trust",
-                        "score": 0.1614
+                        "score": 0.173
                     },
                     {
                         "keyword": "engineer",
-                        "score": 0.1608
+                        "score": 0.165
+                    },
+                    {
+                        "keyword": "trust",
+                        "score": 0.1619
                     },
                     {
                         "keyword": "achieve",
-                        "score": 0.1435
+                        "score": 0.1458
                     },
                     {
                         "keyword": "last",
-                        "score": 0.1328
+                        "score": 0.1357
                     },
                     {
                         "keyword": "big",
-                        "score": 0.1328
+                        "score": 0.1357
                     },
                     {
                         "keyword": "stand",
-                        "score": 0.1309
+                        "score": 0.1355
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.411125"
+                "processed_at": "2026-12-28T13:21:55.891270"
             }
         },
         {
@@ -176,67 +176,67 @@
                 "title": "Be part of something bigger",
                 "keywords": [
                     {
-                        "keyword": "people",
-                        "score": 0.2585
+                        "keyword": "achieve extraordinary",
+                        "score": 0.2567
                     },
                     {
-                        "keyword": "achieve extraordinary",
-                        "score": 0.2522
+                        "keyword": "people",
+                        "score": 0.256
                     },
                     {
                         "keyword": "extraordinary thing",
-                        "score": 0.2104
+                        "score": 0.2154
                     },
                     {
                         "keyword": "thing",
-                        "score": 0.2085
+                        "score": 0.2151
                     },
                     {
                         "keyword": "extraordinary",
-                        "score": 0.193
-                    },
-                    {
-                        "keyword": "team",
-                        "score": 0.1811
-                    },
-                    {
-                        "keyword": "build",
-                        "score": 0.1809
+                        "score": 0.1982
                     },
                     {
                         "keyword": "challenge",
-                        "score": 0.1795
+                        "score": 0.1793
+                    },
+                    {
+                        "keyword": "team",
+                        "score": 0.1793
+                    },
+                    {
+                        "keyword": "build",
+                        "score": 0.1792
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1762
-                    },
-                    {
-                        "keyword": "trust",
-                        "score": 0.1614
+                        "score": 0.173
                     },
                     {
                         "keyword": "engineer",
-                        "score": 0.1608
+                        "score": 0.165
+                    },
+                    {
+                        "keyword": "trust",
+                        "score": 0.1619
                     },
                     {
                         "keyword": "achieve",
-                        "score": 0.1435
+                        "score": 0.1458
                     },
                     {
                         "keyword": "last",
-                        "score": 0.1328
+                        "score": 0.1357
                     },
                     {
                         "keyword": "big",
-                        "score": 0.1328
+                        "score": 0.1357
                     },
                     {
                         "keyword": "stand",
-                        "score": 0.1309
+                        "score": 0.1355
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.411125"
+                "processed_at": "2026-12-28T13:21:55.891270"
             }
         },
         {
@@ -252,67 +252,67 @@
                 "title": "Be part of something bigger",
                 "keywords": [
                     {
-                        "keyword": "people",
-                        "score": 0.2585
+                        "keyword": "achieve extraordinary",
+                        "score": 0.2567
                     },
                     {
-                        "keyword": "achieve extraordinary",
-                        "score": 0.2522
+                        "keyword": "people",
+                        "score": 0.256
                     },
                     {
                         "keyword": "extraordinary thing",
-                        "score": 0.2104
+                        "score": 0.2154
                     },
                     {
                         "keyword": "thing",
-                        "score": 0.2085
+                        "score": 0.2151
                     },
                     {
                         "keyword": "extraordinary",
-                        "score": 0.193
-                    },
-                    {
-                        "keyword": "team",
-                        "score": 0.1811
-                    },
-                    {
-                        "keyword": "build",
-                        "score": 0.1809
+                        "score": 0.1982
                     },
                     {
                         "keyword": "challenge",
-                        "score": 0.1795
+                        "score": 0.1793
+                    },
+                    {
+                        "keyword": "team",
+                        "score": 0.1793
+                    },
+                    {
+                        "keyword": "build",
+                        "score": 0.1792
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1762
-                    },
-                    {
-                        "keyword": "trust",
-                        "score": 0.1614
+                        "score": 0.173
                     },
                     {
                         "keyword": "engineer",
-                        "score": 0.1608
+                        "score": 0.165
+                    },
+                    {
+                        "keyword": "trust",
+                        "score": 0.1619
                     },
                     {
                         "keyword": "achieve",
-                        "score": 0.1435
+                        "score": 0.1458
                     },
                     {
                         "keyword": "last",
-                        "score": 0.1328
+                        "score": 0.1357
                     },
                     {
                         "keyword": "big",
-                        "score": 0.1328
+                        "score": 0.1357
                     },
                     {
                         "keyword": "stand",
-                        "score": 0.1309
+                        "score": 0.1355
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.411125"
+                "processed_at": "2026-12-28T13:21:55.891270"
             }
         },
         {
@@ -328,67 +328,67 @@
                 "title": "Be part of something bigger",
                 "keywords": [
                     {
-                        "keyword": "people",
-                        "score": 0.2585
+                        "keyword": "achieve extraordinary",
+                        "score": 0.2567
                     },
                     {
-                        "keyword": "achieve extraordinary",
-                        "score": 0.2522
+                        "keyword": "people",
+                        "score": 0.256
                     },
                     {
                         "keyword": "extraordinary thing",
-                        "score": 0.2104
+                        "score": 0.2154
                     },
                     {
                         "keyword": "thing",
-                        "score": 0.2085
+                        "score": 0.2151
                     },
                     {
                         "keyword": "extraordinary",
-                        "score": 0.193
-                    },
-                    {
-                        "keyword": "team",
-                        "score": 0.1811
-                    },
-                    {
-                        "keyword": "build",
-                        "score": 0.1809
+                        "score": 0.1982
                     },
                     {
                         "keyword": "challenge",
-                        "score": 0.1795
+                        "score": 0.1793
+                    },
+                    {
+                        "keyword": "team",
+                        "score": 0.1793
+                    },
+                    {
+                        "keyword": "build",
+                        "score": 0.1792
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1762
-                    },
-                    {
-                        "keyword": "trust",
-                        "score": 0.1614
+                        "score": 0.173
                     },
                     {
                         "keyword": "engineer",
-                        "score": 0.1608
+                        "score": 0.165
+                    },
+                    {
+                        "keyword": "trust",
+                        "score": 0.1619
                     },
                     {
                         "keyword": "achieve",
-                        "score": 0.1435
+                        "score": 0.1458
                     },
                     {
                         "keyword": "last",
-                        "score": 0.1328
+                        "score": 0.1357
                     },
                     {
                         "keyword": "big",
-                        "score": 0.1328
+                        "score": 0.1357
                     },
                     {
                         "keyword": "stand",
-                        "score": 0.1309
+                        "score": 0.1355
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.411125"
+                "processed_at": "2026-12-28T13:21:55.891270"
             }
         }
     ]

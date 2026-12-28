@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:35.461737"
+        "chunked_at": "2026-12-28T13:23:00.142376"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "design",
-                        "score": 0.2594
+                        "score": 0.2613
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.2079
+                        "score": 0.2179
                     },
                     {
                         "keyword": "design engineering",
-                        "score": 0.2
+                        "score": 0.2052
                     },
                     {
                         "keyword": "manufacturing assembly",
-                        "score": 0.1949
+                        "score": 0.2003
                     },
                     {
                         "keyword": "logistic",
-                        "score": 0.1776
+                        "score": 0.1833
                     },
                     {
                         "keyword": "assembly",
-                        "score": 0.1648
-                    },
-                    {
-                        "keyword": "innovation",
-                        "score": 0.1634
+                        "score": 0.1733
                     },
                     {
                         "keyword": "assembly logistic",
-                        "score": 0.1583
+                        "score": 0.1621
                     },
                     {
-                        "keyword": "end",
-                        "score": 0.1514
-                    },
-                    {
-                        "keyword": "value",
-                        "score": 0.1475
+                        "keyword": "innovation",
+                        "score": 0.1578
                     },
                     {
                         "keyword": "engineering manufacturing",
-                        "score": 0.1462
+                        "score": 0.1502
                     },
                     {
-                        "keyword": "customer",
-                        "score": 0.14
+                        "keyword": "end",
+                        "score": 0.15
+                    },
+                    {
+                        "keyword": "value",
+                        "score": 0.146
                     },
                     {
                         "keyword": "evolve",
-                        "score": 0.1362
+                        "score": 0.1375
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.1371
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1328
+                        "score": 0.133
                     },
                     {
-                        "keyword": "worldwide",
-                        "score": 0.1276
+                        "keyword": "precision",
+                        "score": 0.1271
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.972788"
+                "processed_at": "2026-12-28T13:21:58.186692"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "design",
-                        "score": 0.2594
+                        "score": 0.2613
                     },
                     {
                         "keyword": "engineering",
-                        "score": 0.2079
+                        "score": 0.2179
                     },
                     {
                         "keyword": "design engineering",
-                        "score": 0.2
+                        "score": 0.2052
                     },
                     {
                         "keyword": "manufacturing assembly",
-                        "score": 0.1949
+                        "score": 0.2003
                     },
                     {
                         "keyword": "logistic",
-                        "score": 0.1776
+                        "score": 0.1833
                     },
                     {
                         "keyword": "assembly",
-                        "score": 0.1648
-                    },
-                    {
-                        "keyword": "innovation",
-                        "score": 0.1634
+                        "score": 0.1733
                     },
                     {
                         "keyword": "assembly logistic",
-                        "score": 0.1583
+                        "score": 0.1621
                     },
                     {
-                        "keyword": "end",
-                        "score": 0.1514
-                    },
-                    {
-                        "keyword": "value",
-                        "score": 0.1475
+                        "keyword": "innovation",
+                        "score": 0.1578
                     },
                     {
                         "keyword": "engineering manufacturing",
-                        "score": 0.1462
+                        "score": 0.1502
                     },
                     {
-                        "keyword": "customer",
-                        "score": 0.14
+                        "keyword": "end",
+                        "score": 0.15
+                    },
+                    {
+                        "keyword": "value",
+                        "score": 0.146
                     },
                     {
                         "keyword": "evolve",
-                        "score": 0.1362
+                        "score": 0.1375
+                    },
+                    {
+                        "keyword": "customer",
+                        "score": 0.1371
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1328
+                        "score": 0.133
                     },
                     {
-                        "keyword": "worldwide",
-                        "score": 0.1276
+                        "keyword": "precision",
+                        "score": 0.1271
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:41.972788"
+                "processed_at": "2026-12-28T13:21:58.186692"
             }
         }
     ]

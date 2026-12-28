@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.862177"
+        "chunked_at": "2026-12-28T13:22:58.854195"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "water",
-                        "score": 0.3277
+                        "score": 0.3244
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.2763
+                        "score": 0.2722
                     },
                     {
                         "keyword": "reduce",
-                        "score": 0.1771
+                        "score": 0.1832
                     },
                     {
                         "keyword": "waste",
-                        "score": 0.1767
+                        "score": 0.1713
                     },
                     {
                         "keyword": "site",
-                        "score": 0.1611
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1567
+                        "score": 0.1669
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.1474
+                        "score": 0.1504
                     },
                     {
-                        "keyword": "emission",
-                        "score": 0.1282
+                        "keyword": "environmental",
+                        "score": 0.1485
                     },
                     {
                         "keyword": "operation",
-                        "score": 0.126
+                        "score": 0.1281
                     },
                     {
-                        "keyword": "protect",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "carbon",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "impact",
-                        "score": 0.1223
-                    },
-                    {
-                        "keyword": "zero",
-                        "score": 0.1206
+                        "keyword": "emission",
+                        "score": 0.127
                     },
                     {
                         "keyword": "recyclable",
-                        "score": 0.1189
+                        "score": 0.1249
+                    },
+                    {
+                        "keyword": "carbon",
+                        "score": 0.1246
+                    },
+                    {
+                        "keyword": "impact",
+                        "score": 0.1209
                     },
                     {
                         "keyword": "energy",
-                        "score": 0.1157
+                        "score": 0.1199
+                    },
+                    {
+                        "keyword": "zero",
+                        "score": 0.1155
+                    },
+                    {
+                        "keyword": "protect",
+                        "score": 0.1128
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:36.774602"
+                "processed_at": "2026-12-28T13:21:53.285493"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "water",
-                        "score": 0.3277
+                        "score": 0.3244
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.2763
+                        "score": 0.2722
                     },
                     {
                         "keyword": "reduce",
-                        "score": 0.1771
+                        "score": 0.1832
                     },
                     {
                         "keyword": "waste",
-                        "score": 0.1767
+                        "score": 0.1713
                     },
                     {
                         "keyword": "site",
-                        "score": 0.1611
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1567
+                        "score": 0.1669
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.1474
+                        "score": 0.1504
                     },
                     {
-                        "keyword": "emission",
-                        "score": 0.1282
+                        "keyword": "environmental",
+                        "score": 0.1485
                     },
                     {
                         "keyword": "operation",
-                        "score": 0.126
+                        "score": 0.1281
                     },
                     {
-                        "keyword": "protect",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "carbon",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "impact",
-                        "score": 0.1223
-                    },
-                    {
-                        "keyword": "zero",
-                        "score": 0.1206
+                        "keyword": "emission",
+                        "score": 0.127
                     },
                     {
                         "keyword": "recyclable",
-                        "score": 0.1189
+                        "score": 0.1249
+                    },
+                    {
+                        "keyword": "carbon",
+                        "score": 0.1246
+                    },
+                    {
+                        "keyword": "impact",
+                        "score": 0.1209
                     },
                     {
                         "keyword": "energy",
-                        "score": 0.1157
+                        "score": 0.1199
+                    },
+                    {
+                        "keyword": "zero",
+                        "score": 0.1155
+                    },
+                    {
+                        "keyword": "protect",
+                        "score": 0.1128
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:36.774602"
+                "processed_at": "2026-12-28T13:21:53.285493"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "water",
-                        "score": 0.3277
+                        "score": 0.3244
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.2763
+                        "score": 0.2722
                     },
                     {
                         "keyword": "reduce",
-                        "score": 0.1771
+                        "score": 0.1832
                     },
                     {
                         "keyword": "waste",
-                        "score": 0.1767
+                        "score": 0.1713
                     },
                     {
                         "keyword": "site",
-                        "score": 0.1611
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1567
+                        "score": 0.1669
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.1474
+                        "score": 0.1504
                     },
                     {
-                        "keyword": "emission",
-                        "score": 0.1282
+                        "keyword": "environmental",
+                        "score": 0.1485
                     },
                     {
                         "keyword": "operation",
-                        "score": 0.126
+                        "score": 0.1281
                     },
                     {
-                        "keyword": "protect",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "carbon",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "impact",
-                        "score": 0.1223
-                    },
-                    {
-                        "keyword": "zero",
-                        "score": 0.1206
+                        "keyword": "emission",
+                        "score": 0.127
                     },
                     {
                         "keyword": "recyclable",
-                        "score": 0.1189
+                        "score": 0.1249
+                    },
+                    {
+                        "keyword": "carbon",
+                        "score": 0.1246
+                    },
+                    {
+                        "keyword": "impact",
+                        "score": 0.1209
                     },
                     {
                         "keyword": "energy",
-                        "score": 0.1157
+                        "score": 0.1199
+                    },
+                    {
+                        "keyword": "zero",
+                        "score": 0.1155
+                    },
+                    {
+                        "keyword": "protect",
+                        "score": 0.1128
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:36.774602"
+                "processed_at": "2026-12-28T13:21:53.285493"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "water",
-                        "score": 0.3277
+                        "score": 0.3244
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.2763
+                        "score": 0.2722
                     },
                     {
                         "keyword": "reduce",
-                        "score": 0.1771
+                        "score": 0.1832
                     },
                     {
                         "keyword": "waste",
-                        "score": 0.1767
+                        "score": 0.1713
                     },
                     {
                         "keyword": "site",
-                        "score": 0.1611
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1567
+                        "score": 0.1669
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.1474
+                        "score": 0.1504
                     },
                     {
-                        "keyword": "emission",
-                        "score": 0.1282
+                        "keyword": "environmental",
+                        "score": 0.1485
                     },
                     {
                         "keyword": "operation",
-                        "score": 0.126
+                        "score": 0.1281
                     },
                     {
-                        "keyword": "protect",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "carbon",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "impact",
-                        "score": 0.1223
-                    },
-                    {
-                        "keyword": "zero",
-                        "score": 0.1206
+                        "keyword": "emission",
+                        "score": 0.127
                     },
                     {
                         "keyword": "recyclable",
-                        "score": 0.1189
+                        "score": 0.1249
+                    },
+                    {
+                        "keyword": "carbon",
+                        "score": 0.1246
+                    },
+                    {
+                        "keyword": "impact",
+                        "score": 0.1209
                     },
                     {
                         "keyword": "energy",
-                        "score": 0.1157
+                        "score": 0.1199
+                    },
+                    {
+                        "keyword": "zero",
+                        "score": 0.1155
+                    },
+                    {
+                        "keyword": "protect",
+                        "score": 0.1128
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:36.774602"
+                "processed_at": "2026-12-28T13:21:53.285493"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "water",
-                        "score": 0.3277
+                        "score": 0.3244
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.2763
+                        "score": 0.2722
                     },
                     {
                         "keyword": "reduce",
-                        "score": 0.1771
+                        "score": 0.1832
                     },
                     {
                         "keyword": "waste",
-                        "score": 0.1767
+                        "score": 0.1713
                     },
                     {
                         "keyword": "site",
-                        "score": 0.1611
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1567
+                        "score": 0.1669
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.1474
+                        "score": 0.1504
                     },
                     {
-                        "keyword": "emission",
-                        "score": 0.1282
+                        "keyword": "environmental",
+                        "score": 0.1485
                     },
                     {
                         "keyword": "operation",
-                        "score": 0.126
+                        "score": 0.1281
                     },
                     {
-                        "keyword": "protect",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "carbon",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "impact",
-                        "score": 0.1223
-                    },
-                    {
-                        "keyword": "zero",
-                        "score": 0.1206
+                        "keyword": "emission",
+                        "score": 0.127
                     },
                     {
                         "keyword": "recyclable",
-                        "score": 0.1189
+                        "score": 0.1249
+                    },
+                    {
+                        "keyword": "carbon",
+                        "score": 0.1246
+                    },
+                    {
+                        "keyword": "impact",
+                        "score": 0.1209
                     },
                     {
                         "keyword": "energy",
-                        "score": 0.1157
+                        "score": 0.1199
+                    },
+                    {
+                        "keyword": "zero",
+                        "score": 0.1155
+                    },
+                    {
+                        "keyword": "protect",
+                        "score": 0.1128
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:36.774602"
+                "processed_at": "2026-12-28T13:21:53.285493"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "water",
-                        "score": 0.3277
+                        "score": 0.3244
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.2763
+                        "score": 0.2722
                     },
                     {
                         "keyword": "reduce",
-                        "score": 0.1771
+                        "score": 0.1832
                     },
                     {
                         "keyword": "waste",
-                        "score": 0.1767
+                        "score": 0.1713
                     },
                     {
                         "keyword": "site",
-                        "score": 0.1611
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1567
+                        "score": 0.1669
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.1474
+                        "score": 0.1504
                     },
                     {
-                        "keyword": "emission",
-                        "score": 0.1282
+                        "keyword": "environmental",
+                        "score": 0.1485
                     },
                     {
                         "keyword": "operation",
-                        "score": 0.126
+                        "score": 0.1281
                     },
                     {
-                        "keyword": "protect",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "carbon",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "impact",
-                        "score": 0.1223
-                    },
-                    {
-                        "keyword": "zero",
-                        "score": 0.1206
+                        "keyword": "emission",
+                        "score": 0.127
                     },
                     {
                         "keyword": "recyclable",
-                        "score": 0.1189
+                        "score": 0.1249
+                    },
+                    {
+                        "keyword": "carbon",
+                        "score": 0.1246
+                    },
+                    {
+                        "keyword": "impact",
+                        "score": 0.1209
                     },
                     {
                         "keyword": "energy",
-                        "score": 0.1157
+                        "score": 0.1199
+                    },
+                    {
+                        "keyword": "zero",
+                        "score": 0.1155
+                    },
+                    {
+                        "keyword": "protect",
+                        "score": 0.1128
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:36.774602"
+                "processed_at": "2026-12-28T13:21:53.285493"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "water",
-                        "score": 0.3277
+                        "score": 0.3244
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.2763
+                        "score": 0.2722
                     },
                     {
                         "keyword": "reduce",
-                        "score": 0.1771
+                        "score": 0.1832
                     },
                     {
                         "keyword": "waste",
-                        "score": 0.1767
+                        "score": 0.1713
                     },
                     {
                         "keyword": "site",
-                        "score": 0.1611
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1567
+                        "score": 0.1669
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.1474
+                        "score": 0.1504
                     },
                     {
-                        "keyword": "emission",
-                        "score": 0.1282
+                        "keyword": "environmental",
+                        "score": 0.1485
                     },
                     {
                         "keyword": "operation",
-                        "score": 0.126
+                        "score": 0.1281
                     },
                     {
-                        "keyword": "protect",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "carbon",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "impact",
-                        "score": 0.1223
-                    },
-                    {
-                        "keyword": "zero",
-                        "score": 0.1206
+                        "keyword": "emission",
+                        "score": 0.127
                     },
                     {
                         "keyword": "recyclable",
-                        "score": 0.1189
+                        "score": 0.1249
+                    },
+                    {
+                        "keyword": "carbon",
+                        "score": 0.1246
+                    },
+                    {
+                        "keyword": "impact",
+                        "score": 0.1209
                     },
                     {
                         "keyword": "energy",
-                        "score": 0.1157
+                        "score": 0.1199
+                    },
+                    {
+                        "keyword": "zero",
+                        "score": 0.1155
+                    },
+                    {
+                        "keyword": "protect",
+                        "score": 0.1128
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:36.774602"
+                "processed_at": "2026-12-28T13:21:53.285493"
             }
         },
         {
@@ -557,66 +557,66 @@
                 "keywords": [
                     {
                         "keyword": "water",
-                        "score": 0.3277
+                        "score": 0.3244
                     },
                     {
                         "keyword": "biodiversity",
-                        "score": 0.2763
+                        "score": 0.2722
                     },
                     {
                         "keyword": "reduce",
-                        "score": 0.1771
+                        "score": 0.1832
                     },
                     {
                         "keyword": "waste",
-                        "score": 0.1767
+                        "score": 0.1713
                     },
                     {
                         "keyword": "site",
-                        "score": 0.1611
-                    },
-                    {
-                        "keyword": "environmental",
-                        "score": 0.1567
+                        "score": 0.1669
                     },
                     {
                         "keyword": "sustainability",
-                        "score": 0.1474
+                        "score": 0.1504
                     },
                     {
-                        "keyword": "emission",
-                        "score": 0.1282
+                        "keyword": "environmental",
+                        "score": 0.1485
                     },
                     {
                         "keyword": "operation",
-                        "score": 0.126
+                        "score": 0.1281
                     },
                     {
-                        "keyword": "protect",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "carbon",
-                        "score": 0.1244
-                    },
-                    {
-                        "keyword": "impact",
-                        "score": 0.1223
-                    },
-                    {
-                        "keyword": "zero",
-                        "score": 0.1206
+                        "keyword": "emission",
+                        "score": 0.127
                     },
                     {
                         "keyword": "recyclable",
-                        "score": 0.1189
+                        "score": 0.1249
+                    },
+                    {
+                        "keyword": "carbon",
+                        "score": 0.1246
+                    },
+                    {
+                        "keyword": "impact",
+                        "score": 0.1209
                     },
                     {
                         "keyword": "energy",
-                        "score": 0.1157
+                        "score": 0.1199
+                    },
+                    {
+                        "keyword": "zero",
+                        "score": 0.1155
+                    },
+                    {
+                        "keyword": "protect",
+                        "score": 0.1128
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:36.774602"
+                "processed_at": "2026-12-28T13:21:53.285493"
             }
         }
     ]

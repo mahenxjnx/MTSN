@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:32.130749"
+        "chunked_at": "2026-12-28T13:22:57.248806"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -557,66 +557,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -633,66 +633,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -709,66 +709,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -785,66 +785,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -861,66 +861,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -937,66 +937,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1013,66 +1013,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1089,66 +1089,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1165,66 +1165,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1241,66 +1241,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1317,66 +1317,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1393,66 +1393,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1469,66 +1469,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1545,66 +1545,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1621,66 +1621,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1697,66 +1697,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1773,66 +1773,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1849,66 +1849,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -1925,66 +1925,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         },
         {
@@ -2001,66 +2001,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2776
+                        "score": 0.2858
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2366
+                        "score": 0.2409
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2204
+                        "score": 0.2254
                     },
                     {
                         "keyword": "crore",
-                        "score": 0.2112
-                    },
-                    {
-                        "keyword": "page",
-                        "score": 0.1593
+                        "score": 0.2094
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1442
+                        "score": 0.146
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1398
+                        "score": 0.1445
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1434
                     },
                     {
                         "keyword": "margin",
-                        "score": 0.1382
+                        "score": 0.1409
                     },
                     {
                         "keyword": "debt",
-                        "score": 0.1378
+                        "score": 0.1409
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.1234
+                        "score": 0.1257
                     },
                     {
                         "keyword": "vehicles",
-                        "score": 0.1185
+                        "score": 0.1208
                     },
                     {
                         "keyword": "figure",
-                        "score": 0.1102
+                        "score": 0.1127
                     },
                     {
                         "keyword": "capex",
-                        "score": 0.1086
+                        "score": 0.1107
                     },
                     {
                         "keyword": "capacity expansion",
-                        "score": 0.1081
+                        "score": 0.1095
                     },
                     {
                         "keyword": "quarter",
-                        "score": 0.1067
+                        "score": 0.1061
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:17.056287"
+                "processed_at": "2026-12-28T13:22:38.171556"
             }
         }
     ]

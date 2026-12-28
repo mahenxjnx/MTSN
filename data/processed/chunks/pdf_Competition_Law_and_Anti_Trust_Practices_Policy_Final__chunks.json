@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:31.080458"
+        "chunked_at": "2026-12-28T13:22:55.692672"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -557,66 +557,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -633,66 +633,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -709,66 +709,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -785,66 +785,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -861,66 +861,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -937,66 +937,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         },
         {
@@ -1013,66 +1013,66 @@
                 "keywords": [
                     {
                         "keyword": "competitor",
-                        "score": 0.5205
+                        "score": 0.5423
                     },
                     {
                         "keyword": "competition",
-                        "score": 0.3458
+                        "score": 0.349
                     },
                     {
                         "keyword": "competition law",
-                        "score": 0.3
+                        "score": 0.2959
                     },
                     {
                         "keyword": "law",
-                        "score": 0.2247
+                        "score": 0.2033
                     },
                     {
                         "keyword": "antitrust",
-                        "score": 0.1962
+                        "score": 0.1935
                     },
                     {
                         "keyword": "law antitrust",
-                        "score": 0.1735
+                        "score": 0.1808
                     },
                     {
                         "keyword": "antitrust practices",
-                        "score": 0.1611
+                        "score": 0.1679
                     },
                     {
                         "keyword": "price",
-                        "score": 0.15
+                        "score": 0.1489
                     },
                     {
                         "keyword": "practices",
-                        "score": 0.1447
-                    },
-                    {
-                        "keyword": "information",
-                        "score": 0.1279
+                        "score": 0.1452
                     },
                     {
                         "keyword": "page competition",
-                        "score": 0.1224
+                        "score": 0.1271
                     },
                     {
-                        "keyword": "policy",
-                        "score": 0.1221
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1211
+                        "keyword": "information",
+                        "score": 0.1257
                     },
                     {
                         "keyword": "practices policy",
-                        "score": 0.1115
+                        "score": 0.1162
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.113
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.111
                     },
                     {
                         "keyword": "sensitive",
-                        "score": 0.1005
+                        "score": 0.0992
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.165922"
+                "processed_at": "2026-12-28T13:22:08.393623"
             }
         }
     ]

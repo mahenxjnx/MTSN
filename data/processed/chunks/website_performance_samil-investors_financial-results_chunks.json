@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:34.939719"
+        "chunked_at": "2026-12-28T13:22:59.644565"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "pdf",
-                        "score": 0.3772
+                        "score": 0.3811
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.3085
-                    },
-                    {
-                        "keyword": "pdf kb",
-                        "score": 0.2793
+                        "score": 0.312
                     },
                     {
                         "keyword": "kb",
-                        "score": 0.2793
+                        "score": 0.281
                     },
                     {
-                        "keyword": "results pdf",
-                        "score": 0.2402
+                        "keyword": "pdf kb",
+                        "score": 0.281
                     },
                     {
                         "keyword": "result pdf",
-                        "score": 0.2402
+                        "score": 0.2405
+                    },
+                    {
+                        "keyword": "results pdf",
+                        "score": 0.2405
                     },
                     {
                         "keyword": "results",
-                        "score": 0.2304
-                    },
-                    {
-                        "keyword": "samil unaudited",
-                        "score": 0.1699
+                        "score": 0.2337
                     },
                     {
                         "keyword": "press release",
-                        "score": 0.1683
+                        "score": 0.1709
                     },
                     {
                         "keyword": "presentation",
-                        "score": 0.1683
+                        "score": 0.1709
                     },
                     {
-                        "keyword": "result",
-                        "score": 0.1638
-                    },
-                    {
-                        "keyword": "samil press",
-                        "score": 0.1602
-                    },
-                    {
-                        "keyword": "presentation result",
-                        "score": 0.1602
-                    },
-                    {
-                        "keyword": "samil presentation",
-                        "score": 0.1602
+                        "keyword": "samil unaudited",
+                        "score": 0.1698
                     },
                     {
                         "keyword": "release results",
-                        "score": 0.1602
+                        "score": 0.1603
+                    },
+                    {
+                        "keyword": "samil press",
+                        "score": 0.1603
+                    },
+                    {
+                        "keyword": "presentation result",
+                        "score": 0.1603
+                    },
+                    {
+                        "keyword": "samil presentation",
+                        "score": 0.1603
+                    },
+                    {
+                        "keyword": "result",
+                        "score": 0.154
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:40.221839"
+                "processed_at": "2026-12-28T13:21:56.732177"
             }
         }
     ]

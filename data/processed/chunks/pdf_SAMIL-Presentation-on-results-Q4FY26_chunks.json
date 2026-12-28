@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:31.814531"
+        "chunked_at": "2026-12-28T13:22:56.780564"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -557,66 +557,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -633,66 +633,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -709,66 +709,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -785,66 +785,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -861,66 +861,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -937,66 +937,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1013,66 +1013,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1089,66 +1089,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1165,66 +1165,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1241,66 +1241,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1317,66 +1317,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1393,66 +1393,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1469,66 +1469,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1545,66 +1545,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1621,66 +1621,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1697,66 +1697,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1773,66 +1773,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1849,66 +1849,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -1925,66 +1925,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2001,66 +2001,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2077,66 +2077,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2153,66 +2153,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2229,66 +2229,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2305,66 +2305,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2381,66 +2381,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2457,66 +2457,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2533,66 +2533,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2609,66 +2609,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2685,66 +2685,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2761,66 +2761,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2837,66 +2837,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2913,66 +2913,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -2989,66 +2989,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -3065,66 +3065,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -3141,66 +3141,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         },
         {
@@ -3217,66 +3217,66 @@
                 "keywords": [
                     {
                         "keyword": "revenue",
-                        "score": 0.2888
+                        "score": 0.2969
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.2427
-                    },
-                    {
-                        "keyword": "crore",
-                        "score": 0.2291
+                        "score": 0.2468
                     },
                     {
                         "keyword": "ebitda",
-                        "score": 0.2229
+                        "score": 0.2277
                     },
                     {
-                        "keyword": "growth yoy",
-                        "score": 0.1701
+                        "keyword": "crore",
+                        "score": 0.2268
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1697
+                        "score": 0.1751
                     },
                     {
-                        "keyword": "page",
-                        "score": 0.1419
+                        "keyword": "growth yoy",
+                        "score": 0.172
                     },
                     {
                         "keyword": "fy",
-                        "score": 0.1265
+                        "score": 0.1288
+                    },
+                    {
+                        "keyword": "page",
+                        "score": 0.1276
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.1261
-                    },
-                    {
-                        "keyword": "business",
-                        "score": 0.125
+                        "score": 0.1247
                     },
                     {
                         "keyword": "figure crore",
-                        "score": 0.1215
+                        "score": 0.1229
+                    },
+                    {
+                        "keyword": "business",
+                        "score": 0.1205
                     },
                     {
                         "keyword": "fy fy",
-                        "score": 0.1131
+                        "score": 0.1141
                     },
                     {
                         "keyword": "equity",
-                        "score": 0.1073
+                        "score": 0.1071
                     },
                     {
                         "keyword": "revenue ebitda",
-                        "score": 0.104
+                        "score": 0.1058
                     },
                     {
-                        "keyword": "debt",
-                        "score": 0.0929
+                        "keyword": "figure",
+                        "score": 0.0949
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:15.169664"
+                "processed_at": "2026-12-28T13:22:36.396062"
             }
         }
     ]

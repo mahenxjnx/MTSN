@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.604719"
+        "chunked_at": "2026-12-28T13:22:58.579106"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "roce",
-                        "score": 0.3038
+                        "score": 0.3064
                     },
                     {
                         "keyword": "net sale",
-                        "score": 0.2745
+                        "score": 0.2761
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.2552
+                        "score": 0.2616
                     },
                     {
                         "keyword": "usd",
-                        "score": 0.2544
+                        "score": 0.2598
                     },
                     {
                         "keyword": "billion",
-                        "score": 0.2371
+                        "score": 0.2417
                     },
                     {
                         "keyword": "consolidated net",
-                        "score": 0.2323
+                        "score": 0.2343
                     },
                     {
                         "keyword": "sale",
-                        "score": 0.2195
+                        "score": 0.2174
                     },
                     {
                         "keyword": "target",
-                        "score": 0.1805
+                        "score": 0.1685
                     },
                     {
                         "keyword": "dividend payout",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "payout ratio",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "large customer",
-                        "score": 0.1568
-                    },
-                    {
-                        "keyword": "billion sale",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "sale outside",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "roce dividend",
-                        "score": 0.1568
+                        "score": 0.1578
+                    },
+                    {
+                        "keyword": "billion sale",
+                        "score": 0.1578
                     },
                     {
                         "keyword": "net",
-                        "score": 0.1568
+                        "score": 0.1545
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.397477"
+                "processed_at": "2026-12-28T13:21:51.912457"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "roce",
-                        "score": 0.3038
+                        "score": 0.3064
                     },
                     {
                         "keyword": "net sale",
-                        "score": 0.2745
+                        "score": 0.2761
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.2552
+                        "score": 0.2616
                     },
                     {
                         "keyword": "usd",
-                        "score": 0.2544
+                        "score": 0.2598
                     },
                     {
                         "keyword": "billion",
-                        "score": 0.2371
+                        "score": 0.2417
                     },
                     {
                         "keyword": "consolidated net",
-                        "score": 0.2323
+                        "score": 0.2343
                     },
                     {
                         "keyword": "sale",
-                        "score": 0.2195
+                        "score": 0.2174
                     },
                     {
                         "keyword": "target",
-                        "score": 0.1805
+                        "score": 0.1685
                     },
                     {
                         "keyword": "dividend payout",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "payout ratio",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "large customer",
-                        "score": 0.1568
-                    },
-                    {
-                        "keyword": "billion sale",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "sale outside",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "roce dividend",
-                        "score": 0.1568
+                        "score": 0.1578
+                    },
+                    {
+                        "keyword": "billion sale",
+                        "score": 0.1578
                     },
                     {
                         "keyword": "net",
-                        "score": 0.1568
+                        "score": 0.1545
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.397477"
+                "processed_at": "2026-12-28T13:21:51.912457"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "roce",
-                        "score": 0.3038
+                        "score": 0.3064
                     },
                     {
                         "keyword": "net sale",
-                        "score": 0.2745
+                        "score": 0.2761
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.2552
+                        "score": 0.2616
                     },
                     {
                         "keyword": "usd",
-                        "score": 0.2544
+                        "score": 0.2598
                     },
                     {
                         "keyword": "billion",
-                        "score": 0.2371
+                        "score": 0.2417
                     },
                     {
                         "keyword": "consolidated net",
-                        "score": 0.2323
+                        "score": 0.2343
                     },
                     {
                         "keyword": "sale",
-                        "score": 0.2195
+                        "score": 0.2174
                     },
                     {
                         "keyword": "target",
-                        "score": 0.1805
+                        "score": 0.1685
                     },
                     {
                         "keyword": "dividend payout",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "payout ratio",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "large customer",
-                        "score": 0.1568
-                    },
-                    {
-                        "keyword": "billion sale",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "sale outside",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "roce dividend",
-                        "score": 0.1568
+                        "score": 0.1578
+                    },
+                    {
+                        "keyword": "billion sale",
+                        "score": 0.1578
                     },
                     {
                         "keyword": "net",
-                        "score": 0.1568
+                        "score": 0.1545
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.397477"
+                "processed_at": "2026-12-28T13:21:51.912457"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "roce",
-                        "score": 0.3038
+                        "score": 0.3064
                     },
                     {
                         "keyword": "net sale",
-                        "score": 0.2745
+                        "score": 0.2761
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.2552
+                        "score": 0.2616
                     },
                     {
                         "keyword": "usd",
-                        "score": 0.2544
+                        "score": 0.2598
                     },
                     {
                         "keyword": "billion",
-                        "score": 0.2371
+                        "score": 0.2417
                     },
                     {
                         "keyword": "consolidated net",
-                        "score": 0.2323
+                        "score": 0.2343
                     },
                     {
                         "keyword": "sale",
-                        "score": 0.2195
+                        "score": 0.2174
                     },
                     {
                         "keyword": "target",
-                        "score": 0.1805
+                        "score": 0.1685
                     },
                     {
                         "keyword": "dividend payout",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "payout ratio",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "large customer",
-                        "score": 0.1568
-                    },
-                    {
-                        "keyword": "billion sale",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "sale outside",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "roce dividend",
-                        "score": 0.1568
+                        "score": 0.1578
+                    },
+                    {
+                        "keyword": "billion sale",
+                        "score": 0.1578
                     },
                     {
                         "keyword": "net",
-                        "score": 0.1568
+                        "score": 0.1545
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.397477"
+                "processed_at": "2026-12-28T13:21:51.912457"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "roce",
-                        "score": 0.3038
+                        "score": 0.3064
                     },
                     {
                         "keyword": "net sale",
-                        "score": 0.2745
+                        "score": 0.2761
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.2552
+                        "score": 0.2616
                     },
                     {
                         "keyword": "usd",
-                        "score": 0.2544
+                        "score": 0.2598
                     },
                     {
                         "keyword": "billion",
-                        "score": 0.2371
+                        "score": 0.2417
                     },
                     {
                         "keyword": "consolidated net",
-                        "score": 0.2323
+                        "score": 0.2343
                     },
                     {
                         "keyword": "sale",
-                        "score": 0.2195
+                        "score": 0.2174
                     },
                     {
                         "keyword": "target",
-                        "score": 0.1805
+                        "score": 0.1685
                     },
                     {
                         "keyword": "dividend payout",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "payout ratio",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "large customer",
-                        "score": 0.1568
-                    },
-                    {
-                        "keyword": "billion sale",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "sale outside",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "roce dividend",
-                        "score": 0.1568
+                        "score": 0.1578
+                    },
+                    {
+                        "keyword": "billion sale",
+                        "score": 0.1578
                     },
                     {
                         "keyword": "net",
-                        "score": 0.1568
+                        "score": 0.1545
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.397477"
+                "processed_at": "2026-12-28T13:21:51.912457"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "roce",
-                        "score": 0.3038
+                        "score": 0.3064
                     },
                     {
                         "keyword": "net sale",
-                        "score": 0.2745
+                        "score": 0.2761
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.2552
+                        "score": 0.2616
                     },
                     {
                         "keyword": "usd",
-                        "score": 0.2544
+                        "score": 0.2598
                     },
                     {
                         "keyword": "billion",
-                        "score": 0.2371
+                        "score": 0.2417
                     },
                     {
                         "keyword": "consolidated net",
-                        "score": 0.2323
+                        "score": 0.2343
                     },
                     {
                         "keyword": "sale",
-                        "score": 0.2195
+                        "score": 0.2174
                     },
                     {
                         "keyword": "target",
-                        "score": 0.1805
+                        "score": 0.1685
                     },
                     {
                         "keyword": "dividend payout",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "payout ratio",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "large customer",
-                        "score": 0.1568
-                    },
-                    {
-                        "keyword": "billion sale",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "sale outside",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "roce dividend",
-                        "score": 0.1568
+                        "score": 0.1578
+                    },
+                    {
+                        "keyword": "billion sale",
+                        "score": 0.1578
                     },
                     {
                         "keyword": "net",
-                        "score": 0.1568
+                        "score": 0.1545
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.397477"
+                "processed_at": "2026-12-28T13:21:51.912457"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "roce",
-                        "score": 0.3038
+                        "score": 0.3064
                     },
                     {
                         "keyword": "net sale",
-                        "score": 0.2745
+                        "score": 0.2761
                     },
                     {
                         "keyword": "consolidated",
-                        "score": 0.2552
+                        "score": 0.2616
                     },
                     {
                         "keyword": "usd",
-                        "score": 0.2544
+                        "score": 0.2598
                     },
                     {
                         "keyword": "billion",
-                        "score": 0.2371
+                        "score": 0.2417
                     },
                     {
                         "keyword": "consolidated net",
-                        "score": 0.2323
+                        "score": 0.2343
                     },
                     {
                         "keyword": "sale",
-                        "score": 0.2195
+                        "score": 0.2174
                     },
                     {
                         "keyword": "target",
-                        "score": 0.1805
+                        "score": 0.1685
                     },
                     {
                         "keyword": "dividend payout",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "payout ratio",
-                        "score": 0.1608
+                        "score": 0.1622
                     },
                     {
                         "keyword": "large customer",
-                        "score": 0.1568
-                    },
-                    {
-                        "keyword": "billion sale",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "sale outside",
-                        "score": 0.1568
+                        "score": 0.1578
                     },
                     {
                         "keyword": "roce dividend",
-                        "score": 0.1568
+                        "score": 0.1578
+                    },
+                    {
+                        "keyword": "billion sale",
+                        "score": 0.1578
                     },
                     {
                         "keyword": "net",
-                        "score": 0.1568
+                        "score": 0.1545
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:35.397477"
+                "processed_at": "2026-12-28T13:21:51.912457"
             }
         }
     ]

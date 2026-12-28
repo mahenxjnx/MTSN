@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motherson IQ</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f6f3;--card:#fff;--text:#17181a;--mute:#62656b;--line:#dcdcd6;--accent:#c8102e}
+@media (prefers-color-scheme:dark){:root{--bg:#111214;--card:#1a1c1f;--text:#ececea;--mute:#9a9da3;--line:#2d3035;--accent:#ff5a6e}}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:48px 20px}
+h1{margin:0 0 20px}h1 span{color:var(--accent)}
+form{display:flex;gap:8px;flex-wrap:wrap}
+input,select,button{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text)}
+input{flex:1;min-width:200px}button{border-color:var(--accent);cursor:pointer}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:14px;overflow-wrap:anywhere}
+small,#status{color:var(--mute)}a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<h1>Motherson <span>IQ</span></h1>
+<form id="f">
+<input id="q" placeholder="Search Motherson pages and reports" aria-label="Question" required minlength="2" maxlength="300">
+<button>Search</button>
+</form>
+<p id="status" aria-live="polite"></p>
+<div id="out"></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, text) => { const e = document.createElement(tag); e.textContent = text; return e; };
+$("f").onsubmit = async event => {
+  event.preventDefault();
+  $("status").textContent = "Searching…";
+  $("out").replaceChildren();
+  try {
+    const res = await fetch("/api/search?" + new URLSearchParams({q: $("q").value}));
+    if (!res.ok) throw new Error(res.status);
+    const {answer, results, chart, pages, photos} = await res.json();
+    $("status").textContent = results.length ? results.length + " results" : "No results";
+    const reply = el("article", answer);
+    reply.style.whiteSpace = "pre-wrap";
+    $("out").append(reply);
+    for (const c of window.Chart ? chart || [] : []) {
+      const box = el("article", ""), canvas = el("canvas", "");
+      box.append(canvas); $("out").append(box);
+      new Chart(canvas, {type: c.type === "line" ? "line" : "bar",
+        data: {labels: c.labels,
+          datasets: c.series.map(x => ({label: x.name, data: x.values}))},
+        options: {plugins: {title: {display: true, text: c.title}}}});
+    }
+    for (const p of photos || []) {
+      const fig = el("article", ""), img = el("img", "");
+      img.src = p.src;
+      img.alt = p.alt;
+      img.style.maxWidth = "100%";
+      fig.append(img, el("br", ""), el("small", p.alt));
+      $("out").append(fig);
+    }
+    for (const p of pages || []) {
+      const fig = el("article", ""), img = el("img", "");
+      img.src = "/page?" + new URLSearchParams(p);
+      img.alt = p.file + " page " + p.page;
+      img.style.maxWidth = "100%";
+      fig.append(img, el("small", p.file.replace(".txt", "") + ", page " + p.page));
+      $("out").append(fig);
+    }
+    for (const [i, r] of results.entries()) {
+      const m = r.metadata, card = el("article", "");
+      const title = el(m.source_url ? "a" : "strong", "[S" + (i + 1) + "] " + (m.title || m.source_file));
+      if (m.source_url) { title.href = m.source_url; title.target = "_blank"; title.rel = "noopener"; }
+      const long = r.text.length > 420;
+      const body = el("p", long ? r.text.slice(0, 420) + "…" : r.text);
+      card.append(title, el("br", ""), el("small", m.source_type + " · score " + r.similarity_score), body);
+      if (long) {
+        const more = el("button", "Show more");
+        more.onclick = () => { body.textContent = r.text; more.remove(); };
+        card.append(more);
+      }
+      $("out").append(card);
+    }
+  } catch (error) {
+    $("status").textContent = "Search failed: " + error.message;
+  }
+};
+</script>
+</body>
+</html>

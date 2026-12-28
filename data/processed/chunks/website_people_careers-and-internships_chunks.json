@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:34.707064"
+        "chunked_at": "2026-12-28T13:22:59.442377"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "extraordinary",
-                        "score": 0.2047
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.2002
+                        "score": 0.2137
                     },
                     {
                         "keyword": "motherson way",
-                        "score": 0.1971
+                        "score": 0.2061
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1999
                     },
                     {
                         "keyword": "value",
-                        "score": 0.194
-                    },
-                    {
-                        "keyword": "culture",
-                        "score": 0.1843
-                    },
-                    {
-                        "keyword": "sustainability",
-                        "score": 0.1791
-                    },
-                    {
-                        "keyword": "family",
-                        "score": 0.1787
+                        "score": 0.1972
                     },
                     {
                         "keyword": "achieve extraordinary",
-                        "score": 0.1783
+                        "score": 0.1845
                     },
                     {
-                        "keyword": "career opportunity",
-                        "score": 0.1565
+                        "keyword": "family",
+                        "score": 0.1825
                     },
                     {
-                        "keyword": "big",
-                        "score": 0.1565
+                        "keyword": "culture",
+                        "score": 0.1825
+                    },
+                    {
+                        "keyword": "sustainability",
+                        "score": 0.1808
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1546
+                        "score": 0.1636
+                    },
+                    {
+                        "keyword": "big",
+                        "score": 0.1626
+                    },
+                    {
+                        "keyword": "career opportunity",
+                        "score": 0.1548
                     },
                     {
                         "keyword": "way",
-                        "score": 0.1493
-                    },
-                    {
-                        "keyword": "working",
-                        "score": 0.1487
+                        "score": 0.1405
                     },
                     {
                         "keyword": "common",
-                        "score": 0.1269
+                        "score": 0.1329
                     },
                     {
-                        "keyword": "collective",
-                        "score": 0.1228
+                        "keyword": "working",
+                        "score": 0.1251
+                    },
+                    {
+                        "keyword": "career",
+                        "score": 0.1251
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.489131"
+                "processed_at": "2026-12-28T13:21:55.986132"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "extraordinary",
-                        "score": 0.2047
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.2002
+                        "score": 0.2137
                     },
                     {
                         "keyword": "motherson way",
-                        "score": 0.1971
+                        "score": 0.2061
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.1999
                     },
                     {
                         "keyword": "value",
-                        "score": 0.194
-                    },
-                    {
-                        "keyword": "culture",
-                        "score": 0.1843
-                    },
-                    {
-                        "keyword": "sustainability",
-                        "score": 0.1791
-                    },
-                    {
-                        "keyword": "family",
-                        "score": 0.1787
+                        "score": 0.1972
                     },
                     {
                         "keyword": "achieve extraordinary",
-                        "score": 0.1783
+                        "score": 0.1845
                     },
                     {
-                        "keyword": "career opportunity",
-                        "score": 0.1565
+                        "keyword": "family",
+                        "score": 0.1825
                     },
                     {
-                        "keyword": "big",
-                        "score": 0.1565
+                        "keyword": "culture",
+                        "score": 0.1825
+                    },
+                    {
+                        "keyword": "sustainability",
+                        "score": 0.1808
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1546
+                        "score": 0.1636
+                    },
+                    {
+                        "keyword": "big",
+                        "score": 0.1626
+                    },
+                    {
+                        "keyword": "career opportunity",
+                        "score": 0.1548
                     },
                     {
                         "keyword": "way",
-                        "score": 0.1493
-                    },
-                    {
-                        "keyword": "working",
-                        "score": 0.1487
+                        "score": 0.1405
                     },
                     {
                         "keyword": "common",
-                        "score": 0.1269
+                        "score": 0.1329
                     },
                     {
-                        "keyword": "collective",
-                        "score": 0.1228
+                        "keyword": "working",
+                        "score": 0.1251
+                    },
+                    {
+                        "keyword": "career",
+                        "score": 0.1251
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.489131"
+                "processed_at": "2026-12-28T13:21:55.986132"
             }
         }
     ]

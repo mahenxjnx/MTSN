@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:34.449329"
+        "chunked_at": "2026-12-28T13:22:59.108579"
     },
     "chunks": [
         {
@@ -25,23 +25,23 @@
                 "keywords": [
                     {
                         "keyword": "results samil",
-                        "score": 0.4503
+                        "score": 0.4502
                     },
                     {
                         "keyword": "results",
-                        "score": 0.4016
+                        "score": 0.4068
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.3172
-                    },
-                    {
-                        "keyword": "financial",
-                        "score": 0.1983
+                        "score": 0.3203
                     },
                     {
                         "keyword": "samil presentation",
                         "score": 0.1981
+                    },
+                    {
+                        "keyword": "financial",
+                        "score": 0.1934
                     },
                     {
                         "keyword": "quarterly results",
@@ -53,38 +53,38 @@
                     },
                     {
                         "keyword": "pdf",
-                        "score": 0.1697
-                    },
-                    {
-                        "keyword": "release results",
-                        "score": 0.1621
+                        "score": 0.1712
                     },
                     {
                         "keyword": "samil press",
                         "score": 0.1621
                     },
                     {
+                        "keyword": "release results",
+                        "score": 0.1621
+                    },
+                    {
                         "keyword": "financial performance",
-                        "score": 0.1461
+                        "score": 0.1472
                     },
                     {
                         "keyword": "presentation",
-                        "score": 0.1388
+                        "score": 0.1408
                     },
                     {
                         "keyword": "presentation result",
-                        "score": 0.1261
+                        "score": 0.126
                     },
                     {
                         "keyword": "quarterly",
-                        "score": 0.12
+                        "score": 0.1193
                     },
                     {
                         "keyword": "pdf mb",
-                        "score": 0.1169
+                        "score": 0.1178
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.366049"
+                "processed_at": "2026-12-28T13:21:54.820402"
             }
         },
         {
@@ -101,23 +101,23 @@
                 "keywords": [
                     {
                         "keyword": "results samil",
-                        "score": 0.4503
+                        "score": 0.4502
                     },
                     {
                         "keyword": "results",
-                        "score": 0.4016
+                        "score": 0.4068
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.3172
-                    },
-                    {
-                        "keyword": "financial",
-                        "score": 0.1983
+                        "score": 0.3203
                     },
                     {
                         "keyword": "samil presentation",
                         "score": 0.1981
+                    },
+                    {
+                        "keyword": "financial",
+                        "score": 0.1934
                     },
                     {
                         "keyword": "quarterly results",
@@ -129,38 +129,38 @@
                     },
                     {
                         "keyword": "pdf",
-                        "score": 0.1697
-                    },
-                    {
-                        "keyword": "release results",
-                        "score": 0.1621
+                        "score": 0.1712
                     },
                     {
                         "keyword": "samil press",
                         "score": 0.1621
                     },
                     {
+                        "keyword": "release results",
+                        "score": 0.1621
+                    },
+                    {
                         "keyword": "financial performance",
-                        "score": 0.1461
+                        "score": 0.1472
                     },
                     {
                         "keyword": "presentation",
-                        "score": 0.1388
+                        "score": 0.1408
                     },
                     {
                         "keyword": "presentation result",
-                        "score": 0.1261
+                        "score": 0.126
                     },
                     {
                         "keyword": "quarterly",
-                        "score": 0.12
+                        "score": 0.1193
                     },
                     {
                         "keyword": "pdf mb",
-                        "score": 0.1169
+                        "score": 0.1178
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.366049"
+                "processed_at": "2026-12-28T13:21:54.820402"
             }
         },
         {
@@ -177,23 +177,23 @@
                 "keywords": [
                     {
                         "keyword": "results samil",
-                        "score": 0.4503
+                        "score": 0.4502
                     },
                     {
                         "keyword": "results",
-                        "score": 0.4016
+                        "score": 0.4068
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.3172
-                    },
-                    {
-                        "keyword": "financial",
-                        "score": 0.1983
+                        "score": 0.3203
                     },
                     {
                         "keyword": "samil presentation",
                         "score": 0.1981
+                    },
+                    {
+                        "keyword": "financial",
+                        "score": 0.1934
                     },
                     {
                         "keyword": "quarterly results",
@@ -205,38 +205,38 @@
                     },
                     {
                         "keyword": "pdf",
-                        "score": 0.1697
-                    },
-                    {
-                        "keyword": "release results",
-                        "score": 0.1621
+                        "score": 0.1712
                     },
                     {
                         "keyword": "samil press",
                         "score": 0.1621
                     },
                     {
+                        "keyword": "release results",
+                        "score": 0.1621
+                    },
+                    {
                         "keyword": "financial performance",
-                        "score": 0.1461
+                        "score": 0.1472
                     },
                     {
                         "keyword": "presentation",
-                        "score": 0.1388
+                        "score": 0.1408
                     },
                     {
                         "keyword": "presentation result",
-                        "score": 0.1261
+                        "score": 0.126
                     },
                     {
                         "keyword": "quarterly",
-                        "score": 0.12
+                        "score": 0.1193
                     },
                     {
                         "keyword": "pdf mb",
-                        "score": 0.1169
+                        "score": 0.1178
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.366049"
+                "processed_at": "2026-12-28T13:21:54.820402"
             }
         },
         {
@@ -253,23 +253,23 @@
                 "keywords": [
                     {
                         "keyword": "results samil",
-                        "score": 0.4503
+                        "score": 0.4502
                     },
                     {
                         "keyword": "results",
-                        "score": 0.4016
+                        "score": 0.4068
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.3172
-                    },
-                    {
-                        "keyword": "financial",
-                        "score": 0.1983
+                        "score": 0.3203
                     },
                     {
                         "keyword": "samil presentation",
                         "score": 0.1981
+                    },
+                    {
+                        "keyword": "financial",
+                        "score": 0.1934
                     },
                     {
                         "keyword": "quarterly results",
@@ -281,38 +281,38 @@
                     },
                     {
                         "keyword": "pdf",
-                        "score": 0.1697
-                    },
-                    {
-                        "keyword": "release results",
-                        "score": 0.1621
+                        "score": 0.1712
                     },
                     {
                         "keyword": "samil press",
                         "score": 0.1621
                     },
                     {
+                        "keyword": "release results",
+                        "score": 0.1621
+                    },
+                    {
                         "keyword": "financial performance",
-                        "score": 0.1461
+                        "score": 0.1472
                     },
                     {
                         "keyword": "presentation",
-                        "score": 0.1388
+                        "score": 0.1408
                     },
                     {
                         "keyword": "presentation result",
-                        "score": 0.1261
+                        "score": 0.126
                     },
                     {
                         "keyword": "quarterly",
-                        "score": 0.12
+                        "score": 0.1193
                     },
                     {
                         "keyword": "pdf mb",
-                        "score": 0.1169
+                        "score": 0.1178
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:38.366049"
+                "processed_at": "2026-12-28T13:21:54.820402"
             }
         }
     ]

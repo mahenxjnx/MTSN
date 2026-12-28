@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:35.574755"
+        "chunked_at": "2026-12-28T13:23:00.231979"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "infrastructure",
-                        "score": 0.354
+                        "score": 0.3569
                     },
                     {
                         "keyword": "transformation",
-                        "score": 0.2318
-                    },
-                    {
-                        "keyword": "digital",
-                        "score": 0.2016
+                        "score": 0.2387
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1978
+                        "score": 0.2087
                     },
                     {
-                        "keyword": "maturity",
-                        "score": 0.1871
+                        "keyword": "digital",
+                        "score": 0.1997
                     },
                     {
                         "keyword": "infrastructure management",
-                        "score": 0.1871
+                        "score": 0.1912
+                    },
+                    {
+                        "keyword": "maturity",
+                        "score": 0.1912
                     },
                     {
                         "keyword": "operation",
-                        "score": 0.1789
+                        "score": 0.1766
                     },
                     {
                         "keyword": "business",
-                        "score": 0.1679
+                        "score": 0.163
                     },
                     {
                         "keyword": "enterprise",
-                        "score": 0.1597
-                    },
-                    {
-                        "keyword": "ensure",
-                        "score": 0.151
+                        "score": 0.1546
                     },
                     {
                         "keyword": "efficient",
-                        "score": 0.1456
+                        "score": 0.1464
+                    },
+                    {
+                        "keyword": "ensure",
+                        "score": 0.1363
                     },
                     {
                         "keyword": "secure",
-                        "score": 0.1344
+                        "score": 0.1331
                     },
                     {
                         "keyword": "manage",
-                        "score": 0.1281
-                    },
-                    {
-                        "keyword": "security",
-                        "score": 0.1252
+                        "score": 0.1275
                     },
                     {
                         "keyword": "excellence",
-                        "score": 0.1198
+                        "score": 0.125
+                    },
+                    {
+                        "keyword": "security",
+                        "score": 0.1225
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:42.116490"
+                "processed_at": "2026-12-28T13:21:58.308906"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "infrastructure",
-                        "score": 0.354
+                        "score": 0.3569
                     },
                     {
                         "keyword": "transformation",
-                        "score": 0.2318
-                    },
-                    {
-                        "keyword": "digital",
-                        "score": 0.2016
+                        "score": 0.2387
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.1978
+                        "score": 0.2087
                     },
                     {
-                        "keyword": "maturity",
-                        "score": 0.1871
+                        "keyword": "digital",
+                        "score": 0.1997
                     },
                     {
                         "keyword": "infrastructure management",
-                        "score": 0.1871
+                        "score": 0.1912
+                    },
+                    {
+                        "keyword": "maturity",
+                        "score": 0.1912
                     },
                     {
                         "keyword": "operation",
-                        "score": 0.1789
+                        "score": 0.1766
                     },
                     {
                         "keyword": "business",
-                        "score": 0.1679
+                        "score": 0.163
                     },
                     {
                         "keyword": "enterprise",
-                        "score": 0.1597
-                    },
-                    {
-                        "keyword": "ensure",
-                        "score": 0.151
+                        "score": 0.1546
                     },
                     {
                         "keyword": "efficient",
-                        "score": 0.1456
+                        "score": 0.1464
+                    },
+                    {
+                        "keyword": "ensure",
+                        "score": 0.1363
                     },
                     {
                         "keyword": "secure",
-                        "score": 0.1344
+                        "score": 0.1331
                     },
                     {
                         "keyword": "manage",
-                        "score": 0.1281
-                    },
-                    {
-                        "keyword": "security",
-                        "score": 0.1252
+                        "score": 0.1275
                     },
                     {
                         "keyword": "excellence",
-                        "score": 0.1198
+                        "score": 0.125
+                    },
+                    {
+                        "keyword": "security",
+                        "score": 0.1225
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:42.116490"
+                "processed_at": "2026-12-28T13:21:58.308906"
             }
         }
     ]

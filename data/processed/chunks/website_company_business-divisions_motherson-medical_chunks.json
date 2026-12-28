@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.176473"
+        "chunked_at": "2026-12-28T13:22:58.360253"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "imaging",
-                        "score": 0.5111
+                        "score": 0.5303
                     },
                     {
                         "keyword": "surgical",
-                        "score": 0.2651
+                        "score": 0.2764
                     },
                     {
                         "keyword": "fluorescence",
-                        "score": 0.2272
+                        "score": 0.2357
                     },
                     {
                         "keyword": "medical",
-                        "score": 0.1751
-                    },
-                    {
-                        "keyword": "imaging system",
-                        "score": 0.1704
-                    },
-                    {
-                        "keyword": "visualisation",
-                        "score": 0.1704
+                        "score": 0.1847
                     },
                     {
                         "keyword": "patient",
-                        "score": 0.1687
+                        "score": 0.1759
                     },
                     {
                         "keyword": "health",
-                        "score": 0.1566
+                        "score": 0.1528
                     },
                     {
                         "keyword": "healthcare",
-                        "score": 0.1363
-                    },
-                    {
-                        "keyword": "system",
-                        "score": 0.1184
+                        "score": 0.1356
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1149
+                        "score": 0.1215
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1199
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1099
+                        "score": 0.1137
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1046
+                        "score": 0.1128
+                    },
+                    {
+                        "keyword": "health medical",
+                        "score": 0.1077
                     },
                     {
                         "keyword": "tissue",
-                        "score": 0.1035
+                        "score": 0.1077
                     },
                     {
                         "keyword": "offer",
-                        "score": 0.102
+                        "score": 0.1056
+                    },
+                    {
+                        "keyword": "surgery",
+                        "score": 0.1005
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.079897"
+                "processed_at": "2026-12-28T13:21:50.352816"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "imaging",
-                        "score": 0.5111
+                        "score": 0.5303
                     },
                     {
                         "keyword": "surgical",
-                        "score": 0.2651
+                        "score": 0.2764
                     },
                     {
                         "keyword": "fluorescence",
-                        "score": 0.2272
+                        "score": 0.2357
                     },
                     {
                         "keyword": "medical",
-                        "score": 0.1751
-                    },
-                    {
-                        "keyword": "imaging system",
-                        "score": 0.1704
-                    },
-                    {
-                        "keyword": "visualisation",
-                        "score": 0.1704
+                        "score": 0.1847
                     },
                     {
                         "keyword": "patient",
-                        "score": 0.1687
+                        "score": 0.1759
                     },
                     {
                         "keyword": "health",
-                        "score": 0.1566
+                        "score": 0.1528
                     },
                     {
                         "keyword": "healthcare",
-                        "score": 0.1363
-                    },
-                    {
-                        "keyword": "system",
-                        "score": 0.1184
+                        "score": 0.1356
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1149
+                        "score": 0.1215
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1199
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1099
+                        "score": 0.1137
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1046
+                        "score": 0.1128
+                    },
+                    {
+                        "keyword": "health medical",
+                        "score": 0.1077
                     },
                     {
                         "keyword": "tissue",
-                        "score": 0.1035
+                        "score": 0.1077
                     },
                     {
                         "keyword": "offer",
-                        "score": 0.102
+                        "score": 0.1056
+                    },
+                    {
+                        "keyword": "surgery",
+                        "score": 0.1005
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.079897"
+                "processed_at": "2026-12-28T13:21:50.352816"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "imaging",
-                        "score": 0.5111
+                        "score": 0.5303
                     },
                     {
                         "keyword": "surgical",
-                        "score": 0.2651
+                        "score": 0.2764
                     },
                     {
                         "keyword": "fluorescence",
-                        "score": 0.2272
+                        "score": 0.2357
                     },
                     {
                         "keyword": "medical",
-                        "score": 0.1751
-                    },
-                    {
-                        "keyword": "imaging system",
-                        "score": 0.1704
-                    },
-                    {
-                        "keyword": "visualisation",
-                        "score": 0.1704
+                        "score": 0.1847
                     },
                     {
                         "keyword": "patient",
-                        "score": 0.1687
+                        "score": 0.1759
                     },
                     {
                         "keyword": "health",
-                        "score": 0.1566
+                        "score": 0.1528
                     },
                     {
                         "keyword": "healthcare",
-                        "score": 0.1363
-                    },
-                    {
-                        "keyword": "system",
-                        "score": 0.1184
+                        "score": 0.1356
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1149
+                        "score": 0.1215
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1199
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1099
+                        "score": 0.1137
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1046
+                        "score": 0.1128
+                    },
+                    {
+                        "keyword": "health medical",
+                        "score": 0.1077
                     },
                     {
                         "keyword": "tissue",
-                        "score": 0.1035
+                        "score": 0.1077
                     },
                     {
                         "keyword": "offer",
-                        "score": 0.102
+                        "score": 0.1056
+                    },
+                    {
+                        "keyword": "surgery",
+                        "score": 0.1005
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.079897"
+                "processed_at": "2026-12-28T13:21:50.352816"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "imaging",
-                        "score": 0.5111
+                        "score": 0.5303
                     },
                     {
                         "keyword": "surgical",
-                        "score": 0.2651
+                        "score": 0.2764
                     },
                     {
                         "keyword": "fluorescence",
-                        "score": 0.2272
+                        "score": 0.2357
                     },
                     {
                         "keyword": "medical",
-                        "score": 0.1751
-                    },
-                    {
-                        "keyword": "imaging system",
-                        "score": 0.1704
-                    },
-                    {
-                        "keyword": "visualisation",
-                        "score": 0.1704
+                        "score": 0.1847
                     },
                     {
                         "keyword": "patient",
-                        "score": 0.1687
+                        "score": 0.1759
                     },
                     {
                         "keyword": "health",
-                        "score": 0.1566
+                        "score": 0.1528
                     },
                     {
                         "keyword": "healthcare",
-                        "score": 0.1363
-                    },
-                    {
-                        "keyword": "system",
-                        "score": 0.1184
+                        "score": 0.1356
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1149
+                        "score": 0.1215
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1199
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1099
+                        "score": 0.1137
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1046
+                        "score": 0.1128
+                    },
+                    {
+                        "keyword": "health medical",
+                        "score": 0.1077
                     },
                     {
                         "keyword": "tissue",
-                        "score": 0.1035
+                        "score": 0.1077
                     },
                     {
                         "keyword": "offer",
-                        "score": 0.102
+                        "score": 0.1056
+                    },
+                    {
+                        "keyword": "surgery",
+                        "score": 0.1005
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.079897"
+                "processed_at": "2026-12-28T13:21:50.352816"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "imaging",
-                        "score": 0.5111
+                        "score": 0.5303
                     },
                     {
                         "keyword": "surgical",
-                        "score": 0.2651
+                        "score": 0.2764
                     },
                     {
                         "keyword": "fluorescence",
-                        "score": 0.2272
+                        "score": 0.2357
                     },
                     {
                         "keyword": "medical",
-                        "score": 0.1751
-                    },
-                    {
-                        "keyword": "imaging system",
-                        "score": 0.1704
-                    },
-                    {
-                        "keyword": "visualisation",
-                        "score": 0.1704
+                        "score": 0.1847
                     },
                     {
                         "keyword": "patient",
-                        "score": 0.1687
+                        "score": 0.1759
                     },
                     {
                         "keyword": "health",
-                        "score": 0.1566
+                        "score": 0.1528
                     },
                     {
                         "keyword": "healthcare",
-                        "score": 0.1363
-                    },
-                    {
-                        "keyword": "system",
-                        "score": 0.1184
+                        "score": 0.1356
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1149
+                        "score": 0.1215
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1199
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1099
+                        "score": 0.1137
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1046
+                        "score": 0.1128
+                    },
+                    {
+                        "keyword": "health medical",
+                        "score": 0.1077
                     },
                     {
                         "keyword": "tissue",
-                        "score": 0.1035
+                        "score": 0.1077
                     },
                     {
                         "keyword": "offer",
-                        "score": 0.102
+                        "score": 0.1056
+                    },
+                    {
+                        "keyword": "surgery",
+                        "score": 0.1005
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.079897"
+                "processed_at": "2026-12-28T13:21:50.352816"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "imaging",
-                        "score": 0.5111
+                        "score": 0.5303
                     },
                     {
                         "keyword": "surgical",
-                        "score": 0.2651
+                        "score": 0.2764
                     },
                     {
                         "keyword": "fluorescence",
-                        "score": 0.2272
+                        "score": 0.2357
                     },
                     {
                         "keyword": "medical",
-                        "score": 0.1751
-                    },
-                    {
-                        "keyword": "imaging system",
-                        "score": 0.1704
-                    },
-                    {
-                        "keyword": "visualisation",
-                        "score": 0.1704
+                        "score": 0.1847
                     },
                     {
                         "keyword": "patient",
-                        "score": 0.1687
+                        "score": 0.1759
                     },
                     {
                         "keyword": "health",
-                        "score": 0.1566
+                        "score": 0.1528
                     },
                     {
                         "keyword": "healthcare",
-                        "score": 0.1363
-                    },
-                    {
-                        "keyword": "system",
-                        "score": 0.1184
+                        "score": 0.1356
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1149
+                        "score": 0.1215
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1199
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1099
+                        "score": 0.1137
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1046
+                        "score": 0.1128
+                    },
+                    {
+                        "keyword": "health medical",
+                        "score": 0.1077
                     },
                     {
                         "keyword": "tissue",
-                        "score": 0.1035
+                        "score": 0.1077
                     },
                     {
                         "keyword": "offer",
-                        "score": 0.102
+                        "score": 0.1056
+                    },
+                    {
+                        "keyword": "surgery",
+                        "score": 0.1005
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.079897"
+                "processed_at": "2026-12-28T13:21:50.352816"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "imaging",
-                        "score": 0.5111
+                        "score": 0.5303
                     },
                     {
                         "keyword": "surgical",
-                        "score": 0.2651
+                        "score": 0.2764
                     },
                     {
                         "keyword": "fluorescence",
-                        "score": 0.2272
+                        "score": 0.2357
                     },
                     {
                         "keyword": "medical",
-                        "score": 0.1751
-                    },
-                    {
-                        "keyword": "imaging system",
-                        "score": 0.1704
-                    },
-                    {
-                        "keyword": "visualisation",
-                        "score": 0.1704
+                        "score": 0.1847
                     },
                     {
                         "keyword": "patient",
-                        "score": 0.1687
+                        "score": 0.1759
                     },
                     {
                         "keyword": "health",
-                        "score": 0.1566
+                        "score": 0.1528
                     },
                     {
                         "keyword": "healthcare",
-                        "score": 0.1363
-                    },
-                    {
-                        "keyword": "system",
-                        "score": 0.1184
+                        "score": 0.1356
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1149
+                        "score": 0.1215
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1199
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1099
+                        "score": 0.1137
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1046
+                        "score": 0.1128
+                    },
+                    {
+                        "keyword": "health medical",
+                        "score": 0.1077
                     },
                     {
                         "keyword": "tissue",
-                        "score": 0.1035
+                        "score": 0.1077
                     },
                     {
                         "keyword": "offer",
-                        "score": 0.102
+                        "score": 0.1056
+                    },
+                    {
+                        "keyword": "surgery",
+                        "score": 0.1005
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.079897"
+                "processed_at": "2026-12-28T13:21:50.352816"
             }
         },
         {
@@ -557,66 +557,66 @@
                 "keywords": [
                     {
                         "keyword": "imaging",
-                        "score": 0.5111
+                        "score": 0.5303
                     },
                     {
                         "keyword": "surgical",
-                        "score": 0.2651
+                        "score": 0.2764
                     },
                     {
                         "keyword": "fluorescence",
-                        "score": 0.2272
+                        "score": 0.2357
                     },
                     {
                         "keyword": "medical",
-                        "score": 0.1751
-                    },
-                    {
-                        "keyword": "imaging system",
-                        "score": 0.1704
-                    },
-                    {
-                        "keyword": "visualisation",
-                        "score": 0.1704
+                        "score": 0.1847
                     },
                     {
                         "keyword": "patient",
-                        "score": 0.1687
+                        "score": 0.1759
                     },
                     {
                         "keyword": "health",
-                        "score": 0.1566
+                        "score": 0.1528
                     },
                     {
                         "keyword": "healthcare",
-                        "score": 0.1363
-                    },
-                    {
-                        "keyword": "system",
-                        "score": 0.1184
+                        "score": 0.1356
                     },
                     {
                         "keyword": "product",
-                        "score": 0.1149
+                        "score": 0.1215
+                    },
+                    {
+                        "keyword": "system",
+                        "score": 0.1199
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.1099
+                        "score": 0.1137
                     },
                     {
                         "keyword": "division",
-                        "score": 0.1046
+                        "score": 0.1128
+                    },
+                    {
+                        "keyword": "health medical",
+                        "score": 0.1077
                     },
                     {
                         "keyword": "tissue",
-                        "score": 0.1035
+                        "score": 0.1077
                     },
                     {
                         "keyword": "offer",
-                        "score": 0.102
+                        "score": 0.1056
+                    },
+                    {
+                        "keyword": "surgery",
+                        "score": 0.1005
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:34.079897"
+                "processed_at": "2026-12-28T13:21:50.352816"
             }
         }
     ]

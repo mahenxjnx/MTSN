@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:32.874801"
+        "chunked_at": "2026-12-28T13:22:58.111075"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "rubber",
-                        "score": 0.7368
+                        "score": 0.7567
                     },
                     {
                         "keyword": "compound",
-                        "score": 0.2228
-                    },
-                    {
-                        "keyword": "extrusion",
-                        "score": 0.1782
+                        "score": 0.2107
                     },
                     {
                         "keyword": "capabilities",
-                        "score": 0.1564
+                        "score": 0.1592
                     },
                     {
                         "keyword": "profile",
-                        "score": 0.1421
+                        "score": 0.1451
                     },
                     {
                         "keyword": "range",
-                        "score": 0.1399
+                        "score": 0.1401
                     },
                     {
                         "keyword": "application",
-                        "score": 0.119
+                        "score": 0.1168
                     },
                     {
                         "keyword": "elastomers",
-                        "score": 0.1125
+                        "score": 0.116
                     },
                     {
                         "keyword": "mix",
-                        "score": 0.1023
-                    },
-                    {
-                        "keyword": "elastomer",
-                        "score": 0.0985
+                        "score": 0.1046
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.0983
+                        "score": 0.1034
+                    },
+                    {
+                        "keyword": "elastomer",
+                        "score": 0.1009
                     },
                     {
                         "keyword": "products",
-                        "score": 0.0932
+                        "score": 0.0971
                     },
                     {
                         "keyword": "mould",
-                        "score": 0.0921
+                        "score": 0.0946
                     },
                     {
                         "keyword": "wide range",
-                        "score": 0.0844
+                        "score": 0.087
                     },
                     {
                         "keyword": "moulding machine",
-                        "score": 0.083
+                        "score": 0.0843
+                    },
+                    {
+                        "keyword": "metal",
+                        "score": 0.0791
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:32.033653"
+                "processed_at": "2026-12-28T13:21:48.294210"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "rubber",
-                        "score": 0.7368
+                        "score": 0.7567
                     },
                     {
                         "keyword": "compound",
-                        "score": 0.2228
-                    },
-                    {
-                        "keyword": "extrusion",
-                        "score": 0.1782
+                        "score": 0.2107
                     },
                     {
                         "keyword": "capabilities",
-                        "score": 0.1564
+                        "score": 0.1592
                     },
                     {
                         "keyword": "profile",
-                        "score": 0.1421
+                        "score": 0.1451
                     },
                     {
                         "keyword": "range",
-                        "score": 0.1399
+                        "score": 0.1401
                     },
                     {
                         "keyword": "application",
-                        "score": 0.119
+                        "score": 0.1168
                     },
                     {
                         "keyword": "elastomers",
-                        "score": 0.1125
+                        "score": 0.116
                     },
                     {
                         "keyword": "mix",
-                        "score": 0.1023
-                    },
-                    {
-                        "keyword": "elastomer",
-                        "score": 0.0985
+                        "score": 0.1046
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.0983
+                        "score": 0.1034
+                    },
+                    {
+                        "keyword": "elastomer",
+                        "score": 0.1009
                     },
                     {
                         "keyword": "products",
-                        "score": 0.0932
+                        "score": 0.0971
                     },
                     {
                         "keyword": "mould",
-                        "score": 0.0921
+                        "score": 0.0946
                     },
                     {
                         "keyword": "wide range",
-                        "score": 0.0844
+                        "score": 0.087
                     },
                     {
                         "keyword": "moulding machine",
-                        "score": 0.083
+                        "score": 0.0843
+                    },
+                    {
+                        "keyword": "metal",
+                        "score": 0.0791
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:32.033653"
+                "processed_at": "2026-12-28T13:21:48.294210"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "rubber",
-                        "score": 0.7368
+                        "score": 0.7567
                     },
                     {
                         "keyword": "compound",
-                        "score": 0.2228
-                    },
-                    {
-                        "keyword": "extrusion",
-                        "score": 0.1782
+                        "score": 0.2107
                     },
                     {
                         "keyword": "capabilities",
-                        "score": 0.1564
+                        "score": 0.1592
                     },
                     {
                         "keyword": "profile",
-                        "score": 0.1421
+                        "score": 0.1451
                     },
                     {
                         "keyword": "range",
-                        "score": 0.1399
+                        "score": 0.1401
                     },
                     {
                         "keyword": "application",
-                        "score": 0.119
+                        "score": 0.1168
                     },
                     {
                         "keyword": "elastomers",
-                        "score": 0.1125
+                        "score": 0.116
                     },
                     {
                         "keyword": "mix",
-                        "score": 0.1023
-                    },
-                    {
-                        "keyword": "elastomer",
-                        "score": 0.0985
+                        "score": 0.1046
                     },
                     {
                         "keyword": "capability",
-                        "score": 0.0983
+                        "score": 0.1034
+                    },
+                    {
+                        "keyword": "elastomer",
+                        "score": 0.1009
                     },
                     {
                         "keyword": "products",
-                        "score": 0.0932
+                        "score": 0.0971
                     },
                     {
                         "keyword": "mould",
-                        "score": 0.0921
+                        "score": 0.0946
                     },
                     {
                         "keyword": "wide range",
-                        "score": 0.0844
+                        "score": 0.087
                     },
                     {
                         "keyword": "moulding machine",
-                        "score": 0.083
+                        "score": 0.0843
+                    },
+                    {
+                        "keyword": "metal",
+                        "score": 0.0791
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:32.033653"
+                "processed_at": "2026-12-28T13:21:48.294210"
             }
         }
     ]

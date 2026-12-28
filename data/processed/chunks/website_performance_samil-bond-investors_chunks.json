@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:34.872955"
+        "chunked_at": "2026-12-28T13:22:59.579909"
     },
     "chunks": [
         {
@@ -24,67 +24,67 @@
                 "title": "SAMIL Bond Investors - Motherson Group",
                 "keywords": [
                     {
-                        "keyword": "click view",
-                        "score": 0.4008
+                        "keyword": "view samil",
+                        "score": 0.4073
                     },
                     {
-                        "keyword": "view samil",
-                        "score": 0.4008
+                        "keyword": "click view",
+                        "score": 0.4073
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.3389
+                        "score": 0.3492
                     },
                     {
                         "keyword": "click",
-                        "score": 0.2954
-                    },
-                    {
-                        "keyword": "bond",
-                        "score": 0.2301
-                    },
-                    {
-                        "keyword": "view",
-                        "score": 0.2289
+                        "score": 0.3034
                     },
                     {
                         "keyword": "investor",
-                        "score": 0.2238
+                        "score": 0.2279
+                    },
+                    {
+                        "keyword": "view",
+                        "score": 0.2233
+                    },
+                    {
+                        "keyword": "bond",
+                        "score": 0.2201
                     },
                     {
                         "keyword": "credit",
-                        "score": 0.2071
+                        "score": 0.2133
                     },
                     {
                         "keyword": "issuance",
-                        "score": 0.1866
+                        "score": 0.1795
                     },
                     {
                         "keyword": "financial result",
-                        "score": 0.1265
+                        "score": 0.1308
                     },
                     {
                         "keyword": "america",
-                        "score": 0.1145
+                        "score": 0.1164
                     },
                     {
                         "keyword": "performance",
-                        "score": 0.1125
+                        "score": 0.1119
                     },
                     {
                         "keyword": "financial",
-                        "score": 0.0968
-                    },
-                    {
-                        "keyword": "result",
-                        "score": 0.09
+                        "score": 0.0964
                     },
                     {
                         "keyword": "samil financial",
-                        "score": 0.088
+                        "score": 0.0897
+                    },
+                    {
+                        "keyword": "result",
+                        "score": 0.0862
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.749646"
+                "processed_at": "2026-12-28T13:21:56.250174"
             }
         }
     ]

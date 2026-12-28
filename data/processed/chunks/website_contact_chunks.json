@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:34.413007"
+        "chunked_at": "2026-12-28T13:22:59.080885"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "question",
-                        "score": 0.3796
-                    },
-                    {
-                        "keyword": "request",
-                        "score": 0.2847
+                        "score": 0.3699
                     },
                     {
                         "keyword": "career",
-                        "score": 0.2847
+                        "score": 0.2929
                     },
                     {
                         "keyword": "supplier portal",
-                        "score": 0.2755
+                        "score": 0.2879
+                    },
+                    {
+                        "keyword": "request",
+                        "score": 0.2579
                     },
                     {
                         "keyword": "portal",
-                        "score": 0.2565
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1718
-                    },
-                    {
-                        "keyword": "regional",
-                        "score": 0.1651
+                        "score": 0.2416
                     },
                     {
                         "keyword": "read",
-                        "score": 0.1651
+                        "score": 0.176
                     },
                     {
-                        "keyword": "contact",
-                        "score": 0.1651
+                        "keyword": "motherson",
+                        "score": 0.1733
                     },
                     {
                         "keyword": "directory",
-                        "score": 0.1573
+                        "score": 0.1681
                     },
                     {
                         "keyword": "america",
-                        "score": 0.1573
+                        "score": 0.1645
+                    },
+                    {
+                        "keyword": "contact",
+                        "score": 0.1611
+                    },
+                    {
+                        "keyword": "regional",
+                        "score": 0.1578
                     },
                     {
                         "keyword": "general",
-                        "score": 0.1538
+                        "score": 0.1547
                     },
                     {
                         "keyword": "supplier",
-                        "score": 0.1522
+                        "score": 0.1518
                     },
                     {
                         "keyword": "supplier specific",
-                        "score": 0.1282
+                        "score": 0.1343
                     },
                     {
-                        "keyword": "office",
-                        "score": 0.1259
+                        "keyword": "look",
+                        "score": 0.134
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:37.362815"
+                "processed_at": "2026-12-28T13:21:53.837997"
             }
         }
     ]

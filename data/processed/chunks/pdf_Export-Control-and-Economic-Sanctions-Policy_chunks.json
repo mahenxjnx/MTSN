@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:31.113503"
+        "chunked_at": "2026-12-28T13:22:55.879349"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "export",
-                        "score": 0.4531
+                        "score": 0.4665
                     },
                     {
                         "keyword": "export control",
-                        "score": 0.4334
+                        "score": 0.4244
                     },
                     {
                         "keyword": "control economic",
-                        "score": 0.2709
+                        "score": 0.2842
                     },
                     {
                         "keyword": "control",
-                        "score": 0.2584
-                    },
-                    {
-                        "keyword": "policy",
-                        "score": 0.2135
+                        "score": 0.2713
                     },
                     {
                         "keyword": "sanction",
-                        "score": 0.2052
+                        "score": 0.2012
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1954
                     },
                     {
                         "keyword": "economic",
-                        "score": 0.1665
+                        "score": 0.1625
                     },
                     {
                         "keyword": "economic sanction",
-                        "score": 0.1486
+                        "score": 0.1555
                     },
                     {
                         "keyword": "economic sanctions",
-                        "score": 0.1354
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sanctions",
-                        "score": 0.1261
+                        "score": 0.1326
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1217
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1135
+                        "score": 0.1232
                     },
                     {
                         "keyword": "sanctions policy",
-                        "score": 0.1084
+                        "score": 0.1137
                     },
                     {
                         "keyword": "page export",
-                        "score": 0.104
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1066
                     },
                     {
                         "keyword": "service provider",
-                        "score": 0.1017
+                        "score": 0.0988
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.658938"
+                "processed_at": "2026-12-28T13:22:10.500225"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "export",
-                        "score": 0.4531
+                        "score": 0.4665
                     },
                     {
                         "keyword": "export control",
-                        "score": 0.4334
+                        "score": 0.4244
                     },
                     {
                         "keyword": "control economic",
-                        "score": 0.2709
+                        "score": 0.2842
                     },
                     {
                         "keyword": "control",
-                        "score": 0.2584
-                    },
-                    {
-                        "keyword": "policy",
-                        "score": 0.2135
+                        "score": 0.2713
                     },
                     {
                         "keyword": "sanction",
-                        "score": 0.2052
+                        "score": 0.2012
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1954
                     },
                     {
                         "keyword": "economic",
-                        "score": 0.1665
+                        "score": 0.1625
                     },
                     {
                         "keyword": "economic sanction",
-                        "score": 0.1486
+                        "score": 0.1555
                     },
                     {
                         "keyword": "economic sanctions",
-                        "score": 0.1354
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sanctions",
-                        "score": 0.1261
+                        "score": 0.1326
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1217
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1135
+                        "score": 0.1232
                     },
                     {
                         "keyword": "sanctions policy",
-                        "score": 0.1084
+                        "score": 0.1137
                     },
                     {
                         "keyword": "page export",
-                        "score": 0.104
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1066
                     },
                     {
                         "keyword": "service provider",
-                        "score": 0.1017
+                        "score": 0.0988
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.658938"
+                "processed_at": "2026-12-28T13:22:10.500225"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "export",
-                        "score": 0.4531
+                        "score": 0.4665
                     },
                     {
                         "keyword": "export control",
-                        "score": 0.4334
+                        "score": 0.4244
                     },
                     {
                         "keyword": "control economic",
-                        "score": 0.2709
+                        "score": 0.2842
                     },
                     {
                         "keyword": "control",
-                        "score": 0.2584
-                    },
-                    {
-                        "keyword": "policy",
-                        "score": 0.2135
+                        "score": 0.2713
                     },
                     {
                         "keyword": "sanction",
-                        "score": 0.2052
+                        "score": 0.2012
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1954
                     },
                     {
                         "keyword": "economic",
-                        "score": 0.1665
+                        "score": 0.1625
                     },
                     {
                         "keyword": "economic sanction",
-                        "score": 0.1486
+                        "score": 0.1555
                     },
                     {
                         "keyword": "economic sanctions",
-                        "score": 0.1354
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sanctions",
-                        "score": 0.1261
+                        "score": 0.1326
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1217
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1135
+                        "score": 0.1232
                     },
                     {
                         "keyword": "sanctions policy",
-                        "score": 0.1084
+                        "score": 0.1137
                     },
                     {
                         "keyword": "page export",
-                        "score": 0.104
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1066
                     },
                     {
                         "keyword": "service provider",
-                        "score": 0.1017
+                        "score": 0.0988
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.658938"
+                "processed_at": "2026-12-28T13:22:10.500225"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "export",
-                        "score": 0.4531
+                        "score": 0.4665
                     },
                     {
                         "keyword": "export control",
-                        "score": 0.4334
+                        "score": 0.4244
                     },
                     {
                         "keyword": "control economic",
-                        "score": 0.2709
+                        "score": 0.2842
                     },
                     {
                         "keyword": "control",
-                        "score": 0.2584
-                    },
-                    {
-                        "keyword": "policy",
-                        "score": 0.2135
+                        "score": 0.2713
                     },
                     {
                         "keyword": "sanction",
-                        "score": 0.2052
+                        "score": 0.2012
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1954
                     },
                     {
                         "keyword": "economic",
-                        "score": 0.1665
+                        "score": 0.1625
                     },
                     {
                         "keyword": "economic sanction",
-                        "score": 0.1486
+                        "score": 0.1555
                     },
                     {
                         "keyword": "economic sanctions",
-                        "score": 0.1354
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sanctions",
-                        "score": 0.1261
+                        "score": 0.1326
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1217
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1135
+                        "score": 0.1232
                     },
                     {
                         "keyword": "sanctions policy",
-                        "score": 0.1084
+                        "score": 0.1137
                     },
                     {
                         "keyword": "page export",
-                        "score": 0.104
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1066
                     },
                     {
                         "keyword": "service provider",
-                        "score": 0.1017
+                        "score": 0.0988
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.658938"
+                "processed_at": "2026-12-28T13:22:10.500225"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "export",
-                        "score": 0.4531
+                        "score": 0.4665
                     },
                     {
                         "keyword": "export control",
-                        "score": 0.4334
+                        "score": 0.4244
                     },
                     {
                         "keyword": "control economic",
-                        "score": 0.2709
+                        "score": 0.2842
                     },
                     {
                         "keyword": "control",
-                        "score": 0.2584
-                    },
-                    {
-                        "keyword": "policy",
-                        "score": 0.2135
+                        "score": 0.2713
                     },
                     {
                         "keyword": "sanction",
-                        "score": 0.2052
+                        "score": 0.2012
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1954
                     },
                     {
                         "keyword": "economic",
-                        "score": 0.1665
+                        "score": 0.1625
                     },
                     {
                         "keyword": "economic sanction",
-                        "score": 0.1486
+                        "score": 0.1555
                     },
                     {
                         "keyword": "economic sanctions",
-                        "score": 0.1354
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sanctions",
-                        "score": 0.1261
+                        "score": 0.1326
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1217
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1135
+                        "score": 0.1232
                     },
                     {
                         "keyword": "sanctions policy",
-                        "score": 0.1084
+                        "score": 0.1137
                     },
                     {
                         "keyword": "page export",
-                        "score": 0.104
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1066
                     },
                     {
                         "keyword": "service provider",
-                        "score": 0.1017
+                        "score": 0.0988
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.658938"
+                "processed_at": "2026-12-28T13:22:10.500225"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "export",
-                        "score": 0.4531
+                        "score": 0.4665
                     },
                     {
                         "keyword": "export control",
-                        "score": 0.4334
+                        "score": 0.4244
                     },
                     {
                         "keyword": "control economic",
-                        "score": 0.2709
+                        "score": 0.2842
                     },
                     {
                         "keyword": "control",
-                        "score": 0.2584
-                    },
-                    {
-                        "keyword": "policy",
-                        "score": 0.2135
+                        "score": 0.2713
                     },
                     {
                         "keyword": "sanction",
-                        "score": 0.2052
+                        "score": 0.2012
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1954
                     },
                     {
                         "keyword": "economic",
-                        "score": 0.1665
+                        "score": 0.1625
                     },
                     {
                         "keyword": "economic sanction",
-                        "score": 0.1486
+                        "score": 0.1555
                     },
                     {
                         "keyword": "economic sanctions",
-                        "score": 0.1354
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sanctions",
-                        "score": 0.1261
+                        "score": 0.1326
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1217
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1135
+                        "score": 0.1232
                     },
                     {
                         "keyword": "sanctions policy",
-                        "score": 0.1084
+                        "score": 0.1137
                     },
                     {
                         "keyword": "page export",
-                        "score": 0.104
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1066
                     },
                     {
                         "keyword": "service provider",
-                        "score": 0.1017
+                        "score": 0.0988
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.658938"
+                "processed_at": "2026-12-28T13:22:10.500225"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "export",
-                        "score": 0.4531
+                        "score": 0.4665
                     },
                     {
                         "keyword": "export control",
-                        "score": 0.4334
+                        "score": 0.4244
                     },
                     {
                         "keyword": "control economic",
-                        "score": 0.2709
+                        "score": 0.2842
                     },
                     {
                         "keyword": "control",
-                        "score": 0.2584
-                    },
-                    {
-                        "keyword": "policy",
-                        "score": 0.2135
+                        "score": 0.2713
                     },
                     {
                         "keyword": "sanction",
-                        "score": 0.2052
+                        "score": 0.2012
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1954
                     },
                     {
                         "keyword": "economic",
-                        "score": 0.1665
+                        "score": 0.1625
                     },
                     {
                         "keyword": "economic sanction",
-                        "score": 0.1486
+                        "score": 0.1555
                     },
                     {
                         "keyword": "economic sanctions",
-                        "score": 0.1354
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sanctions",
-                        "score": 0.1261
+                        "score": 0.1326
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1217
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1135
+                        "score": 0.1232
                     },
                     {
                         "keyword": "sanctions policy",
-                        "score": 0.1084
+                        "score": 0.1137
                     },
                     {
                         "keyword": "page export",
-                        "score": 0.104
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1066
                     },
                     {
                         "keyword": "service provider",
-                        "score": 0.1017
+                        "score": 0.0988
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.658938"
+                "processed_at": "2026-12-28T13:22:10.500225"
             }
         },
         {
@@ -557,66 +557,66 @@
                 "keywords": [
                     {
                         "keyword": "export",
-                        "score": 0.4531
+                        "score": 0.4665
                     },
                     {
                         "keyword": "export control",
-                        "score": 0.4334
+                        "score": 0.4244
                     },
                     {
                         "keyword": "control economic",
-                        "score": 0.2709
+                        "score": 0.2842
                     },
                     {
                         "keyword": "control",
-                        "score": 0.2584
-                    },
-                    {
-                        "keyword": "policy",
-                        "score": 0.2135
+                        "score": 0.2713
                     },
                     {
                         "keyword": "sanction",
-                        "score": 0.2052
+                        "score": 0.2012
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1954
                     },
                     {
                         "keyword": "economic",
-                        "score": 0.1665
+                        "score": 0.1625
                     },
                     {
                         "keyword": "economic sanction",
-                        "score": 0.1486
+                        "score": 0.1555
                     },
                     {
                         "keyword": "economic sanctions",
-                        "score": 0.1354
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sanctions",
-                        "score": 0.1261
+                        "score": 0.1326
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1217
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1135
+                        "score": 0.1232
                     },
                     {
                         "keyword": "sanctions policy",
-                        "score": 0.1084
+                        "score": 0.1137
                     },
                     {
                         "keyword": "page export",
-                        "score": 0.104
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1066
                     },
                     {
                         "keyword": "service provider",
-                        "score": 0.1017
+                        "score": 0.0988
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.658938"
+                "processed_at": "2026-12-28T13:22:10.500225"
             }
         },
         {
@@ -633,66 +633,66 @@
                 "keywords": [
                     {
                         "keyword": "export",
-                        "score": 0.4531
+                        "score": 0.4665
                     },
                     {
                         "keyword": "export control",
-                        "score": 0.4334
+                        "score": 0.4244
                     },
                     {
                         "keyword": "control economic",
-                        "score": 0.2709
+                        "score": 0.2842
                     },
                     {
                         "keyword": "control",
-                        "score": 0.2584
-                    },
-                    {
-                        "keyword": "policy",
-                        "score": 0.2135
+                        "score": 0.2713
                     },
                     {
                         "keyword": "sanction",
-                        "score": 0.2052
+                        "score": 0.2012
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1954
                     },
                     {
                         "keyword": "economic",
-                        "score": 0.1665
+                        "score": 0.1625
                     },
                     {
                         "keyword": "economic sanction",
-                        "score": 0.1486
+                        "score": 0.1555
                     },
                     {
                         "keyword": "economic sanctions",
-                        "score": 0.1354
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sanctions",
-                        "score": 0.1261
+                        "score": 0.1326
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1217
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1135
+                        "score": 0.1232
                     },
                     {
                         "keyword": "sanctions policy",
-                        "score": 0.1084
+                        "score": 0.1137
                     },
                     {
                         "keyword": "page export",
-                        "score": 0.104
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1066
                     },
                     {
                         "keyword": "service provider",
-                        "score": 0.1017
+                        "score": 0.0988
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.658938"
+                "processed_at": "2026-12-28T13:22:10.500225"
             }
         },
         {
@@ -709,66 +709,66 @@
                 "keywords": [
                     {
                         "keyword": "export",
-                        "score": 0.4531
+                        "score": 0.4665
                     },
                     {
                         "keyword": "export control",
-                        "score": 0.4334
+                        "score": 0.4244
                     },
                     {
                         "keyword": "control economic",
-                        "score": 0.2709
+                        "score": 0.2842
                     },
                     {
                         "keyword": "control",
-                        "score": 0.2584
-                    },
-                    {
-                        "keyword": "policy",
-                        "score": 0.2135
+                        "score": 0.2713
                     },
                     {
                         "keyword": "sanction",
-                        "score": 0.2052
+                        "score": 0.2012
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1954
                     },
                     {
                         "keyword": "economic",
-                        "score": 0.1665
+                        "score": 0.1625
                     },
                     {
                         "keyword": "economic sanction",
-                        "score": 0.1486
+                        "score": 0.1555
                     },
                     {
                         "keyword": "economic sanctions",
-                        "score": 0.1354
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sanctions",
-                        "score": 0.1261
+                        "score": 0.1326
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1217
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1135
+                        "score": 0.1232
                     },
                     {
                         "keyword": "sanctions policy",
-                        "score": 0.1084
+                        "score": 0.1137
                     },
                     {
                         "keyword": "page export",
-                        "score": 0.104
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1066
                     },
                     {
                         "keyword": "service provider",
-                        "score": 0.1017
+                        "score": 0.0988
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.658938"
+                "processed_at": "2026-12-28T13:22:10.500225"
             }
         },
         {
@@ -785,66 +785,66 @@
                 "keywords": [
                     {
                         "keyword": "export",
-                        "score": 0.4531
+                        "score": 0.4665
                     },
                     {
                         "keyword": "export control",
-                        "score": 0.4334
+                        "score": 0.4244
                     },
                     {
                         "keyword": "control economic",
-                        "score": 0.2709
+                        "score": 0.2842
                     },
                     {
                         "keyword": "control",
-                        "score": 0.2584
-                    },
-                    {
-                        "keyword": "policy",
-                        "score": 0.2135
+                        "score": 0.2713
                     },
                     {
                         "keyword": "sanction",
-                        "score": 0.2052
+                        "score": 0.2012
+                    },
+                    {
+                        "keyword": "policy",
+                        "score": 0.1954
                     },
                     {
                         "keyword": "economic",
-                        "score": 0.1665
+                        "score": 0.1625
                     },
                     {
                         "keyword": "economic sanction",
-                        "score": 0.1486
+                        "score": 0.1555
                     },
                     {
                         "keyword": "economic sanctions",
-                        "score": 0.1354
+                        "score": 0.1421
                     },
                     {
                         "keyword": "sanctions",
-                        "score": 0.1261
+                        "score": 0.1326
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1217
-                    },
-                    {
-                        "keyword": "employee",
-                        "score": 0.1135
+                        "score": 0.1232
                     },
                     {
                         "keyword": "sanctions policy",
-                        "score": 0.1084
+                        "score": 0.1137
                     },
                     {
                         "keyword": "page export",
-                        "score": 0.104
+                        "score": 0.1088
+                    },
+                    {
+                        "keyword": "employee",
+                        "score": 0.1066
                     },
                     {
                         "keyword": "service provider",
-                        "score": 0.1017
+                        "score": 0.0988
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:51.658938"
+                "processed_at": "2026-12-28T13:22:10.500225"
             }
         }
     ]

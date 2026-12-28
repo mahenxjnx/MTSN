@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:32.027701"
+        "chunked_at": "2026-12-28T13:22:57.081606"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "financial",
-                        "score": 0.2509
+                        "score": 0.2523
                     },
                     {
                         "keyword": "financial year",
-                        "score": 0.2208
+                        "score": 0.2206
                     },
                     {
                         "keyword": "dividend",
-                        "score": 0.1914
-                    },
-                    {
-                        "keyword": "year",
-                        "score": 0.1705
-                    },
-                    {
-                        "keyword": "final dividend",
-                        "score": 0.1612
+                        "score": 0.1985
                     },
                     {
                         "keyword": "end march",
-                        "score": 0.161
+                        "score": 0.1665
                     },
                     {
-                        "keyword": "march",
-                        "score": 0.1392
+                        "keyword": "final dividend",
+                        "score": 0.1658
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1353
+                        "keyword": "year",
+                        "score": 0.1654
                     },
                     {
                         "keyword": "year end",
-                        "score": 0.135
+                        "score": 0.1406
                     },
                     {
-                        "keyword": "final",
-                        "score": 0.1325
+                        "keyword": "march",
+                        "score": 0.1367
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1325
+                        "score": 0.1323
+                    },
+                    {
+                        "keyword": "final",
+                        "score": 0.1323
                     },
                     {
                         "keyword": "quarter financial",
-                        "score": 0.1266
+                        "score": 0.1305
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1303
                     },
                     {
                         "keyword": "equity share",
-                        "score": 0.1203
+                        "score": 0.1242
                     },
                     {
                         "keyword": "sebi",
-                        "score": 0.1193
+                        "score": 0.1241
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.115
+                        "score": 0.1189
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:16.003320"
+                "processed_at": "2026-12-28T13:22:37.182931"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "financial",
-                        "score": 0.2509
+                        "score": 0.2523
                     },
                     {
                         "keyword": "financial year",
-                        "score": 0.2208
+                        "score": 0.2206
                     },
                     {
                         "keyword": "dividend",
-                        "score": 0.1914
-                    },
-                    {
-                        "keyword": "year",
-                        "score": 0.1705
-                    },
-                    {
-                        "keyword": "final dividend",
-                        "score": 0.1612
+                        "score": 0.1985
                     },
                     {
                         "keyword": "end march",
-                        "score": 0.161
+                        "score": 0.1665
                     },
                     {
-                        "keyword": "march",
-                        "score": 0.1392
+                        "keyword": "final dividend",
+                        "score": 0.1658
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1353
+                        "keyword": "year",
+                        "score": 0.1654
                     },
                     {
                         "keyword": "year end",
-                        "score": 0.135
+                        "score": 0.1406
                     },
                     {
-                        "keyword": "final",
-                        "score": 0.1325
+                        "keyword": "march",
+                        "score": 0.1367
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1325
+                        "score": 0.1323
+                    },
+                    {
+                        "keyword": "final",
+                        "score": 0.1323
                     },
                     {
                         "keyword": "quarter financial",
-                        "score": 0.1266
+                        "score": 0.1305
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1303
                     },
                     {
                         "keyword": "equity share",
-                        "score": 0.1203
+                        "score": 0.1242
                     },
                     {
                         "keyword": "sebi",
-                        "score": 0.1193
+                        "score": 0.1241
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.115
+                        "score": 0.1189
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:16.003320"
+                "processed_at": "2026-12-28T13:22:37.182931"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "financial",
-                        "score": 0.2509
+                        "score": 0.2523
                     },
                     {
                         "keyword": "financial year",
-                        "score": 0.2208
+                        "score": 0.2206
                     },
                     {
                         "keyword": "dividend",
-                        "score": 0.1914
-                    },
-                    {
-                        "keyword": "year",
-                        "score": 0.1705
-                    },
-                    {
-                        "keyword": "final dividend",
-                        "score": 0.1612
+                        "score": 0.1985
                     },
                     {
                         "keyword": "end march",
-                        "score": 0.161
+                        "score": 0.1665
                     },
                     {
-                        "keyword": "march",
-                        "score": 0.1392
+                        "keyword": "final dividend",
+                        "score": 0.1658
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1353
+                        "keyword": "year",
+                        "score": 0.1654
                     },
                     {
                         "keyword": "year end",
-                        "score": 0.135
+                        "score": 0.1406
                     },
                     {
-                        "keyword": "final",
-                        "score": 0.1325
+                        "keyword": "march",
+                        "score": 0.1367
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1325
+                        "score": 0.1323
+                    },
+                    {
+                        "keyword": "final",
+                        "score": 0.1323
                     },
                     {
                         "keyword": "quarter financial",
-                        "score": 0.1266
+                        "score": 0.1305
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1303
                     },
                     {
                         "keyword": "equity share",
-                        "score": 0.1203
+                        "score": 0.1242
                     },
                     {
                         "keyword": "sebi",
-                        "score": 0.1193
+                        "score": 0.1241
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.115
+                        "score": 0.1189
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:16.003320"
+                "processed_at": "2026-12-28T13:22:37.182931"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "financial",
-                        "score": 0.2509
+                        "score": 0.2523
                     },
                     {
                         "keyword": "financial year",
-                        "score": 0.2208
+                        "score": 0.2206
                     },
                     {
                         "keyword": "dividend",
-                        "score": 0.1914
-                    },
-                    {
-                        "keyword": "year",
-                        "score": 0.1705
-                    },
-                    {
-                        "keyword": "final dividend",
-                        "score": 0.1612
+                        "score": 0.1985
                     },
                     {
                         "keyword": "end march",
-                        "score": 0.161
+                        "score": 0.1665
                     },
                     {
-                        "keyword": "march",
-                        "score": 0.1392
+                        "keyword": "final dividend",
+                        "score": 0.1658
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1353
+                        "keyword": "year",
+                        "score": 0.1654
                     },
                     {
                         "keyword": "year end",
-                        "score": 0.135
+                        "score": 0.1406
                     },
                     {
-                        "keyword": "final",
-                        "score": 0.1325
+                        "keyword": "march",
+                        "score": 0.1367
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1325
+                        "score": 0.1323
+                    },
+                    {
+                        "keyword": "final",
+                        "score": 0.1323
                     },
                     {
                         "keyword": "quarter financial",
-                        "score": 0.1266
+                        "score": 0.1305
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1303
                     },
                     {
                         "keyword": "equity share",
-                        "score": 0.1203
+                        "score": 0.1242
                     },
                     {
                         "keyword": "sebi",
-                        "score": 0.1193
+                        "score": 0.1241
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.115
+                        "score": 0.1189
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:16.003320"
+                "processed_at": "2026-12-28T13:22:37.182931"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "financial",
-                        "score": 0.2509
+                        "score": 0.2523
                     },
                     {
                         "keyword": "financial year",
-                        "score": 0.2208
+                        "score": 0.2206
                     },
                     {
                         "keyword": "dividend",
-                        "score": 0.1914
-                    },
-                    {
-                        "keyword": "year",
-                        "score": 0.1705
-                    },
-                    {
-                        "keyword": "final dividend",
-                        "score": 0.1612
+                        "score": 0.1985
                     },
                     {
                         "keyword": "end march",
-                        "score": 0.161
+                        "score": 0.1665
                     },
                     {
-                        "keyword": "march",
-                        "score": 0.1392
+                        "keyword": "final dividend",
+                        "score": 0.1658
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1353
+                        "keyword": "year",
+                        "score": 0.1654
                     },
                     {
                         "keyword": "year end",
-                        "score": 0.135
+                        "score": 0.1406
                     },
                     {
-                        "keyword": "final",
-                        "score": 0.1325
+                        "keyword": "march",
+                        "score": 0.1367
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1325
+                        "score": 0.1323
+                    },
+                    {
+                        "keyword": "final",
+                        "score": 0.1323
                     },
                     {
                         "keyword": "quarter financial",
-                        "score": 0.1266
+                        "score": 0.1305
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1303
                     },
                     {
                         "keyword": "equity share",
-                        "score": 0.1203
+                        "score": 0.1242
                     },
                     {
                         "keyword": "sebi",
-                        "score": 0.1193
+                        "score": 0.1241
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.115
+                        "score": 0.1189
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:16.003320"
+                "processed_at": "2026-12-28T13:22:37.182931"
             }
         },
         {
@@ -405,66 +405,66 @@
                 "keywords": [
                     {
                         "keyword": "financial",
-                        "score": 0.2509
+                        "score": 0.2523
                     },
                     {
                         "keyword": "financial year",
-                        "score": 0.2208
+                        "score": 0.2206
                     },
                     {
                         "keyword": "dividend",
-                        "score": 0.1914
-                    },
-                    {
-                        "keyword": "year",
-                        "score": 0.1705
-                    },
-                    {
-                        "keyword": "final dividend",
-                        "score": 0.1612
+                        "score": 0.1985
                     },
                     {
                         "keyword": "end march",
-                        "score": 0.161
+                        "score": 0.1665
                     },
                     {
-                        "keyword": "march",
-                        "score": 0.1392
+                        "keyword": "final dividend",
+                        "score": 0.1658
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1353
+                        "keyword": "year",
+                        "score": 0.1654
                     },
                     {
                         "keyword": "year end",
-                        "score": 0.135
+                        "score": 0.1406
                     },
                     {
-                        "keyword": "final",
-                        "score": 0.1325
+                        "keyword": "march",
+                        "score": 0.1367
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1325
+                        "score": 0.1323
+                    },
+                    {
+                        "keyword": "final",
+                        "score": 0.1323
                     },
                     {
                         "keyword": "quarter financial",
-                        "score": 0.1266
+                        "score": 0.1305
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1303
                     },
                     {
                         "keyword": "equity share",
-                        "score": 0.1203
+                        "score": 0.1242
                     },
                     {
                         "keyword": "sebi",
-                        "score": 0.1193
+                        "score": 0.1241
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.115
+                        "score": 0.1189
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:16.003320"
+                "processed_at": "2026-12-28T13:22:37.182931"
             }
         },
         {
@@ -481,66 +481,66 @@
                 "keywords": [
                     {
                         "keyword": "financial",
-                        "score": 0.2509
+                        "score": 0.2523
                     },
                     {
                         "keyword": "financial year",
-                        "score": 0.2208
+                        "score": 0.2206
                     },
                     {
                         "keyword": "dividend",
-                        "score": 0.1914
-                    },
-                    {
-                        "keyword": "year",
-                        "score": 0.1705
-                    },
-                    {
-                        "keyword": "final dividend",
-                        "score": 0.1612
+                        "score": 0.1985
                     },
                     {
                         "keyword": "end march",
-                        "score": 0.161
+                        "score": 0.1665
                     },
                     {
-                        "keyword": "march",
-                        "score": 0.1392
+                        "keyword": "final dividend",
+                        "score": 0.1658
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1353
+                        "keyword": "year",
+                        "score": 0.1654
                     },
                     {
                         "keyword": "year end",
-                        "score": 0.135
+                        "score": 0.1406
                     },
                     {
-                        "keyword": "final",
-                        "score": 0.1325
+                        "keyword": "march",
+                        "score": 0.1367
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1325
+                        "score": 0.1323
+                    },
+                    {
+                        "keyword": "final",
+                        "score": 0.1323
                     },
                     {
                         "keyword": "quarter financial",
-                        "score": 0.1266
+                        "score": 0.1305
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1303
                     },
                     {
                         "keyword": "equity share",
-                        "score": 0.1203
+                        "score": 0.1242
                     },
                     {
                         "keyword": "sebi",
-                        "score": 0.1193
+                        "score": 0.1241
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.115
+                        "score": 0.1189
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:16.003320"
+                "processed_at": "2026-12-28T13:22:37.182931"
             }
         },
         {
@@ -557,66 +557,66 @@
                 "keywords": [
                     {
                         "keyword": "financial",
-                        "score": 0.2509
+                        "score": 0.2523
                     },
                     {
                         "keyword": "financial year",
-                        "score": 0.2208
+                        "score": 0.2206
                     },
                     {
                         "keyword": "dividend",
-                        "score": 0.1914
-                    },
-                    {
-                        "keyword": "year",
-                        "score": 0.1705
-                    },
-                    {
-                        "keyword": "final dividend",
-                        "score": 0.1612
+                        "score": 0.1985
                     },
                     {
                         "keyword": "end march",
-                        "score": 0.161
+                        "score": 0.1665
                     },
                     {
-                        "keyword": "march",
-                        "score": 0.1392
+                        "keyword": "final dividend",
+                        "score": 0.1658
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1353
+                        "keyword": "year",
+                        "score": 0.1654
                     },
                     {
                         "keyword": "year end",
-                        "score": 0.135
+                        "score": 0.1406
                     },
                     {
-                        "keyword": "final",
-                        "score": 0.1325
+                        "keyword": "march",
+                        "score": 0.1367
                     },
                     {
                         "keyword": "phone",
-                        "score": 0.1325
+                        "score": 0.1323
+                    },
+                    {
+                        "keyword": "final",
+                        "score": 0.1323
                     },
                     {
                         "keyword": "quarter financial",
-                        "score": 0.1266
+                        "score": 0.1305
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1303
                     },
                     {
                         "keyword": "equity share",
-                        "score": 0.1203
+                        "score": 0.1242
                     },
                     {
                         "keyword": "sebi",
-                        "score": 0.1193
+                        "score": 0.1241
                     },
                     {
                         "keyword": "yoy",
-                        "score": 0.115
+                        "score": 0.1189
                     }
                 ],
-                "processed_at": "2026-12-25T11:03:16.003320"
+                "processed_at": "2026-12-28T13:22:37.182931"
             }
         }
     ]

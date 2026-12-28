@@ -4,7 +4,7 @@
         "source_type": "website",
         "source_url": "https://www.motherson.com/cookies-policy",
         "title": "Cookies policy - Motherson Group",
-        "processed_at": "2026-12-25T11:02:38.463271"
+        "processed_at": "2026-12-28T13:21:54.935741"
     },
     "processed_text": "Cookies policy By using our websites, you consent to the use of those cookies that your browser accepts based on your browser settings. The default setting on most browsers is to accept all cookies. You may, however, set your browser to notify you before cookies are accepted, to accept or reject only certain cookies, or to reject all cookies. For more information on cookie settings and how to change them, please click here for the most common browsers: Google Chrome: Internet Explorer: Microsoft Edge: Mozilla Firefox: Opera: Safari: We would like to point out that setting changes always only affect the respective browser. If you use different browsers, the settings must also be changed separately. In addition, you can delete cookies from your storage medium at any time. For further information, please refer to the help function of your browser or operating system. The most common types of cookies are explained below for your information. Essential/necessary cookies These cookies are essential for the functioning of our website. This includes, for example, issue of anonymous session IDs to summarize multiple queries to a web server, or ensuring fault-free functioning of registrations and orders. Functionality Cookies These cookies help us to save your chosen settings or support other functions when you are navigating our website. They allow us, for example, to remember your preferred settings for your next visit or save your login data for certain areas of our website. Performance/statistics cookies These cookies collect information about how you use our website (e.g. which Internet browser you use, how often you visit our website, which pages you open, or how long you stay on our website). These cookies do not store any information that enables visitors to be personally identified. The information collected with the help of these cookies is aggregated, and thus anonymous. The following cookies are used on this website: Vimeo Google Maps Google Analytics",
     "sentences": [
@@ -618,63 +618,63 @@
     "keywords": [
         {
             "keyword": "cookie",
-            "score": 0.7778
+            "score": 0.791
         },
         {
             "keyword": "browser",
-            "score": 0.4118
+            "score": 0.3908
         },
         {
             "keyword": "setting",
-            "score": 0.1908
+            "score": 0.1952
         },
         {
             "keyword": "website",
-            "score": 0.1587
+            "score": 0.1442
         },
         {
             "keyword": "google",
-            "score": 0.1373
+            "score": 0.1396
         },
         {
             "keyword": "information",
-            "score": 0.1232
+            "score": 0.1182
         },
         {
             "keyword": "accept",
-            "score": 0.1223
+            "score": 0.1166
         },
         {
             "keyword": "use",
-            "score": 0.0852
+            "score": 0.0825
+        },
+        {
+            "keyword": "anonymous",
+            "score": 0.0781
         },
         {
             "keyword": "functioning",
-            "score": 0.0763
+            "score": 0.0781
         },
         {
             "keyword": "internet",
-            "score": 0.073
-        },
-        {
-            "keyword": "change",
-            "score": 0.0676
-        },
-        {
-            "keyword": "collect",
-            "score": 0.0674
+            "score": 0.0748
         },
         {
             "keyword": "common",
-            "score": 0.0651
+            "score": 0.0671
         },
         {
-            "keyword": "example",
-            "score": 0.0631
+            "keyword": "collect",
+            "score": 0.065
+        },
+        {
+            "keyword": "change",
+            "score": 0.065
         },
         {
             "keyword": "visit",
-            "score": 0.0611
+            "score": 0.0598
         }
     ]
 }

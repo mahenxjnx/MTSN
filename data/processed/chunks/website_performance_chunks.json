@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:34.831071"
+        "chunked_at": "2026-12-28T13:22:59.517169"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "trust",
-                        "score": 0.2261
+                        "score": 0.2286
                     },
                     {
                         "keyword": "mswil",
-                        "score": 0.2063
+                        "score": 0.2128
                     },
                     {
                         "keyword": "return",
-                        "score": 0.2045
+                        "score": 0.2064
                     },
                     {
                         "keyword": "acquisition",
-                        "score": 0.1739
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1728
+                        "score": 0.1771
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.1673
+                        "score": 0.174
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.171
                     },
                     {
                         "keyword": "performance",
-                        "score": 0.1666
+                        "score": 0.1672
                     },
                     {
                         "keyword": "president",
-                        "score": 0.1578
-                    },
-                    {
-                        "keyword": "long term",
-                        "score": 0.1554
+                        "score": 0.163
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1501
+                        "score": 0.1575
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1392
+                        "keyword": "long term",
+                        "score": 0.1575
                     },
                     {
                         "keyword": "long",
-                        "score": 0.1381
+                        "score": 0.1396
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1339
+                    },
+                    {
+                        "keyword": "limited samil",
+                        "score": 0.1304
+                    },
+                    {
+                        "keyword": "value stakeholder",
+                        "score": 0.1304
                     },
                     {
                         "keyword": "create",
-                        "score": 0.1359
-                    },
-                    {
-                        "keyword": "term",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "entity",
-                        "score": 0.1321
+                        "score": 0.1283
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.679750"
+                "processed_at": "2026-12-28T13:21:56.192255"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "trust",
-                        "score": 0.2261
+                        "score": 0.2286
                     },
                     {
                         "keyword": "mswil",
-                        "score": 0.2063
+                        "score": 0.2128
                     },
                     {
                         "keyword": "return",
-                        "score": 0.2045
+                        "score": 0.2064
                     },
                     {
                         "keyword": "acquisition",
-                        "score": 0.1739
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1728
+                        "score": 0.1771
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.1673
+                        "score": 0.174
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.171
                     },
                     {
                         "keyword": "performance",
-                        "score": 0.1666
+                        "score": 0.1672
                     },
                     {
                         "keyword": "president",
-                        "score": 0.1578
-                    },
-                    {
-                        "keyword": "long term",
-                        "score": 0.1554
+                        "score": 0.163
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1501
+                        "score": 0.1575
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1392
+                        "keyword": "long term",
+                        "score": 0.1575
                     },
                     {
                         "keyword": "long",
-                        "score": 0.1381
+                        "score": 0.1396
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1339
+                    },
+                    {
+                        "keyword": "limited samil",
+                        "score": 0.1304
+                    },
+                    {
+                        "keyword": "value stakeholder",
+                        "score": 0.1304
                     },
                     {
                         "keyword": "create",
-                        "score": 0.1359
-                    },
-                    {
-                        "keyword": "term",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "entity",
-                        "score": 0.1321
+                        "score": 0.1283
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.679750"
+                "processed_at": "2026-12-28T13:21:56.192255"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "trust",
-                        "score": 0.2261
+                        "score": 0.2286
                     },
                     {
                         "keyword": "mswil",
-                        "score": 0.2063
+                        "score": 0.2128
                     },
                     {
                         "keyword": "return",
-                        "score": 0.2045
+                        "score": 0.2064
                     },
                     {
                         "keyword": "acquisition",
-                        "score": 0.1739
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1728
+                        "score": 0.1771
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.1673
+                        "score": 0.174
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.171
                     },
                     {
                         "keyword": "performance",
-                        "score": 0.1666
+                        "score": 0.1672
                     },
                     {
                         "keyword": "president",
-                        "score": 0.1578
-                    },
-                    {
-                        "keyword": "long term",
-                        "score": 0.1554
+                        "score": 0.163
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1501
+                        "score": 0.1575
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1392
+                        "keyword": "long term",
+                        "score": 0.1575
                     },
                     {
                         "keyword": "long",
-                        "score": 0.1381
+                        "score": 0.1396
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1339
+                    },
+                    {
+                        "keyword": "limited samil",
+                        "score": 0.1304
+                    },
+                    {
+                        "keyword": "value stakeholder",
+                        "score": 0.1304
                     },
                     {
                         "keyword": "create",
-                        "score": 0.1359
-                    },
-                    {
-                        "keyword": "term",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "entity",
-                        "score": 0.1321
+                        "score": 0.1283
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.679750"
+                "processed_at": "2026-12-28T13:21:56.192255"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "trust",
-                        "score": 0.2261
+                        "score": 0.2286
                     },
                     {
                         "keyword": "mswil",
-                        "score": 0.2063
+                        "score": 0.2128
                     },
                     {
                         "keyword": "return",
-                        "score": 0.2045
+                        "score": 0.2064
                     },
                     {
                         "keyword": "acquisition",
-                        "score": 0.1739
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1728
+                        "score": 0.1771
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.1673
+                        "score": 0.174
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.171
                     },
                     {
                         "keyword": "performance",
-                        "score": 0.1666
+                        "score": 0.1672
                     },
                     {
                         "keyword": "president",
-                        "score": 0.1578
-                    },
-                    {
-                        "keyword": "long term",
-                        "score": 0.1554
+                        "score": 0.163
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1501
+                        "score": 0.1575
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1392
+                        "keyword": "long term",
+                        "score": 0.1575
                     },
                     {
                         "keyword": "long",
-                        "score": 0.1381
+                        "score": 0.1396
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1339
+                    },
+                    {
+                        "keyword": "limited samil",
+                        "score": 0.1304
+                    },
+                    {
+                        "keyword": "value stakeholder",
+                        "score": 0.1304
                     },
                     {
                         "keyword": "create",
-                        "score": 0.1359
-                    },
-                    {
-                        "keyword": "term",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "entity",
-                        "score": 0.1321
+                        "score": 0.1283
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.679750"
+                "processed_at": "2026-12-28T13:21:56.192255"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "trust",
-                        "score": 0.2261
+                        "score": 0.2286
                     },
                     {
                         "keyword": "mswil",
-                        "score": 0.2063
+                        "score": 0.2128
                     },
                     {
                         "keyword": "return",
-                        "score": 0.2045
+                        "score": 0.2064
                     },
                     {
                         "keyword": "acquisition",
-                        "score": 0.1739
-                    },
-                    {
-                        "keyword": "motherson",
-                        "score": 0.1728
+                        "score": 0.1771
                     },
                     {
                         "keyword": "samil",
-                        "score": 0.1673
+                        "score": 0.174
+                    },
+                    {
+                        "keyword": "motherson",
+                        "score": 0.171
                     },
                     {
                         "keyword": "performance",
-                        "score": 0.1666
+                        "score": 0.1672
                     },
                     {
                         "keyword": "president",
-                        "score": 0.1578
-                    },
-                    {
-                        "keyword": "long term",
-                        "score": 0.1554
+                        "score": 0.163
                     },
                     {
                         "keyword": "growth",
-                        "score": 0.1501
+                        "score": 0.1575
                     },
                     {
-                        "keyword": "company",
-                        "score": 0.1392
+                        "keyword": "long term",
+                        "score": 0.1575
                     },
                     {
                         "keyword": "long",
-                        "score": 0.1381
+                        "score": 0.1396
+                    },
+                    {
+                        "keyword": "company",
+                        "score": 0.1339
+                    },
+                    {
+                        "keyword": "limited samil",
+                        "score": 0.1304
+                    },
+                    {
+                        "keyword": "value stakeholder",
+                        "score": 0.1304
                     },
                     {
                         "keyword": "create",
-                        "score": 0.1359
-                    },
-                    {
-                        "keyword": "term",
-                        "score": 0.1337
-                    },
-                    {
-                        "keyword": "entity",
-                        "score": 0.1321
+                        "score": 0.1283
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:39.679750"
+                "processed_at": "2026-12-28T13:21:56.192255"
             }
         }
     ]

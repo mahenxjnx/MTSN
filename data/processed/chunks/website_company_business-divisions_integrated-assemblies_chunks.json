@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:32.947402"
+        "chunked_at": "2026-12-28T13:22:58.160694"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "module",
-                        "score": 0.4868
+                        "score": 0.4975
                     },
                     {
                         "keyword": "assembly",
-                        "score": 0.2447
+                        "score": 0.255
                     },
                     {
                         "keyword": "module assembly",
-                        "score": 0.2238
-                    },
-                    {
-                        "keyword": "ensure",
-                        "score": 0.1807
+                        "score": 0.2247
                     },
                     {
                         "keyword": "service",
-                        "score": 0.173
+                        "score": 0.167
                     },
                     {
-                        "keyword": "process",
-                        "score": 0.159
+                        "keyword": "ensure",
+                        "score": 0.1602
                     },
                     {
                         "keyword": "logistic",
-                        "score": 0.1465
+                        "score": 0.1499
+                    },
+                    {
+                        "keyword": "process",
+                        "score": 0.1417
                     },
                     {
                         "keyword": "efficient",
-                        "score": 0.1306
+                        "score": 0.129
                     },
                     {
                         "keyword": "strong",
-                        "score": 0.1249
+                        "score": 0.1268
                     },
                     {
                         "keyword": "functionality",
-                        "score": 0.1178
+                        "score": 0.118
                     },
                     {
                         "keyword": "quality",
-                        "score": 0.1124
+                        "score": 0.1116
                     },
                     {
                         "keyword": "value add",
-                        "score": 0.1119
-                    },
-                    {
-                        "keyword": "smooth",
-                        "score": 0.1119
-                    },
-                    {
-                        "keyword": "transportation",
-                        "score": 0.1027
+                        "score": 0.1076
                     },
                     {
                         "keyword": "expertise",
-                        "score": 0.0972
+                        "score": 0.1002
+                    },
+                    {
+                        "keyword": "transportation",
+                        "score": 0.0998
+                    },
+                    {
+                        "keyword": "advanced",
+                        "score": 0.0984
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:32.155034"
+                "processed_at": "2026-12-28T13:21:48.432918"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "module",
-                        "score": 0.4868
+                        "score": 0.4975
                     },
                     {
                         "keyword": "assembly",
-                        "score": 0.2447
+                        "score": 0.255
                     },
                     {
                         "keyword": "module assembly",
-                        "score": 0.2238
-                    },
-                    {
-                        "keyword": "ensure",
-                        "score": 0.1807
+                        "score": 0.2247
                     },
                     {
                         "keyword": "service",
-                        "score": 0.173
+                        "score": 0.167
                     },
                     {
-                        "keyword": "process",
-                        "score": 0.159
+                        "keyword": "ensure",
+                        "score": 0.1602
                     },
                     {
                         "keyword": "logistic",
-                        "score": 0.1465
+                        "score": 0.1499
+                    },
+                    {
+                        "keyword": "process",
+                        "score": 0.1417
                     },
                     {
                         "keyword": "efficient",
-                        "score": 0.1306
+                        "score": 0.129
                     },
                     {
                         "keyword": "strong",
-                        "score": 0.1249
+                        "score": 0.1268
                     },
                     {
                         "keyword": "functionality",
-                        "score": 0.1178
+                        "score": 0.118
                     },
                     {
                         "keyword": "quality",
-                        "score": 0.1124
+                        "score": 0.1116
                     },
                     {
                         "keyword": "value add",
-                        "score": 0.1119
-                    },
-                    {
-                        "keyword": "smooth",
-                        "score": 0.1119
-                    },
-                    {
-                        "keyword": "transportation",
-                        "score": 0.1027
+                        "score": 0.1076
                     },
                     {
                         "keyword": "expertise",
-                        "score": 0.0972
+                        "score": 0.1002
+                    },
+                    {
+                        "keyword": "transportation",
+                        "score": 0.0998
+                    },
+                    {
+                        "keyword": "advanced",
+                        "score": 0.0984
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:32.155034"
+                "processed_at": "2026-12-28T13:21:48.432918"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "module",
-                        "score": 0.4868
+                        "score": 0.4975
                     },
                     {
                         "keyword": "assembly",
-                        "score": 0.2447
+                        "score": 0.255
                     },
                     {
                         "keyword": "module assembly",
-                        "score": 0.2238
-                    },
-                    {
-                        "keyword": "ensure",
-                        "score": 0.1807
+                        "score": 0.2247
                     },
                     {
                         "keyword": "service",
-                        "score": 0.173
+                        "score": 0.167
                     },
                     {
-                        "keyword": "process",
-                        "score": 0.159
+                        "keyword": "ensure",
+                        "score": 0.1602
                     },
                     {
                         "keyword": "logistic",
-                        "score": 0.1465
+                        "score": 0.1499
+                    },
+                    {
+                        "keyword": "process",
+                        "score": 0.1417
                     },
                     {
                         "keyword": "efficient",
-                        "score": 0.1306
+                        "score": 0.129
                     },
                     {
                         "keyword": "strong",
-                        "score": 0.1249
+                        "score": 0.1268
                     },
                     {
                         "keyword": "functionality",
-                        "score": 0.1178
+                        "score": 0.118
                     },
                     {
                         "keyword": "quality",
-                        "score": 0.1124
+                        "score": 0.1116
                     },
                     {
                         "keyword": "value add",
-                        "score": 0.1119
-                    },
-                    {
-                        "keyword": "smooth",
-                        "score": 0.1119
-                    },
-                    {
-                        "keyword": "transportation",
-                        "score": 0.1027
+                        "score": 0.1076
                     },
                     {
                         "keyword": "expertise",
-                        "score": 0.0972
+                        "score": 0.1002
+                    },
+                    {
+                        "keyword": "transportation",
+                        "score": 0.0998
+                    },
+                    {
+                        "keyword": "advanced",
+                        "score": 0.0984
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:32.155034"
+                "processed_at": "2026-12-28T13:21:48.432918"
             }
         }
     ]

@@ -121,10 +121,15 @@ def collect_website_data(url):
             path = src.split("?")[0].lower()
 
             if (
-                alt and "logo" not in (alt + path).lower()
+                "logo" not in (alt + path).lower()
                 and path.endswith((".jpg", ".jpeg", ".png", ".webp"))
             ):
-                images.append({"src": urljoin(url, src), "alt": alt})
+                images.append({"src": urljoin(url, src), "alt": alt or title})
+
+        # No photo found: use the page's preview image
+        preview = soup.find("meta", property="og:image")
+        if not images and preview and "logo" not in preview.get("content", "logo").lower():
+            images.append({"src": urljoin(url, preview["content"]), "alt": title})
 
         # Prepare structured data
         page_data = {

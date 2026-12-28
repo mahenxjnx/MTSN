@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:33.005500"
+        "chunked_at": "2026-12-28T13:22:58.192661"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "compressor",
-                        "score": 0.4301
+                        "score": 0.4343
                     },
                     {
                         "keyword": "clutch",
-                        "score": 0.2846
+                        "score": 0.2854
                     },
                     {
                         "keyword": "lighting",
-                        "score": 0.2262
-                    },
-                    {
-                        "keyword": "air",
-                        "score": 0.2192
+                        "score": 0.2292
                     },
                     {
                         "keyword": "paint",
-                        "score": 0.2125
+                        "score": 0.2159
+                    },
+                    {
+                        "keyword": "air",
+                        "score": 0.2109
                     },
                     {
                         "keyword": "air compressor",
-                        "score": 0.2018
+                        "score": 0.2029
                     },
                     {
                         "keyword": "die",
-                        "score": 0.1518
+                        "score": 0.1533
                     },
                     {
                         "keyword": "coating",
-                        "score": 0.1436
-                    },
-                    {
-                        "keyword": "aluminium die",
-                        "score": 0.1342
+                        "score": 0.1462
                     },
                     {
                         "keyword": "die cast",
-                        "score": 0.1342
+                        "score": 0.1352
+                    },
+                    {
+                        "keyword": "aluminium die",
+                        "score": 0.1352
                     },
                     {
                         "keyword": "cast",
-                        "score": 0.1265
+                        "score": 0.1277
                     },
                     {
                         "keyword": "car",
-                        "score": 0.1209
+                        "score": 0.1241
                     },
                     {
                         "keyword": "assembly",
-                        "score": 0.1168
+                        "score": 0.1227
                     },
                     {
-                        "keyword": "intake",
-                        "score": 0.1153
+                        "keyword": "expertise",
+                        "score": 0.1156
                     },
                     {
-                        "keyword": "air intake",
-                        "score": 0.1153
+                        "keyword": "aluminium",
+                        "score": 0.1119
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:32.480741"
+                "processed_at": "2026-12-28T13:21:48.773388"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "compressor",
-                        "score": 0.4301
+                        "score": 0.4343
                     },
                     {
                         "keyword": "clutch",
-                        "score": 0.2846
+                        "score": 0.2854
                     },
                     {
                         "keyword": "lighting",
-                        "score": 0.2262
-                    },
-                    {
-                        "keyword": "air",
-                        "score": 0.2192
+                        "score": 0.2292
                     },
                     {
                         "keyword": "paint",
-                        "score": 0.2125
+                        "score": 0.2159
+                    },
+                    {
+                        "keyword": "air",
+                        "score": 0.2109
                     },
                     {
                         "keyword": "air compressor",
-                        "score": 0.2018
+                        "score": 0.2029
                     },
                     {
                         "keyword": "die",
-                        "score": 0.1518
+                        "score": 0.1533
                     },
                     {
                         "keyword": "coating",
-                        "score": 0.1436
-                    },
-                    {
-                        "keyword": "aluminium die",
-                        "score": 0.1342
+                        "score": 0.1462
                     },
                     {
                         "keyword": "die cast",
-                        "score": 0.1342
+                        "score": 0.1352
+                    },
+                    {
+                        "keyword": "aluminium die",
+                        "score": 0.1352
                     },
                     {
                         "keyword": "cast",
-                        "score": 0.1265
+                        "score": 0.1277
                     },
                     {
                         "keyword": "car",
-                        "score": 0.1209
+                        "score": 0.1241
                     },
                     {
                         "keyword": "assembly",
-                        "score": 0.1168
+                        "score": 0.1227
                     },
                     {
-                        "keyword": "intake",
-                        "score": 0.1153
+                        "keyword": "expertise",
+                        "score": 0.1156
                     },
                     {
-                        "keyword": "air intake",
-                        "score": 0.1153
+                        "keyword": "aluminium",
+                        "score": 0.1119
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:32.480741"
+                "processed_at": "2026-12-28T13:21:48.773388"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "compressor",
-                        "score": 0.4301
+                        "score": 0.4343
                     },
                     {
                         "keyword": "clutch",
-                        "score": 0.2846
+                        "score": 0.2854
                     },
                     {
                         "keyword": "lighting",
-                        "score": 0.2262
-                    },
-                    {
-                        "keyword": "air",
-                        "score": 0.2192
+                        "score": 0.2292
                     },
                     {
                         "keyword": "paint",
-                        "score": 0.2125
+                        "score": 0.2159
+                    },
+                    {
+                        "keyword": "air",
+                        "score": 0.2109
                     },
                     {
                         "keyword": "air compressor",
-                        "score": 0.2018
+                        "score": 0.2029
                     },
                     {
                         "keyword": "die",
-                        "score": 0.1518
+                        "score": 0.1533
                     },
                     {
                         "keyword": "coating",
-                        "score": 0.1436
-                    },
-                    {
-                        "keyword": "aluminium die",
-                        "score": 0.1342
+                        "score": 0.1462
                     },
                     {
                         "keyword": "die cast",
-                        "score": 0.1342
+                        "score": 0.1352
+                    },
+                    {
+                        "keyword": "aluminium die",
+                        "score": 0.1352
                     },
                     {
                         "keyword": "cast",
-                        "score": 0.1265
+                        "score": 0.1277
                     },
                     {
                         "keyword": "car",
-                        "score": 0.1209
+                        "score": 0.1241
                     },
                     {
                         "keyword": "assembly",
-                        "score": 0.1168
+                        "score": 0.1227
                     },
                     {
-                        "keyword": "intake",
-                        "score": 0.1153
+                        "keyword": "expertise",
+                        "score": 0.1156
                     },
                     {
-                        "keyword": "air intake",
-                        "score": 0.1153
+                        "keyword": "aluminium",
+                        "score": 0.1119
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:32.480741"
+                "processed_at": "2026-12-28T13:21:48.773388"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "compressor",
-                        "score": 0.4301
+                        "score": 0.4343
                     },
                     {
                         "keyword": "clutch",
-                        "score": 0.2846
+                        "score": 0.2854
                     },
                     {
                         "keyword": "lighting",
-                        "score": 0.2262
-                    },
-                    {
-                        "keyword": "air",
-                        "score": 0.2192
+                        "score": 0.2292
                     },
                     {
                         "keyword": "paint",
-                        "score": 0.2125
+                        "score": 0.2159
+                    },
+                    {
+                        "keyword": "air",
+                        "score": 0.2109
                     },
                     {
                         "keyword": "air compressor",
-                        "score": 0.2018
+                        "score": 0.2029
                     },
                     {
                         "keyword": "die",
-                        "score": 0.1518
+                        "score": 0.1533
                     },
                     {
                         "keyword": "coating",
-                        "score": 0.1436
-                    },
-                    {
-                        "keyword": "aluminium die",
-                        "score": 0.1342
+                        "score": 0.1462
                     },
                     {
                         "keyword": "die cast",
-                        "score": 0.1342
+                        "score": 0.1352
+                    },
+                    {
+                        "keyword": "aluminium die",
+                        "score": 0.1352
                     },
                     {
                         "keyword": "cast",
-                        "score": 0.1265
+                        "score": 0.1277
                     },
                     {
                         "keyword": "car",
-                        "score": 0.1209
+                        "score": 0.1241
                     },
                     {
                         "keyword": "assembly",
-                        "score": 0.1168
+                        "score": 0.1227
                     },
                     {
-                        "keyword": "intake",
-                        "score": 0.1153
+                        "keyword": "expertise",
+                        "score": 0.1156
                     },
                     {
-                        "keyword": "air intake",
-                        "score": 0.1153
+                        "keyword": "aluminium",
+                        "score": 0.1119
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:32.480741"
+                "processed_at": "2026-12-28T13:21:48.773388"
             }
         },
         {
@@ -329,66 +329,66 @@
                 "keywords": [
                     {
                         "keyword": "compressor",
-                        "score": 0.4301
+                        "score": 0.4343
                     },
                     {
                         "keyword": "clutch",
-                        "score": 0.2846
+                        "score": 0.2854
                     },
                     {
                         "keyword": "lighting",
-                        "score": 0.2262
-                    },
-                    {
-                        "keyword": "air",
-                        "score": 0.2192
+                        "score": 0.2292
                     },
                     {
                         "keyword": "paint",
-                        "score": 0.2125
+                        "score": 0.2159
+                    },
+                    {
+                        "keyword": "air",
+                        "score": 0.2109
                     },
                     {
                         "keyword": "air compressor",
-                        "score": 0.2018
+                        "score": 0.2029
                     },
                     {
                         "keyword": "die",
-                        "score": 0.1518
+                        "score": 0.1533
                     },
                     {
                         "keyword": "coating",
-                        "score": 0.1436
-                    },
-                    {
-                        "keyword": "aluminium die",
-                        "score": 0.1342
+                        "score": 0.1462
                     },
                     {
                         "keyword": "die cast",
-                        "score": 0.1342
+                        "score": 0.1352
+                    },
+                    {
+                        "keyword": "aluminium die",
+                        "score": 0.1352
                     },
                     {
                         "keyword": "cast",
-                        "score": 0.1265
+                        "score": 0.1277
                     },
                     {
                         "keyword": "car",
-                        "score": 0.1209
+                        "score": 0.1241
                     },
                     {
                         "keyword": "assembly",
-                        "score": 0.1168
+                        "score": 0.1227
                     },
                     {
-                        "keyword": "intake",
-                        "score": 0.1153
+                        "keyword": "expertise",
+                        "score": 0.1156
                     },
                     {
-                        "keyword": "air intake",
-                        "score": 0.1153
+                        "keyword": "aluminium",
+                        "score": 0.1119
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:32.480741"
+                "processed_at": "2026-12-28T13:21:48.773388"
             }
         }
     ]

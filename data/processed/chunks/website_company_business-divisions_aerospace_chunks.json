@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:32.806473"
+        "chunked_at": "2026-12-28T13:22:57.941968"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "aerospace",
-                        "score": 0.4477
+                        "score": 0.4569
                     },
                     {
                         "keyword": "division",
-                        "score": 0.3272
+                        "score": 0.3378
                     },
                     {
                         "keyword": "sub assembly",
-                        "score": 0.2179
-                    },
-                    {
-                        "keyword": "sub",
-                        "score": 0.1946
+                        "score": 0.2186
                     },
                     {
                         "keyword": "component",
-                        "score": 0.1941
+                        "score": 0.198
+                    },
+                    {
+                        "keyword": "sub",
+                        "score": 0.1705
                     },
                     {
                         "keyword": "aero",
-                        "score": 0.1394
+                        "score": 0.1401
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.1321
+                        "score": 0.1357
                     },
                     {
                         "keyword": "wiring",
-                        "score": 0.1272
+                        "score": 0.131
                     },
                     {
                         "keyword": "facility number",
-                        "score": 0.1183
-                    },
-                    {
-                        "keyword": "address",
-                        "score": 0.1165
+                        "score": 0.1197
                     },
                     {
                         "keyword": "private limited",
-                        "score": 0.115
-                    },
-                    {
-                        "keyword": "find complete",
-                        "score": 0.112
-                    },
-                    {
-                        "keyword": "complete address",
-                        "score": 0.112
+                        "score": 0.1165
                     },
                     {
                         "keyword": "assembly",
-                        "score": 0.1108
+                        "score": 0.1152
                     },
                     {
-                        "keyword": "private",
-                        "score": 0.1066
+                        "keyword": "complete address",
+                        "score": 0.1136
+                    },
+                    {
+                        "keyword": "find complete",
+                        "score": 0.1136
+                    },
+                    {
+                        "keyword": "address",
+                        "score": 0.1085
+                    },
+                    {
+                        "keyword": "directory",
+                        "score": 0.106
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:31.890180"
+                "processed_at": "2026-12-28T13:21:48.136787"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "aerospace",
-                        "score": 0.4477
+                        "score": 0.4569
                     },
                     {
                         "keyword": "division",
-                        "score": 0.3272
+                        "score": 0.3378
                     },
                     {
                         "keyword": "sub assembly",
-                        "score": 0.2179
-                    },
-                    {
-                        "keyword": "sub",
-                        "score": 0.1946
+                        "score": 0.2186
                     },
                     {
                         "keyword": "component",
-                        "score": 0.1941
+                        "score": 0.198
+                    },
+                    {
+                        "keyword": "sub",
+                        "score": 0.1705
                     },
                     {
                         "keyword": "aero",
-                        "score": 0.1394
+                        "score": 0.1401
                     },
                     {
                         "keyword": "harness",
-                        "score": 0.1321
+                        "score": 0.1357
                     },
                     {
                         "keyword": "wiring",
-                        "score": 0.1272
+                        "score": 0.131
                     },
                     {
                         "keyword": "facility number",
-                        "score": 0.1183
-                    },
-                    {
-                        "keyword": "address",
-                        "score": 0.1165
+                        "score": 0.1197
                     },
                     {
                         "keyword": "private limited",
-                        "score": 0.115
-                    },
-                    {
-                        "keyword": "find complete",
-                        "score": 0.112
-                    },
-                    {
-                        "keyword": "complete address",
-                        "score": 0.112
+                        "score": 0.1165
                     },
                     {
                         "keyword": "assembly",
-                        "score": 0.1108
+                        "score": 0.1152
                     },
                     {
-                        "keyword": "private",
-                        "score": 0.1066
+                        "keyword": "complete address",
+                        "score": 0.1136
+                    },
+                    {
+                        "keyword": "find complete",
+                        "score": 0.1136
+                    },
+                    {
+                        "keyword": "address",
+                        "score": 0.1085
+                    },
+                    {
+                        "keyword": "directory",
+                        "score": 0.106
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:31.890180"
+                "processed_at": "2026-12-28T13:21:48.136787"
             }
         }
     ]

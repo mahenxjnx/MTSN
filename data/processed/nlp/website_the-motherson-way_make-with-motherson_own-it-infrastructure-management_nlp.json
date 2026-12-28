@@ -4,7 +4,7 @@
         "source_type": "website",
         "source_url": "https://www.motherson.com/the-motherson-way/make-with-motherson/own-it-infrastructure-management",
         "title": "Own IT Infrastructure Management - Motherson Group",
-        "processed_at": "2026-12-25T11:02:42.116490"
+        "processed_at": "2026-12-28T13:21:58.308906"
     },
     "processed_text": "Own IT Infrastructure Management Motherson’s in-house IT infrastructure management is a vital pillar of our global operations, ensuring secure, scalable, and efficient digital solutions that are tailored to meet the unique demands of our business. This capability extends seamlessly across all geographies where Motherson operates, providing the backbone for innovation, operational excellence, and business transformation. With deep expertise in networks, servers, cloud technologies, and enterprise systems, our IT infrastructure is designed to deliver uninterrupted operations, rapid issue resolution, and the flexibility to adapt to evolving business needs within Motherson. By managing our IT systems internally, we maintain complete control over our digital ecosystem, ensuring the highest standards of security, reliability, and scalability. Our commitment to excellence is reflected in our certification by the Carnegie Mellon Software Engineering Institute with Capability Maturity Model Integration (CMMI) for Development and Services Version 2.0, Maturity Level 5. This internal setup provides a stable foundation that supports growth and transformation. Our IT infrastructure encompasses a comprehensive suite of services, including cloud-managed solutions, digital and analytics capabilities for actionable business insights, robust infrastructure and security for backend operations, and enterprise resource planning (ERP) implementation and upgrades. These capabilities ensure that our operations remain efficient, future-ready, and aligned with the dynamic needs of the industries we serve. By utilising our IT expertise, we drive transformation, empower growth, and shape a sustainable, connected and secure future for our businesses globally.",
     "sentences": [
@@ -536,63 +536,63 @@
     "keywords": [
         {
             "keyword": "infrastructure",
-            "score": 0.354
+            "score": 0.3569
         },
         {
             "keyword": "transformation",
-            "score": 0.2318
-        },
-        {
-            "keyword": "digital",
-            "score": 0.2016
+            "score": 0.2387
         },
         {
             "keyword": "capability",
-            "score": 0.1978
+            "score": 0.2087
         },
         {
-            "keyword": "maturity",
-            "score": 0.1871
+            "keyword": "digital",
+            "score": 0.1997
         },
         {
             "keyword": "infrastructure management",
-            "score": 0.1871
+            "score": 0.1912
+        },
+        {
+            "keyword": "maturity",
+            "score": 0.1912
         },
         {
             "keyword": "operation",
-            "score": 0.1789
+            "score": 0.1766
         },
         {
             "keyword": "business",
-            "score": 0.1679
+            "score": 0.163
         },
         {
             "keyword": "enterprise",
-            "score": 0.1597
-        },
-        {
-            "keyword": "ensure",
-            "score": 0.151
+            "score": 0.1546
         },
         {
             "keyword": "efficient",
-            "score": 0.1456
+            "score": 0.1464
+        },
+        {
+            "keyword": "ensure",
+            "score": 0.1363
         },
         {
             "keyword": "secure",
-            "score": 0.1344
+            "score": 0.1331
         },
         {
             "keyword": "manage",
-            "score": 0.1281
-        },
-        {
-            "keyword": "security",
-            "score": 0.1252
+            "score": 0.1275
         },
         {
             "keyword": "excellence",
-            "score": 0.1198
+            "score": 0.125
+        },
+        {
+            "keyword": "security",
+            "score": 0.1225
         }
     ]
 }

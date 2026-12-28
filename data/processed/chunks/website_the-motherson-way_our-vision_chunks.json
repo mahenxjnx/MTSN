@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:35.696209"
+        "chunked_at": "2026-12-28T13:23:00.309561"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "sustainable solution",
-                        "score": 0.3581
+                        "score": 0.3494
                     },
                     {
                         "keyword": "sustainable",
-                        "score": 0.3281
+                        "score": 0.3269
                     },
                     {
                         "keyword": "vision",
-                        "score": 0.2609
+                        "score": 0.2587
+                    },
+                    {
+                        "keyword": "provider motherson",
+                        "score": 0.2456
                     },
                     {
                         "keyword": "motherson vision",
-                        "score": 0.2554
+                        "score": 0.2361
                     },
                     {
                         "keyword": "world class",
-                        "score": 0.211
+                        "score": 0.2073
                     },
                     {
                         "keyword": "solution",
-                        "score": 0.2
+                        "score": 0.1986
                     },
                     {
                         "keyword": "class",
-                        "score": 0.1987
+                        "score": 0.1964
                     },
                     {
                         "keyword": "empower",
-                        "score": 0.1933
+                        "score": 0.1915
                     },
                     {
                         "keyword": "prefer sustainable",
-                        "score": 0.1882
+                        "score": 0.1826
                     },
                     {
                         "keyword": "vision globally",
-                        "score": 0.1882
+                        "score": 0.1785
                     },
                     {
                         "keyword": "prefer",
-                        "score": 0.1835
+                        "score": 0.1747
                     },
                     {
                         "keyword": "globally prefer",
-                        "score": 0.1835
-                    },
-                    {
-                        "keyword": "update",
-                        "score": 0.1672
+                        "score": 0.1747
                     },
                     {
                         "keyword": "add",
-                        "score": 0.1636
+                        "score": 0.1612
                     },
                     {
-                        "keyword": "solution provider",
-                        "score": 0.1602
+                        "keyword": "update",
+                        "score": 0.1581
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:42.174303"
+                "processed_at": "2026-12-28T13:21:58.362001"
             }
         }
     ]

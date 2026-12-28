@@ -8,7 +8,7 @@
         "chunking_method": "sentence_aware",
         "max_words": 220,
         "overlap_words": 40,
-        "chunked_at": "2026-12-25T11:03:35.758275"
+        "chunked_at": "2026-12-28T13:23:00.333899"
     },
     "chunks": [
         {
@@ -25,66 +25,66 @@
                 "keywords": [
                     {
                         "keyword": "trust",
-                        "score": 0.2726
+                        "score": 0.2759
                     },
                     {
                         "keyword": "value",
-                        "score": 0.2644
-                    },
-                    {
-                        "keyword": "ask",
-                        "score": 0.2113
+                        "score": 0.2668
                     },
                     {
                         "keyword": "value creation",
-                        "score": 0.2092
+                        "score": 0.2186
                     },
                     {
                         "keyword": "proud",
-                        "score": 0.2092
+                        "score": 0.2186
+                    },
+                    {
+                        "keyword": "ask",
+                        "score": 0.2028
                     },
                     {
                         "keyword": "creation",
-                        "score": 0.1938
+                        "score": 0.1944
                     },
                     {
                         "keyword": "new",
-                        "score": 0.1657
+                        "score": 0.1721
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1488
+                        "score": 0.1474
                     },
                     {
                         "keyword": "brand",
-                        "score": 0.137
+                        "score": 0.1384
                     },
                     {
                         "keyword": "long",
-                        "score": 0.1321
+                        "score": 0.1337
                     },
                     {
                         "keyword": "term value",
-                        "score": 0.1255
+                        "score": 0.1311
                     },
                     {
                         "keyword": "long term",
-                        "score": 0.119
+                        "score": 0.1207
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1141
+                        "score": 0.1139
                     },
                     {
                         "keyword": "lead",
-                        "score": 0.1111
+                        "score": 0.1118
                     },
                     {
-                        "keyword": "way",
-                        "score": 0.111
+                        "keyword": "success",
+                        "score": 0.1076
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:42.373729"
+                "processed_at": "2026-12-28T13:21:58.565143"
             }
         },
         {
@@ -101,66 +101,66 @@
                 "keywords": [
                     {
                         "keyword": "trust",
-                        "score": 0.2726
+                        "score": 0.2759
                     },
                     {
                         "keyword": "value",
-                        "score": 0.2644
-                    },
-                    {
-                        "keyword": "ask",
-                        "score": 0.2113
+                        "score": 0.2668
                     },
                     {
                         "keyword": "value creation",
-                        "score": 0.2092
+                        "score": 0.2186
                     },
                     {
                         "keyword": "proud",
-                        "score": 0.2092
+                        "score": 0.2186
+                    },
+                    {
+                        "keyword": "ask",
+                        "score": 0.2028
                     },
                     {
                         "keyword": "creation",
-                        "score": 0.1938
+                        "score": 0.1944
                     },
                     {
                         "keyword": "new",
-                        "score": 0.1657
+                        "score": 0.1721
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1488
+                        "score": 0.1474
                     },
                     {
                         "keyword": "brand",
-                        "score": 0.137
+                        "score": 0.1384
                     },
                     {
                         "keyword": "long",
-                        "score": 0.1321
+                        "score": 0.1337
                     },
                     {
                         "keyword": "term value",
-                        "score": 0.1255
+                        "score": 0.1311
                     },
                     {
                         "keyword": "long term",
-                        "score": 0.119
+                        "score": 0.1207
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1141
+                        "score": 0.1139
                     },
                     {
                         "keyword": "lead",
-                        "score": 0.1111
+                        "score": 0.1118
                     },
                     {
-                        "keyword": "way",
-                        "score": 0.111
+                        "keyword": "success",
+                        "score": 0.1076
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:42.373729"
+                "processed_at": "2026-12-28T13:21:58.565143"
             }
         },
         {
@@ -177,66 +177,66 @@
                 "keywords": [
                     {
                         "keyword": "trust",
-                        "score": 0.2726
+                        "score": 0.2759
                     },
                     {
                         "keyword": "value",
-                        "score": 0.2644
-                    },
-                    {
-                        "keyword": "ask",
-                        "score": 0.2113
+                        "score": 0.2668
                     },
                     {
                         "keyword": "value creation",
-                        "score": 0.2092
+                        "score": 0.2186
                     },
                     {
                         "keyword": "proud",
-                        "score": 0.2092
+                        "score": 0.2186
+                    },
+                    {
+                        "keyword": "ask",
+                        "score": 0.2028
                     },
                     {
                         "keyword": "creation",
-                        "score": 0.1938
+                        "score": 0.1944
                     },
                     {
                         "keyword": "new",
-                        "score": 0.1657
+                        "score": 0.1721
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1488
+                        "score": 0.1474
                     },
                     {
                         "keyword": "brand",
-                        "score": 0.137
+                        "score": 0.1384
                     },
                     {
                         "keyword": "long",
-                        "score": 0.1321
+                        "score": 0.1337
                     },
                     {
                         "keyword": "term value",
-                        "score": 0.1255
+                        "score": 0.1311
                     },
                     {
                         "keyword": "long term",
-                        "score": 0.119
+                        "score": 0.1207
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1141
+                        "score": 0.1139
                     },
                     {
                         "keyword": "lead",
-                        "score": 0.1111
+                        "score": 0.1118
                     },
                     {
-                        "keyword": "way",
-                        "score": 0.111
+                        "keyword": "success",
+                        "score": 0.1076
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:42.373729"
+                "processed_at": "2026-12-28T13:21:58.565143"
             }
         },
         {
@@ -253,66 +253,66 @@
                 "keywords": [
                     {
                         "keyword": "trust",
-                        "score": 0.2726
+                        "score": 0.2759
                     },
                     {
                         "keyword": "value",
-                        "score": 0.2644
-                    },
-                    {
-                        "keyword": "ask",
-                        "score": 0.2113
+                        "score": 0.2668
                     },
                     {
                         "keyword": "value creation",
-                        "score": 0.2092
+                        "score": 0.2186
                     },
                     {
                         "keyword": "proud",
-                        "score": 0.2092
+                        "score": 0.2186
+                    },
+                    {
+                        "keyword": "ask",
+                        "score": 0.2028
                     },
                     {
                         "keyword": "creation",
-                        "score": 0.1938
+                        "score": 0.1944
                     },
                     {
                         "keyword": "new",
-                        "score": 0.1657
+                        "score": 0.1721
                     },
                     {
                         "keyword": "motherson",
-                        "score": 0.1488
+                        "score": 0.1474
                     },
                     {
                         "keyword": "brand",
-                        "score": 0.137
+                        "score": 0.1384
                     },
                     {
                         "keyword": "long",
-                        "score": 0.1321
+                        "score": 0.1337
                     },
                     {
                         "keyword": "term value",
-                        "score": 0.1255
+                        "score": 0.1311
                     },
                     {
                         "keyword": "long term",
-                        "score": 0.119
+                        "score": 0.1207
                     },
                     {
                         "keyword": "customer",
-                        "score": 0.1141
+                        "score": 0.1139
                     },
                     {
                         "keyword": "lead",
-                        "score": 0.1111
+                        "score": 0.1118
                     },
                     {
-                        "keyword": "way",
-                        "score": 0.111
+                        "keyword": "success",
+                        "score": 0.1076
                     }
                 ],
-                "processed_at": "2026-12-25T11:02:42.373729"
+                "processed_at": "2026-12-28T13:21:58.565143"
             }
         }
     ]
