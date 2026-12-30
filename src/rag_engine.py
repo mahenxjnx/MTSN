@@ -4,7 +4,9 @@ import re
 from pathlib import Path
 
 from dotenv import load_dotenv
+import pymupdf
 from google import genai
+from google.genai import types
 
 from src.retrieval_engine import RetrievalEngine
 
@@ -143,6 +145,24 @@ def named_document_chunks(query, limit=10):
         picked += chunks[:limit]
         picked += sorted(chunks[limit:], key=figures, reverse=True)[:5]
     return picked
+
+
+def slide_images(results, limit=3):
+    """Pictures of the best-ranked PDF pages, so charts are read as drawn."""
+    pdfs = {p.stem: p for p in (BASE_DIR / "data" / "raw" / "pdfs").rglob("*.pdf")}
+    pages = []
+    for result in results:
+        match = re.match(r"--- Page (\d+) --- \[(.+?)\]", result["text"])
+        if match and match[2] in pdfs and (match[2], int(match[1])) not in pages:
+            pages.append((match[2], int(match[1])))
+
+    parts = []
+    for name, number in pages[:limit]:
+        with pymupdf.open(pdfs[name]) as doc:
+            png = doc[number - 1].get_pixmap(dpi=80).tobytes("png")
+        parts.append(f"Image of page {number} of {name}:")
+        parts.append(types.Part.from_bytes(data=png, mime_type="image/png"))
+    return parts
 
 
 def generate_answer(question):
@@ -292,6 +312,9 @@ PREVIOUS CONVERSATION:
 CONTEXT:
 {context}
 
+Page images may follow. Read charts from the images, matching each
+value to its label, and trust them over the extracted text.
+
 USER QUESTION:
 {question}
 
@@ -304,16 +327,18 @@ ANSWER:
 
     print("\nGenerating answer using Gemini...")
 
+    images = slide_images(results)
+
     def ask(text):
         config = {"response_mime_type": "application/json",
                   "response_schema": SCHEMA, "temperature": 0.2}
         try:
             response = client.models.generate_content(
-                model=MODEL_NAME, contents=text, config=config)
+                model=MODEL_NAME, contents=[text, *images], config=config)
         except Exception as error:
             print(f"{MODEL_NAME} failed ({error}). Using {BACKUP_MODEL}.")
             response = client.models.generate_content(
-                model=BACKUP_MODEL, contents=text, config=config)
+                model=BACKUP_MODEL, contents=[text, *images], config=config)
         return response
 
     def wrong_figures(text):

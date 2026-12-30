@@ -15,6 +15,12 @@ tell than that the their them there these they this to us was we were what
 when where which who why will with would you your about motherson""".split())
 
 
+def tokens(text):
+    """Words for keyword search; "Q2FY27" and "Q2 FY27" give the same ones."""
+    text = re.sub(r"\b([qh][1-4])(fy)", r"\1 \2", text.lower())
+    return re.findall(r"\w+", text)
+
+
 class RetrievalEngine:
 
     def __init__(self, top_k=5):
@@ -79,7 +85,7 @@ class RetrievalEngine:
         self.chunks = metadata.get("chunks", [])
         # Prepare documents for BM25 keyword search
         self.tokenized_corpus = [
-            re.findall(r"\w+", chunk.get("text", "").lower())
+            tokens(chunk.get("text", ""))
             for chunk in self.chunks
         ]
 
@@ -166,7 +172,7 @@ class RetrievalEngine:
             top_k = self.top_k
 
         # Tokenize the user query
-        tokenized_query = re.findall(r"\w+", query.lower())
+        tokenized_query = tokens(query)
 
         # Calculate BM25 scores
         scores = self.bm25.get_scores(tokenized_query)

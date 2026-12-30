@@ -1,6 +1,8 @@
 import json
+import re
 from pathlib import Path
 from datetime import datetime
+
 
 class SemanticChunker:
 
@@ -240,6 +242,17 @@ class SemanticChunker:
 
         # Create chunks
         chunk_texts = self.create_chunks(sentences)
+
+        # PDFs: chunk each page on its own and label it
+        parts = re.split(r"--- Page (\d+) ---", data.get("processed_text", ""))
+        if len(parts) > 1:
+            name = Path(metadata.get("source_file", "report")).stem
+            chunk_texts = [
+                f"--- Page {number} --- [{name}] {chunk}"
+                for number, page in zip(parts[1::2], parts[2::2])
+                for chunk in self.create_chunks(
+                    re.split(r"(?<=[.!?])\s+", page.strip()))
+            ]
 
         document_chunks = []
 

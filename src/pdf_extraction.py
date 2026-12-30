@@ -4,6 +4,27 @@ from pathlib import Path
 from src.config import PDF_DATA_DIR, PROCESSED_DATA_DIR
 
 
+def table_text(page):
+    """Table rows as sentences, so each figure keeps its row and column."""
+    if "\x03" in page.get_text():  # broken font, handled by page_text only
+        return ""
+    lines = []
+    for table in page.find_tables().tables:
+        rows = [[" ".join((c or "").split()) for c in r] for r in table.extract()]
+        if len(rows) < 2:
+            continue
+        head, start = rows[0], 1
+        if not rows[1][0]:  # two header rows, such as Q2FY26 over Revenue
+            for i in range(1, len(head)):
+                head[i] = head[i] or head[i - 1]
+            head, start = [f"{a} {b}".strip() for a, b in zip(head, rows[1])], 2
+        for row in rows[start:]:
+            cells = [f"{h} = {v}" for h, v in zip(head[1:], row[1:]) if v]
+            if cells:
+                lines.append(f"Table row {row[0]}: " + "; ".join(cells) + ".")
+    return "\n".join(lines)
+
+
 def page_text(page):
     """Page text, repairing fonts whose letters are shifted by 29."""
     lines = [
@@ -44,7 +65,7 @@ class PDFExtractor:
             print(f"Total pages: {len(document)}")
 
             for page_number, page in enumerate(document, start=1):
-                text = page_text(page)
+                text = table_text(page) + "\n" + page_text(page)
 
                 if text.strip():
                     extracted_pages.append(
